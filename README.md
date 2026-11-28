@@ -1,4 +1,6 @@
-<img width="1106" height="793" alt="image" src="https://github.com/user-attachments/assets/2aaff8bc-e8db-438e-bbba-774ecf82db89" /># SCSP Music Player
+<img width="1106" height="793" alt="image" src="https://github.com/user-attachments/assets/36f40dac-50ba-4421-b39c-195ec8188743" />
+
+# SCSP Music Player
 
 **THE IDOLM@STER SHINY COLORS Song for Prism Music Player**  
 偶像大师 闪耀色彩 Song for Prism 本地音乐播放器
