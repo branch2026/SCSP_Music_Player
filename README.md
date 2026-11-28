@@ -46,7 +46,7 @@ SCSP Music Player 是一款面向《アイドルマスター シャイニーカ�
 
 ### 2. 准备资源索引及解码器
 
-从 [SCSP-Resource-Downloader v0.1.6](https://github.com/patchouliwxy/SCSP-Resource-Downloader/releases/tag/v0.1.6) 获取对应发行版，准备以下文件：
+从 [SCSP-Resource-Downloader v0.1.7](https://github.com/patchouliwxy/SCSP-Resource-Downloader/releases/tag/v0.1.7) 获取对应发行版，准备以下文件：
 
 ```text
 SCSPDownloader/
