@@ -1,1 +1,0 @@
-Choose official-current-index.json from the SCSP-Resource-Downloader v0.1.6 release directory in the player. Keep song-names.json alongside it. Real index and song names are not bundled in this development build.
