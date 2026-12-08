@@ -1,0 +1,1283 @@
+{
+  "game_version": "2.20.0",
+  "resource_version": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+  "index_entries": 195513,
+  "historical_banks": 71,
+  "historical_tracks": 237,
+  "old_candidate_count": 28,
+  "bank_name_image_hits": [],
+  "bank_or_track_image_hits": [
+    {
+      "entry_id": "root/assetbundles/music_jacket_100.png",
+      "field": "name",
+      "value": "music_jacket_100.png",
+      "matched": "100"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_101.png",
+      "field": "name",
+      "value": "music_jacket_101.png",
+      "matched": "101"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_102.png",
+      "field": "name",
+      "value": "music_jacket_102.png",
+      "matched": "102"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_105.png",
+      "field": "name",
+      "value": "music_jacket_105.png",
+      "matched": "105"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_107.png",
+      "field": "name",
+      "value": "music_jacket_107.png",
+      "matched": "107"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_108.png",
+      "field": "name",
+      "value": "music_jacket_108.png",
+      "matched": "108"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_119.png",
+      "field": "name",
+      "value": "music_jacket_119.png",
+      "matched": "119"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_123.png",
+      "field": "name",
+      "value": "music_jacket_123.png",
+      "matched": "123"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_124.png",
+      "field": "name",
+      "value": "music_jacket_124.png",
+      "matched": "124"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_127.png",
+      "field": "name",
+      "value": "music_jacket_127.png",
+      "matched": "127"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_128.png",
+      "field": "name",
+      "value": "music_jacket_128.png",
+      "matched": "128"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_131.png",
+      "field": "name",
+      "value": "music_jacket_131.png",
+      "matched": "131"
+    }
+  ],
+  "ui_image_candidates": [
+    {
+      "id": "root/assetbundles/music_jacket_1.png",
+      "name": "music_jacket_1.png",
+      "file": "2VNRZSAMJD6CTYM3U7XJ2GUP6E",
+      "size": 442553
+    },
+    {
+      "id": "root/assetbundles/music_jacket_10.png",
+      "name": "music_jacket_10.png",
+      "file": "YBS7AVVMBZREU2TTIDD2UKWVLY",
+      "size": 324648
+    },
+    {
+      "id": "root/assetbundles/music_jacket_100.png",
+      "name": "music_jacket_100.png",
+      "file": "DNDBNAYSHFY7TZUAE5ZSBTPNSM",
+      "size": 335326
+    },
+    {
+      "id": "root/assetbundles/music_jacket_101.png",
+      "name": "music_jacket_101.png",
+      "file": "O3DLR4UK5CEGTFP7MUJNH32LD4",
+      "size": 488330
+    },
+    {
+      "id": "root/assetbundles/music_jacket_102.png",
+      "name": "music_jacket_102.png",
+      "file": "7GLXWWTKA5CBZYDT7NKVNDPU2Y",
+      "size": 182822
+    },
+    {
+      "id": "root/assetbundles/music_jacket_103.png",
+      "name": "music_jacket_103.png",
+      "file": "ZRYDPTBS467T7SDZDZ5HCZP4RU",
+      "size": 426137
+    },
+    {
+      "id": "root/assetbundles/music_jacket_104.png",
+      "name": "music_jacket_104.png",
+      "file": "UVR4R6LHNGA5ORILQOVDV3UOSQ",
+      "size": 391062
+    },
+    {
+      "id": "root/assetbundles/music_jacket_105.png",
+      "name": "music_jacket_105.png",
+      "file": "Y7TGRX7FUS25TP67KSBPSJ6MQY",
+      "size": 336225
+    },
+    {
+      "id": "root/assetbundles/music_jacket_106.png",
+      "name": "music_jacket_106.png",
+      "file": "MKOBIBTH6WRI4YX2VZIO6KPPQQ",
+      "size": 356763
+    },
+    {
+      "id": "root/assetbundles/music_jacket_107.png",
+      "name": "music_jacket_107.png",
+      "file": "O4EAHPXHFQF5OO3RP7AM2Y43YI",
+      "size": 394655
+    },
+    {
+      "id": "root/assetbundles/music_jacket_108.png",
+      "name": "music_jacket_108.png",
+      "file": "KX3QCDNJZCAG4YPSHZ6WCGAXHI",
+      "size": 449254
+    },
+    {
+      "id": "root/assetbundles/music_jacket_109.png",
+      "name": "music_jacket_109.png",
+      "file": "3WFVBMZ2B2LIQGFZ4FJWFMAPLU",
+      "size": 449947
+    },
+    {
+      "id": "root/assetbundles/music_jacket_11.png",
+      "name": "music_jacket_11.png",
+      "file": "EXAEPINGLKA26CAWBYCBNM5SRY",
+      "size": 284063
+    },
+    {
+      "id": "root/assetbundles/music_jacket_110.png",
+      "name": "music_jacket_110.png",
+      "file": "UTFLI6UCJGJG75LME6YFQFCUHY",
+      "size": 307372
+    },
+    {
+      "id": "root/assetbundles/music_jacket_111.png",
+      "name": "music_jacket_111.png",
+      "file": "RPSYL3XDWDJUYCAQAVCCMPVPUQ",
+      "size": 388614
+    },
+    {
+      "id": "root/assetbundles/music_jacket_112.png",
+      "name": "music_jacket_112.png",
+      "file": "BV5CPR4WD2Z3XKGML5GR32CYUQ",
+      "size": 416527
+    },
+    {
+      "id": "root/assetbundles/music_jacket_113.png",
+      "name": "music_jacket_113.png",
+      "file": "6CFNLP3NAI73ZTOOSEBDAMGCTA",
+      "size": 354220
+    },
+    {
+      "id": "root/assetbundles/music_jacket_115.png",
+      "name": "music_jacket_115.png",
+      "file": "WGA3SP2OA5BQ5FU6BR2M47XA5E",
+      "size": 491595
+    },
+    {
+      "id": "root/assetbundles/music_jacket_116.png",
+      "name": "music_jacket_116.png",
+      "file": "DRF4KLUPJR2ZHGCOQ3W3BSYWHM",
+      "size": 160380
+    },
+    {
+      "id": "root/assetbundles/music_jacket_117.png",
+      "name": "music_jacket_117.png",
+      "file": "Q3DDQIX7YYG6LUJIYFPHARUGZY",
+      "size": 454580
+    },
+    {
+      "id": "root/assetbundles/music_jacket_118.png",
+      "name": "music_jacket_118.png",
+      "file": "MKGDTIWOL4NKHSZ5G7PB6ZEHFY",
+      "size": 479351
+    },
+    {
+      "id": "root/assetbundles/music_jacket_119.png",
+      "name": "music_jacket_119.png",
+      "file": "C2C6ZBES7SVWLDV4QS6KAD3OHI",
+      "size": 479989
+    },
+    {
+      "id": "root/assetbundles/music_jacket_12.png",
+      "name": "music_jacket_12.png",
+      "file": "XWTFUGCQIZR67UPQ7OX3L4FGPU",
+      "size": 338265
+    },
+    {
+      "id": "root/assetbundles/music_jacket_121.png",
+      "name": "music_jacket_121.png",
+      "file": "A3P76NNQY32R2HQUDUJRGJY75A",
+      "size": 249112
+    },
+    {
+      "id": "root/assetbundles/music_jacket_122.png",
+      "name": "music_jacket_122.png",
+      "file": "KDKOQW2DY6HBVTOQRNNCOCJS4E",
+      "size": 375068
+    },
+    {
+      "id": "root/assetbundles/music_jacket_123.png",
+      "name": "music_jacket_123.png",
+      "file": "TFABRT5QNGQSV2JVEKHAZYSGWE",
+      "size": 469827
+    },
+    {
+      "id": "root/assetbundles/music_jacket_124.png",
+      "name": "music_jacket_124.png",
+      "file": "IFFWPCWCB5F5U4DSYXDUFG3J6Y",
+      "size": 451935
+    },
+    {
+      "id": "root/assetbundles/music_jacket_125.png",
+      "name": "music_jacket_125.png",
+      "file": "LDC6R2XSPOJHNHI5EBHGIVRPQQ",
+      "size": 440849
+    },
+    {
+      "id": "root/assetbundles/music_jacket_126.png",
+      "name": "music_jacket_126.png",
+      "file": "KQKT4LEJBLJKY6J5HGNRFWGLKY",
+      "size": 491320
+    },
+    {
+      "id": "root/assetbundles/music_jacket_127.png",
+      "name": "music_jacket_127.png",
+      "file": "NFGAO3IEOTAVKRVHTZWPH7AIDU",
+      "size": 411962
+    },
+    {
+      "id": "root/assetbundles/music_jacket_128.png",
+      "name": "music_jacket_128.png",
+      "file": "2FFTEYYVFHZGADBF55QOM6NM3A",
+      "size": 310483
+    },
+    {
+      "id": "root/assetbundles/music_jacket_129.png",
+      "name": "music_jacket_129.png",
+      "file": "N6QGDTH76BYHJUFHO42ERQMLHQ",
+      "size": 430347
+    },
+    {
+      "id": "root/assetbundles/music_jacket_13.png",
+      "name": "music_jacket_13.png",
+      "file": "GK3BI7KLWRS6I4Z7ZXVLVUX45E",
+      "size": 486958
+    },
+    {
+      "id": "root/assetbundles/music_jacket_130.png",
+      "name": "music_jacket_130.png",
+      "file": "4K2A45U4GJ6CZOLNCNTLIA7G3E",
+      "size": 467751
+    },
+    {
+      "id": "root/assetbundles/music_jacket_131.png",
+      "name": "music_jacket_131.png",
+      "file": "7ZUVSNTUS6VICJMWBGMN5ZPCAQ",
+      "size": 403390
+    },
+    {
+      "id": "root/assetbundles/music_jacket_132.png",
+      "name": "music_jacket_132.png",
+      "file": "TPT2SWKI4IR72ZRXEOCZA5ANZE",
+      "size": 406858
+    },
+    {
+      "id": "root/assetbundles/music_jacket_133.png",
+      "name": "music_jacket_133.png",
+      "file": "35PNEOEPKL7REM76GM3VT5JJL4",
+      "size": 453466
+    },
+    {
+      "id": "root/assetbundles/music_jacket_134.png",
+      "name": "music_jacket_134.png",
+      "file": "EV76WULZXHCUSMBLFL5I3CZBWQ",
+      "size": 249283
+    },
+    {
+      "id": "root/assetbundles/music_jacket_135.png",
+      "name": "music_jacket_135.png",
+      "file": "BIMJ77FP6HXVNSIPC7OPMKZBYE",
+      "size": 298691
+    },
+    {
+      "id": "root/assetbundles/music_jacket_136.png",
+      "name": "music_jacket_136.png",
+      "file": "GXTLL4OMAFRKLCZRR5TT5ZAKF4",
+      "size": 399251
+    },
+    {
+      "id": "root/assetbundles/music_jacket_137.png",
+      "name": "music_jacket_137.png",
+      "file": "NUW455KLG4OPY47XVNFKNHA6KY",
+      "size": 472818
+    },
+    {
+      "id": "root/assetbundles/music_jacket_138.png",
+      "name": "music_jacket_138.png",
+      "file": "I6JQ4AUGTTMVUYW2R6DMIMMXHM",
+      "size": 365802
+    },
+    {
+      "id": "root/assetbundles/music_jacket_139.png",
+      "name": "music_jacket_139.png",
+      "file": "J7V3O2ANNJE6Y6K43LKMBSU3K4",
+      "size": 450052
+    },
+    {
+      "id": "root/assetbundles/music_jacket_14.png",
+      "name": "music_jacket_14.png",
+      "file": "XWZ5RJLGJR6FSTFJWZOK3W2JQY",
+      "size": 352585
+    },
+    {
+      "id": "root/assetbundles/music_jacket_140.png",
+      "name": "music_jacket_140.png",
+      "file": "Q54SJBERAIPCZGTD7S5XXGIQCM",
+      "size": 480640
+    },
+    {
+      "id": "root/assetbundles/music_jacket_141.png",
+      "name": "music_jacket_141.png",
+      "file": "LDTCRLQ3QRNQU4K6YWWO3AVWSQ",
+      "size": 332995
+    },
+    {
+      "id": "root/assetbundles/music_jacket_142.png",
+      "name": "music_jacket_142.png",
+      "file": "ATBDFX7B3A5SUV4X7RFTXJ2GNQ",
+      "size": 440546
+    },
+    {
+      "id": "root/assetbundles/music_jacket_143.png",
+      "name": "music_jacket_143.png",
+      "file": "KFPX4H7PHBOOWQRV7A4XLFSLBQ",
+      "size": 511585
+    },
+    {
+      "id": "root/assetbundles/music_jacket_144.png",
+      "name": "music_jacket_144.png",
+      "file": "3TZXMROUF5AHWPDE7X66HQRLVE",
+      "size": 243574
+    },
+    {
+      "id": "root/assetbundles/music_jacket_145.png",
+      "name": "music_jacket_145.png",
+      "file": "LZMBA7NRSK4U7SME7FPAZMUK3U",
+      "size": 434855
+    },
+    {
+      "id": "root/assetbundles/music_jacket_146.png",
+      "name": "music_jacket_146.png",
+      "file": "QORC4EOJZSNMVFJCKKE4U7BU3I",
+      "size": 403306
+    },
+    {
+      "id": "root/assetbundles/music_jacket_147.png",
+      "name": "music_jacket_147.png",
+      "file": "55JURN2Z4PI3T2J7LMVBQLKCOQ",
+      "size": 446542
+    },
+    {
+      "id": "root/assetbundles/music_jacket_148.png",
+      "name": "music_jacket_148.png",
+      "file": "EA4R3M5IZMXSNPHXQDEVU2YKNI",
+      "size": 482896
+    },
+    {
+      "id": "root/assetbundles/music_jacket_149.png",
+      "name": "music_jacket_149.png",
+      "file": "S46PYEQ5KDIB4JFUBRI2BW7RUY",
+      "size": 403292
+    },
+    {
+      "id": "root/assetbundles/music_jacket_15.png",
+      "name": "music_jacket_15.png",
+      "file": "GD6DFAQQKR4AR5ZZKGD7DD5FOE",
+      "size": 378227
+    },
+    {
+      "id": "root/assetbundles/music_jacket_154.png",
+      "name": "music_jacket_154.png",
+      "file": "5Z5OOCWMUBZYXO55UMEIABSBQY",
+      "size": 447063
+    },
+    {
+      "id": "root/assetbundles/music_jacket_155.png",
+      "name": "music_jacket_155.png",
+      "file": "ETMIDR3JT5HTTO5OP3F336PWXM",
+      "size": 495627
+    },
+    {
+      "id": "root/assetbundles/music_jacket_156.png",
+      "name": "music_jacket_156.png",
+      "file": "MGHTBEOP4OV33YWNVRRPFXHIOM",
+      "size": 480793
+    },
+    {
+      "id": "root/assetbundles/music_jacket_157.png",
+      "name": "music_jacket_157.png",
+      "file": "AMS3FQWN3TF2GOEDP3WLOZXGOM",
+      "size": 465873
+    },
+    {
+      "id": "root/assetbundles/music_jacket_158.png",
+      "name": "music_jacket_158.png",
+      "file": "YXOC66RBCFPWCMLNK7UPUUI3WQ",
+      "size": 419237
+    },
+    {
+      "id": "root/assetbundles/music_jacket_159.png",
+      "name": "music_jacket_159.png",
+      "file": "IMFZECAMVDORVKTWZZGZKB6Y7E",
+      "size": 447149
+    },
+    {
+      "id": "root/assetbundles/music_jacket_16.png",
+      "name": "music_jacket_16.png",
+      "file": "XLKO2Q3FLHVDDI5MSR22P62464",
+      "size": 334408
+    },
+    {
+      "id": "root/assetbundles/music_jacket_160.png",
+      "name": "music_jacket_160.png",
+      "file": "QGWFEODQLGI2ON6IXMLJCLNV54",
+      "size": 440172
+    },
+    {
+      "id": "root/assetbundles/music_jacket_161.png",
+      "name": "music_jacket_161.png",
+      "file": "JEHVBX4U6RQJPINLLQ3AVKQ35I",
+      "size": 413564
+    },
+    {
+      "id": "root/assetbundles/music_jacket_162.png",
+      "name": "music_jacket_162.png",
+      "file": "AJ3MYC4WHHGHVMYXFM2HWH4H6I",
+      "size": 466696
+    },
+    {
+      "id": "root/assetbundles/music_jacket_163.png",
+      "name": "music_jacket_163.png",
+      "file": "NR7363M3KNZG2RML34M77NZFMI",
+      "size": 393262
+    },
+    {
+      "id": "root/assetbundles/music_jacket_164.png",
+      "name": "music_jacket_164.png",
+      "file": "DCC5KJFQ7D4NHR3GVYTWFA7LIA",
+      "size": 454364
+    },
+    {
+      "id": "root/assetbundles/music_jacket_165.png",
+      "name": "music_jacket_165.png",
+      "file": "MYN3NRKX6NDEBOOJ5656QEOMCQ",
+      "size": 389091
+    },
+    {
+      "id": "root/assetbundles/music_jacket_166.png",
+      "name": "music_jacket_166.png",
+      "file": "KPF5TTIYEVUTI6J4XNWH4A67YY",
+      "size": 418748
+    },
+    {
+      "id": "root/assetbundles/music_jacket_167.png",
+      "name": "music_jacket_167.png",
+      "file": "P6ORWZHPAURC2U3RSDD5OEXJB4",
+      "size": 507748
+    },
+    {
+      "id": "root/assetbundles/music_jacket_168.png",
+      "name": "music_jacket_168.png",
+      "file": "HPEMRM7EKDWEEQQ4CT6IY437JI",
+      "size": 478237
+    },
+    {
+      "id": "root/assetbundles/music_jacket_169.png",
+      "name": "music_jacket_169.png",
+      "file": "ZLQFZJEQBSZVTCOVUFL6YGITEY",
+      "size": 471281
+    },
+    {
+      "id": "root/assetbundles/music_jacket_17.png",
+      "name": "music_jacket_17.png",
+      "file": "2DEJYG7CWOWUABFOK7EZXO54BQ",
+      "size": 485506
+    },
+    {
+      "id": "root/assetbundles/music_jacket_170.png",
+      "name": "music_jacket_170.png",
+      "file": "FBNJ774CZNUCZDSJREGA2INYSY",
+      "size": 371034
+    },
+    {
+      "id": "root/assetbundles/music_jacket_172.png",
+      "name": "music_jacket_172.png",
+      "file": "HVPUSDVSRAVMZTRL35CIGAY2JE",
+      "size": 388594
+    },
+    {
+      "id": "root/assetbundles/music_jacket_173.png",
+      "name": "music_jacket_173.png",
+      "file": "OFOLYI5NEU6HYWF7I6P3RVYLTY",
+      "size": 456384
+    },
+    {
+      "id": "root/assetbundles/music_jacket_174.png",
+      "name": "music_jacket_174.png",
+      "file": "IEWK4AZIYOEFLMNQLBFEMYBEKM",
+      "size": 498405
+    },
+    {
+      "id": "root/assetbundles/music_jacket_175.png",
+      "name": "music_jacket_175.png",
+      "file": "E2BWG4B7B6V4OIRONM74ZLA6HU",
+      "size": 477494
+    },
+    {
+      "id": "root/assetbundles/music_jacket_176.png",
+      "name": "music_jacket_176.png",
+      "file": "25IS47RSR77W2XZCJBMHBUEI4A",
+      "size": 433303
+    },
+    {
+      "id": "root/assetbundles/music_jacket_177.png",
+      "name": "music_jacket_177.png",
+      "file": "HPSFLUSLUOUZAQKTPTHYOBBYRI",
+      "size": 447217
+    },
+    {
+      "id": "root/assetbundles/music_jacket_178.png",
+      "name": "music_jacket_178.png",
+      "file": "CXFSFTYFGMJFHC4N4UEBH5HAN4",
+      "size": 483794
+    },
+    {
+      "id": "root/assetbundles/music_jacket_18.png",
+      "name": "music_jacket_18.png",
+      "file": "LRVE75MGH5VBBY44SWDL4TLEVM",
+      "size": 323823
+    },
+    {
+      "id": "root/assetbundles/music_jacket_180.png",
+      "name": "music_jacket_180.png",
+      "file": "ORDLRW7DSK5RZVLNXOM26XU3JI",
+      "size": 492786
+    },
+    {
+      "id": "root/assetbundles/music_jacket_181.png",
+      "name": "music_jacket_181.png",
+      "file": "ND4TFDIOLU7M2F6X2QIFD5MYKE",
+      "size": 310284
+    },
+    {
+      "id": "root/assetbundles/music_jacket_182.png",
+      "name": "music_jacket_182.png",
+      "file": "A3AMNSIS3MPS6FCXYTDRNCEMU4",
+      "size": 507106
+    },
+    {
+      "id": "root/assetbundles/music_jacket_183.png",
+      "name": "music_jacket_183.png",
+      "file": "R77KSEQGC54GWXPKRR3SB6KVVE",
+      "size": 463391
+    },
+    {
+      "id": "root/assetbundles/music_jacket_184.png",
+      "name": "music_jacket_184.png",
+      "file": "YYJW7AG3PH4ML66FGDBYVTD4EA",
+      "size": 510686
+    },
+    {
+      "id": "root/assetbundles/music_jacket_185.png",
+      "name": "music_jacket_185.png",
+      "file": "F5CA3NANQIT3DCTJGTAUH4C3QI",
+      "size": 479933
+    },
+    {
+      "id": "root/assetbundles/music_jacket_186.png",
+      "name": "music_jacket_186.png",
+      "file": "J3PPSZFDQYCQVL6FONK2E76JIE",
+      "size": 458476
+    },
+    {
+      "id": "root/assetbundles/music_jacket_188.png",
+      "name": "music_jacket_188.png",
+      "file": "XHHLZWGSWUH3E2WV6M27XSPFN4",
+      "size": 486929
+    },
+    {
+      "id": "root/assetbundles/music_jacket_189.png",
+      "name": "music_jacket_189.png",
+      "file": "YKDTNEGHBFVO3XYQIIYVFFEL4M",
+      "size": 494559
+    },
+    {
+      "id": "root/assetbundles/music_jacket_19.png",
+      "name": "music_jacket_19.png",
+      "file": "R26Q7RBKGCLAP376D5W6M6OA5M",
+      "size": 199230
+    },
+    {
+      "id": "root/assetbundles/music_jacket_191.png",
+      "name": "music_jacket_191.png",
+      "file": "IOFCUPCR7DRM5DKOPSMRO5YKEU",
+      "size": 452547
+    },
+    {
+      "id": "root/assetbundles/music_jacket_192.png",
+      "name": "music_jacket_192.png",
+      "file": "XNX5DO7TCHMFXET6NUO24BGDOA",
+      "size": 476925
+    },
+    {
+      "id": "root/assetbundles/music_jacket_193.png",
+      "name": "music_jacket_193.png",
+      "file": "VMDGP563AQRXJSYRDXZX5A2NPI",
+      "size": 475133
+    },
+    {
+      "id": "root/assetbundles/music_jacket_2.png",
+      "name": "music_jacket_2.png",
+      "file": "3IBNCFQEINJIACXIPIRNV4VBFU",
+      "size": 292871
+    },
+    {
+      "id": "root/assetbundles/music_jacket_20.png",
+      "name": "music_jacket_20.png",
+      "file": "CRCDMJ2J3U37K7YL35ISKC55HI",
+      "size": 430594
+    },
+    {
+      "id": "root/assetbundles/music_jacket_200.png",
+      "name": "music_jacket_200.png",
+      "file": "TZPWO3I5UKYHDTXNV7HZV4FN6U",
+      "size": 483763
+    },
+    {
+      "id": "root/assetbundles/music_jacket_201.png",
+      "name": "music_jacket_201.png",
+      "file": "IQYORLS5B6E2WDKRYYULHRYJM4",
+      "size": 384784
+    },
+    {
+      "id": "root/assetbundles/music_jacket_202.png",
+      "name": "music_jacket_202.png",
+      "file": "GH5WXM2E72B7VUUPDJ5RPZOZCQ",
+      "size": 486067
+    },
+    {
+      "id": "root/assetbundles/music_jacket_203.png",
+      "name": "music_jacket_203.png",
+      "file": "FG23NW4TD445IWAUV5APO4RYI4",
+      "size": 439074
+    },
+    {
+      "id": "root/assetbundles/music_jacket_204.png",
+      "name": "music_jacket_204.png",
+      "file": "VE5MQXUXRQ6EC6TX2H6UQSF6EI",
+      "size": 506419
+    },
+    {
+      "id": "root/assetbundles/music_jacket_205.png",
+      "name": "music_jacket_205.png",
+      "file": "XDGMYPEST5BD4M67INUZ5DLWZE",
+      "size": 510207
+    },
+    {
+      "id": "root/assetbundles/music_jacket_206.png",
+      "name": "music_jacket_206.png",
+      "file": "AWOYQKCJYMASFQAZ6FZYXGGFVY",
+      "size": 499826
+    },
+    {
+      "id": "root/assetbundles/music_jacket_207.png",
+      "name": "music_jacket_207.png",
+      "file": "J5WEXA4WJ2WQN5AKGRSJHO7YVM",
+      "size": 508739
+    },
+    {
+      "id": "root/assetbundles/music_jacket_208.png",
+      "name": "music_jacket_208.png",
+      "file": "UXEC4RSE22JCA7ERGX7T2QCASQ",
+      "size": 505640
+    },
+    {
+      "id": "root/assetbundles/music_jacket_209.png",
+      "name": "music_jacket_209.png",
+      "file": "JNQMHSBYTZRIATCUDONALJJCLQ",
+      "size": 510435
+    },
+    {
+      "id": "root/assetbundles/music_jacket_21.png",
+      "name": "music_jacket_21.png",
+      "file": "AMKJDHO2V656DPY3KXJKELF5SM",
+      "size": 392867
+    },
+    {
+      "id": "root/assetbundles/music_jacket_210.png",
+      "name": "music_jacket_210.png",
+      "file": "32HRJNUC7NNKAVIGCCI3RMLLYU",
+      "size": 506582
+    },
+    {
+      "id": "root/assetbundles/music_jacket_211.png",
+      "name": "music_jacket_211.png",
+      "file": "QMTHOQGUREA6PJTX7DI42UX6ZE",
+      "size": 470991
+    },
+    {
+      "id": "root/assetbundles/music_jacket_212.png",
+      "name": "music_jacket_212.png",
+      "file": "5Y544F5UXSJFF5UFWTZFECINL4",
+      "size": 485131
+    },
+    {
+      "id": "root/assetbundles/music_jacket_213.png",
+      "name": "music_jacket_213.png",
+      "file": "SC4EIVN4XJKD7N5BIRWD5Y3WM4",
+      "size": 477729
+    },
+    {
+      "id": "root/assetbundles/music_jacket_214.png",
+      "name": "music_jacket_214.png",
+      "file": "YNZ6AZKPQDBQK2QIMQOECINSSQ",
+      "size": 424215
+    },
+    {
+      "id": "root/assetbundles/music_jacket_215.png",
+      "name": "music_jacket_215.png",
+      "file": "2UEPZHAT6GJPUA3G4UBPO7W3KU",
+      "size": 470681
+    },
+    {
+      "id": "root/assetbundles/music_jacket_216.png",
+      "name": "music_jacket_216.png",
+      "file": "P3Y6TP62FVQ3VNIV2H5YWP3U3E",
+      "size": 514280
+    },
+    {
+      "id": "root/assetbundles/music_jacket_217.png",
+      "name": "music_jacket_217.png",
+      "file": "DM5ZYOE4PFNGB4IE5IRZ23NJ6U",
+      "size": 479899
+    },
+    {
+      "id": "root/assetbundles/music_jacket_218.png",
+      "name": "music_jacket_218.png",
+      "file": "ZY365VU56JR4SYNSLG63Z46ERA",
+      "size": 440371
+    },
+    {
+      "id": "root/assetbundles/music_jacket_219.png",
+      "name": "music_jacket_219.png",
+      "file": "F6CEC3GZMZRVAGPXT2ASNZ55DQ",
+      "size": 500613
+    },
+    {
+      "id": "root/assetbundles/music_jacket_22.png",
+      "name": "music_jacket_22.png",
+      "file": "LODJQRRDMFVLE5UNIBMPTLDZMA",
+      "size": 397450
+    },
+    {
+      "id": "root/assetbundles/music_jacket_220.png",
+      "name": "music_jacket_220.png",
+      "file": "GVQKMAMWY5M62SJTHLCOSSRAQU",
+      "size": 291231
+    },
+    {
+      "id": "root/assetbundles/music_jacket_221.png",
+      "name": "music_jacket_221.png",
+      "file": "DM3IF445AMU6YBUBIDRPM747AE",
+      "size": 435790
+    },
+    {
+      "id": "root/assetbundles/music_jacket_222.png",
+      "name": "music_jacket_222.png",
+      "file": "WULE4PFZLCJE2J4LND2FB3GHXE",
+      "size": 487194
+    },
+    {
+      "id": "root/assetbundles/music_jacket_223.png",
+      "name": "music_jacket_223.png",
+      "file": "F756QTX7HGGMZDNZCUMEJD7FKE",
+      "size": 474221
+    },
+    {
+      "id": "root/assetbundles/music_jacket_224.png",
+      "name": "music_jacket_224.png",
+      "file": "X5PPJMLKDL7ZOZID4HT3MMZ6HI",
+      "size": 475259
+    },
+    {
+      "id": "root/assetbundles/music_jacket_225.png",
+      "name": "music_jacket_225.png",
+      "file": "PU6Z34Y23MNIBR2LQ3HJ57LENM",
+      "size": 338609
+    },
+    {
+      "id": "root/assetbundles/music_jacket_226.png",
+      "name": "music_jacket_226.png",
+      "file": "4ZI2RUI4L2K6MNIX57LXZP4VJE",
+      "size": 427552
+    },
+    {
+      "id": "root/assetbundles/music_jacket_23.png",
+      "name": "music_jacket_23.png",
+      "file": "OFU7PN3VSYW3QDZJ7GPTMEKQI4",
+      "size": 340867
+    },
+    {
+      "id": "root/assetbundles/music_jacket_231.png",
+      "name": "music_jacket_231.png",
+      "file": "EBRCC2QQXG7MZSJRXB6FETJWTU",
+      "size": 472111
+    },
+    {
+      "id": "root/assetbundles/music_jacket_232.png",
+      "name": "music_jacket_232.png",
+      "file": "RD7JAIRIUBOOWN5KKRIVILDC4U",
+      "size": 448775
+    },
+    {
+      "id": "root/assetbundles/music_jacket_233.png",
+      "name": "music_jacket_233.png",
+      "file": "SETIZGMZFYIGUECBDOTGPWNWT4",
+      "size": 506872
+    },
+    {
+      "id": "root/assetbundles/music_jacket_234.png",
+      "name": "music_jacket_234.png",
+      "file": "JREJPA7DOALG7O3RXL44BYOYKM",
+      "size": 502755
+    },
+    {
+      "id": "root/assetbundles/music_jacket_235.png",
+      "name": "music_jacket_235.png",
+      "file": "KZBJBQYGBT6LXARLGECT4VHENM",
+      "size": 493394
+    },
+    {
+      "id": "root/assetbundles/music_jacket_236.png",
+      "name": "music_jacket_236.png",
+      "file": "4BLQIZNKCQIQIU2ZXPYTU7ZD7M",
+      "size": 497930
+    },
+    {
+      "id": "root/assetbundles/music_jacket_237.png",
+      "name": "music_jacket_237.png",
+      "file": "AUVRGKJ54H5WEG5QI3HSLW4HVM",
+      "size": 496179
+    },
+    {
+      "id": "root/assetbundles/music_jacket_238.png",
+      "name": "music_jacket_238.png",
+      "file": "JUL44THNIQ77LGQQCKI6TG4OGU",
+      "size": 482602
+    },
+    {
+      "id": "root/assetbundles/music_jacket_239.png",
+      "name": "music_jacket_239.png",
+      "file": "4MNRBURO6T2BHDGH72JMBDGXKA",
+      "size": 492528
+    },
+    {
+      "id": "root/assetbundles/music_jacket_24.png",
+      "name": "music_jacket_24.png",
+      "file": "5XC7VSGGLZWPECCOUYQPEFLU64",
+      "size": 154997
+    },
+    {
+      "id": "root/assetbundles/music_jacket_240.png",
+      "name": "music_jacket_240.png",
+      "file": "MUXI4GWVIPESJDFXRS5P7KEOEM",
+      "size": 500614
+    },
+    {
+      "id": "root/assetbundles/music_jacket_241.png",
+      "name": "music_jacket_241.png",
+      "file": "YG5YTJNFU6G3FKTLECUWMSHK2I",
+      "size": 490707
+    },
+    {
+      "id": "root/assetbundles/music_jacket_242.png",
+      "name": "music_jacket_242.png",
+      "file": "UDUMQ7UITQGW5NMYZYHMTPYRNU",
+      "size": 507816
+    },
+    {
+      "id": "root/assetbundles/music_jacket_243.png",
+      "name": "music_jacket_243.png",
+      "file": "UP6N52XWWPL4V55GGROMTNWYCA",
+      "size": 492033
+    },
+    {
+      "id": "root/assetbundles/music_jacket_25.png",
+      "name": "music_jacket_25.png",
+      "file": "5VF52XLJMUHG7XFS5OF265JRE4",
+      "size": 462511
+    },
+    {
+      "id": "root/assetbundles/music_jacket_26.png",
+      "name": "music_jacket_26.png",
+      "file": "23VOVEOO6JDWYZYVP2KETZIMXY",
+      "size": 317835
+    },
+    {
+      "id": "root/assetbundles/music_jacket_27.png",
+      "name": "music_jacket_27.png",
+      "file": "AQKSNCOIJLR7D562S727KMGH5M",
+      "size": 393871
+    },
+    {
+      "id": "root/assetbundles/music_jacket_28.png",
+      "name": "music_jacket_28.png",
+      "file": "CIZP2BBQ3RVA4G2SFPDFPTGSN4",
+      "size": 417339
+    },
+    {
+      "id": "root/assetbundles/music_jacket_29.png",
+      "name": "music_jacket_29.png",
+      "file": "XRJ3NP4W4VKV6F4INRY2YW5CHU",
+      "size": 308453
+    },
+    {
+      "id": "root/assetbundles/music_jacket_3.png",
+      "name": "music_jacket_3.png",
+      "file": "PWRTKMR7M42V5A6XDK5AFQK24Y",
+      "size": 414832
+    },
+    {
+      "id": "root/assetbundles/music_jacket_30.png",
+      "name": "music_jacket_30.png",
+      "file": "VUYYLRZHZXM3MGDVO4QN7XO4HA",
+      "size": 329603
+    },
+    {
+      "id": "root/assetbundles/music_jacket_32.png",
+      "name": "music_jacket_32.png",
+      "file": "GJJSG7NI6FNKRC575BKV6GGTTA",
+      "size": 415303
+    },
+    {
+      "id": "root/assetbundles/music_jacket_33.png",
+      "name": "music_jacket_33.png",
+      "file": "CZBNILVULDEIBIY2HV4WTJDJXQ",
+      "size": 348132
+    },
+    {
+      "id": "root/assetbundles/music_jacket_34.png",
+      "name": "music_jacket_34.png",
+      "file": "FHX6WUZXR6TT46W422L5CJUZR4",
+      "size": 515329
+    },
+    {
+      "id": "root/assetbundles/music_jacket_35.png",
+      "name": "music_jacket_35.png",
+      "file": "KFJJWZY4B6ERDDSFITV2JIGD3E",
+      "size": 274105
+    },
+    {
+      "id": "root/assetbundles/music_jacket_36.png",
+      "name": "music_jacket_36.png",
+      "file": "XMKWGZKFQSZZ4AXGS3DFHN274E",
+      "size": 438775
+    },
+    {
+      "id": "root/assetbundles/music_jacket_37.png",
+      "name": "music_jacket_37.png",
+      "file": "YJGRNGWY3EGXVHV3DOOYXJZQPY",
+      "size": 233870
+    },
+    {
+      "id": "root/assetbundles/music_jacket_38.png",
+      "name": "music_jacket_38.png",
+      "file": "TJRZ6JWHIVDHWRGTPFJNQED4JU",
+      "size": 336125
+    },
+    {
+      "id": "root/assetbundles/music_jacket_39.png",
+      "name": "music_jacket_39.png",
+      "file": "QSV7T4ZLZZ43Q5JONSIAS5V2PI",
+      "size": 446232
+    },
+    {
+      "id": "root/assetbundles/music_jacket_4.png",
+      "name": "music_jacket_4.png",
+      "file": "V5BW4BCRHV4N5WDV6ING35OFPM",
+      "size": 468399
+    },
+    {
+      "id": "root/assetbundles/music_jacket_40.png",
+      "name": "music_jacket_40.png",
+      "file": "MNZTB47J7NKZNA6IKZY3QCPT2I",
+      "size": 415887
+    },
+    {
+      "id": "root/assetbundles/music_jacket_41.png",
+      "name": "music_jacket_41.png",
+      "file": "XILDOUSZV7KDMWQOY5VMEQJMBY",
+      "size": 418518
+    },
+    {
+      "id": "root/assetbundles/music_jacket_42.png",
+      "name": "music_jacket_42.png",
+      "file": "AAPP54DDUSR54TCZQNV2XYKXZ4",
+      "size": 428931
+    },
+    {
+      "id": "root/assetbundles/music_jacket_43.png",
+      "name": "music_jacket_43.png",
+      "file": "XLFVJZK3XMNJ2WCHINK5A2X2F4",
+      "size": 435635
+    },
+    {
+      "id": "root/assetbundles/music_jacket_44.png",
+      "name": "music_jacket_44.png",
+      "file": "JOQL277KIWLPX4AEARZUFNECJU",
+      "size": 386811
+    },
+    {
+      "id": "root/assetbundles/music_jacket_45.png",
+      "name": "music_jacket_45.png",
+      "file": "KKY3W5G57A3QLYCXNTYCFODHWA",
+      "size": 188811
+    },
+    {
+      "id": "root/assetbundles/music_jacket_46.png",
+      "name": "music_jacket_46.png",
+      "file": "PUDWFZMPV6TTNSLYRCAT6H36JM",
+      "size": 176798
+    },
+    {
+      "id": "root/assetbundles/music_jacket_47.png",
+      "name": "music_jacket_47.png",
+      "file": "7Y66V2UVKHQXSLDEGPVZ456EXU",
+      "size": 346887
+    },
+    {
+      "id": "root/assetbundles/music_jacket_48.png",
+      "name": "music_jacket_48.png",
+      "file": "DQDWTOEOPMWAZ3JAYASMLCKXG4",
+      "size": 466516
+    },
+    {
+      "id": "root/assetbundles/music_jacket_49.png",
+      "name": "music_jacket_49.png",
+      "file": "4KOJ2MTKPI4HI5JKQKHIR44MW4",
+      "size": 326079
+    },
+    {
+      "id": "root/assetbundles/music_jacket_5.png",
+      "name": "music_jacket_5.png",
+      "file": "WSPWDW5KDPEAPPLFC6Q2UGPKAQ",
+      "size": 373657
+    },
+    {
+      "id": "root/assetbundles/music_jacket_50.png",
+      "name": "music_jacket_50.png",
+      "file": "BBFDBEN53RNJAYUM6OLSFL7S5I",
+      "size": 360949
+    },
+    {
+      "id": "root/assetbundles/music_jacket_51.png",
+      "name": "music_jacket_51.png",
+      "file": "XM4FCOW35YFXNBOHNTM2JFE3TM",
+      "size": 320282
+    },
+    {
+      "id": "root/assetbundles/music_jacket_52.png",
+      "name": "music_jacket_52.png",
+      "file": "UTCXWWW2FCOIVNI5TV6N6GJHSQ",
+      "size": 283358
+    },
+    {
+      "id": "root/assetbundles/music_jacket_53.png",
+      "name": "music_jacket_53.png",
+      "file": "AL6BZHEMUBEUAFMUL6CMYM3UNU",
+      "size": 408814
+    },
+    {
+      "id": "root/assetbundles/music_jacket_54.png",
+      "name": "music_jacket_54.png",
+      "file": "T7NNFJKQZIT7RTG75CTX364PAQ",
+      "size": 490285
+    },
+    {
+      "id": "root/assetbundles/music_jacket_55.png",
+      "name": "music_jacket_55.png",
+      "file": "SILG6ZJ2V2J4VN3BHUBNIBQXJM",
+      "size": 484545
+    },
+    {
+      "id": "root/assetbundles/music_jacket_56.png",
+      "name": "music_jacket_56.png",
+      "file": "IE7S4LKY6VGR5ICH3MEHTUFRMI",
+      "size": 278249
+    },
+    {
+      "id": "root/assetbundles/music_jacket_57.png",
+      "name": "music_jacket_57.png",
+      "file": "ZMEXWZPIZN3MU4WSQGNIKDEFKQ",
+      "size": 451529
+    },
+    {
+      "id": "root/assetbundles/music_jacket_58.png",
+      "name": "music_jacket_58.png",
+      "file": "XS2RA4ROYU6T44TY3TJLCBBGAA",
+      "size": 457629
+    },
+    {
+      "id": "root/assetbundles/music_jacket_59.png",
+      "name": "music_jacket_59.png",
+      "file": "UCJMTUMC2CCITKFNHAIHTLBEIY",
+      "size": 443545
+    },
+    {
+      "id": "root/assetbundles/music_jacket_6.png",
+      "name": "music_jacket_6.png",
+      "file": "3AGS7ELD6TIHBH3HUN2S5BWSOE",
+      "size": 329416
+    },
+    {
+      "id": "root/assetbundles/music_jacket_62.png",
+      "name": "music_jacket_62.png",
+      "file": "HPLHBORWTCP23AS3VBRLR5VOMM",
+      "size": 455295
+    },
+    {
+      "id": "root/assetbundles/music_jacket_63.png",
+      "name": "music_jacket_63.png",
+      "file": "B3LRU63Q4JW7CB2BH25IDXFRFU",
+      "size": 508857
+    },
+    {
+      "id": "root/assetbundles/music_jacket_7.png",
+      "name": "music_jacket_7.png",
+      "file": "JWQ257TFOPTIJA6OEG6H6GFFGI",
+      "size": 374391
+    },
+    {
+      "id": "root/assetbundles/music_jacket_71.png",
+      "name": "music_jacket_71.png",
+      "file": "YRWDS5XZVUZRV7TR5DOLH4EPHA",
+      "size": 320196
+    },
+    {
+      "id": "root/assetbundles/music_jacket_75.png",
+      "name": "music_jacket_75.png",
+      "file": "IKYHSAHVVJICQWTTQOA6NZJIEU",
+      "size": 453594
+    },
+    {
+      "id": "root/assetbundles/music_jacket_8.png",
+      "name": "music_jacket_8.png",
+      "file": "TMOEOZQFVX3UJGYBHTYMHG7ZXI",
+      "size": 219701
+    },
+    {
+      "id": "root/assetbundles/music_jacket_82.png",
+      "name": "music_jacket_82.png",
+      "file": "64PTXJZ36KMSGAKRIICJCJXDNQ",
+      "size": 467554
+    },
+    {
+      "id": "root/assetbundles/music_jacket_85.png",
+      "name": "music_jacket_85.png",
+      "file": "VD55OBPOHBFJNG5D2K65JB3J74",
+      "size": 445261
+    },
+    {
+      "id": "root/assetbundles/music_jacket_86.png",
+      "name": "music_jacket_86.png",
+      "file": "FOAJ3E6CKTEWO4FTWEA65WTE3A",
+      "size": 159262
+    },
+    {
+      "id": "root/assetbundles/music_jacket_87.png",
+      "name": "music_jacket_87.png",
+      "file": "Z7R6BKFX2Z3Y3DAF5SABBSKJZ4",
+      "size": 391137
+    },
+    {
+      "id": "root/assetbundles/music_jacket_9.png",
+      "name": "music_jacket_9.png",
+      "file": "BTZJECCK3TMDIO5E5TNLFUNWHE",
+      "size": 405171
+    },
+    {
+      "id": "root/assetbundles/music_jacket_95.png",
+      "name": "music_jacket_95.png",
+      "file": "WIDU3CVKZA5PPBT45OABBP6Y4M",
+      "size": 509069
+    },
+    {
+      "id": "root/assetbundles/music_jacket_96.png",
+      "name": "music_jacket_96.png",
+      "file": "QT5CBTUVZFY6HGHQR6M3CJQAMM",
+      "size": 352373
+    },
+    {
+      "id": "root/assetbundles/music_jacket_97.png",
+      "name": "music_jacket_97.png",
+      "file": "SDE44C2DK3BYTXCYZLBD63OKVI",
+      "size": 406143
+    },
+    {
+      "id": "root/assetbundles/music_jacket_98.png",
+      "name": "music_jacket_98.png",
+      "file": "G5B4C3VH4NOAQVNOFQMZKD6HSI",
+      "size": 465168
+    },
+    {
+      "id": "root/assetbundles/music_jacket_shinyrunway.png",
+      "name": "music_jacket_shinyrunway.png",
+      "file": "XCVBYXF6TPLBP22N23BBYA7IYM",
+      "size": 206514
+    }
+  ],
+  "master_exact_hits": {
+    "RunwayBgms": [
+      {
+        "field": "CueSheet",
+        "value": "bgm_ShinyRunway2025",
+        "offset": 2808948,
+        "id": 1
+      }
+    ]
+  },
+  "master_exact_fields": [
+    [
+      "RunwayBgms",
+      "CueSheet"
+    ]
+  ],
+  "title_background_context": [],
+  "localize_bgm_tables": {
+    "mlLiveSetting_SoundBGM": 1,
+    "mlRunway_BgmName": 93,
+    "mlRunway_BgmSettingPopup": 1
+  },
+  "runway_records": 93,
+  "theme_cover_candidate": "music_jacket_shinyrunway.png",
+  "theme_cover_file": "XCVBYXF6TPLBP22N23BBYA7IYM",
+  "conclusion": "Only same-version index/mapping evidence; title backgrounds, UI icons and name hits are not verified covers. No ordinary BGM cover assignment.",
+  "scope": "offline metadata only; no new game bundle or audio decoded",
+  "index_sha256": "788b75236734765c5b029eb926a9fc7a81477df908016558eb98104028d0cded"
+}

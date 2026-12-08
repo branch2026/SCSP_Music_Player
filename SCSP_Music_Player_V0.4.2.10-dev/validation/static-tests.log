@@ -1,0 +1,32 @@
+test_10000_random_inputs (test_smooth_scroll_model.ScrollModelTests.test_10000_random_inputs) ... ok
+test_native_bar_ranges (test_smooth_scroll_model.ScrollModelTests.test_native_bar_ranges) ... ok
+test_wheel_modes (test_smooth_scroll_model.ScrollModelTests.test_wheel_modes) ... ok
+test_build_no_new_dependencies (test_v038_contract.ContractTests.test_build_no_new_dependencies) ... ok
+test_demo_is_test_only (test_v038_contract.ContractTests.test_demo_is_test_only) ... ok
+test_end_state_and_manual_seek (test_v038_contract.ContractTests.test_end_state_and_manual_seek) ... ok
+test_index_selection (test_v038_contract.ContractTests.test_index_selection) ... ok
+test_portable_settings (test_v038_contract.ContractTests.test_portable_settings) ... ok
+test_merge_and_refresh (test_v040_contract.Integration.test_merge_and_refresh) ... ok
+test_modal_and_confirmation (test_v040_contract.Integration.test_modal_and_confirmation) ... ok
+test_portable_build_and_runtime (test_v040_contract.Integration.test_portable_build_and_runtime) ... ok
+test_portable_no_python_install (test_v040_contract.Integration.test_portable_no_python_install) ... ok
+test_download_full_selected_categories (test_v0421_contract.LayoutAndDownload.test_download_full_selected_categories) ... ok
+test_summary_real_newline (test_v0421_contract.LayoutAndDownload.test_summary_real_newline) ... ok
+test_transport_no_scroll_and_fit (test_v0421_contract.LayoutAndDownload.test_transport_no_scroll_and_fit) ... ok
+test_cooperative_cancel (test_v0422_contract.DownloadUi.test_cooperative_cancel) ... ok
+test_progress_and_names (test_v0422_contract.DownloadUi.test_progress_and_names) ... ok
+test_bound_and_transport (test_v0423_contract.ConcurrentUi.test_bound_and_transport) ... ok
+test_summary_and_report (test_v0423_contract.ConcurrentUi.test_summary_and_report) ... ok
+test_workers_and_categories (test_v0423_contract.ConcurrentUi.test_workers_and_categories) ... ok
+test_all_runscript_wrappers_supply_required_progress (test_v04241_contract.BuildFix.test_all_runscript_wrappers_supply_required_progress) ... ok
+test_hotfix_version (test_v04241_contract.BuildFix.test_hotfix_version) ... ok
+test_bundled_files (test_v0424_contract.Bundling.test_bundled_files) ... ok
+test_ui_and_engine (test_v0424_contract.Bundling.test_ui_and_engine) ... ok
+test_default_and_legacy (test_v042_contract.CategoryUi.test_default_and_legacy) ... ok
+test_download_controls (test_v042_contract.CategoryUi.test_download_controls) ... ok
+test_filter_public_cover (test_v042_contract.CategoryUi.test_filter_public_cover) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.110s
+
+OK

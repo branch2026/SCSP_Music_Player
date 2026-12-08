@@ -1,0 +1,1452 @@
+{
+  "resource_version": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+  "index_sha256": "788b75236734765c5b029eb926a9fc7a81477df908016558eb98104028d0cded",
+  "legacy_zip_sha256": "c77f4f9e7ad3f60a29c4bc7f5a29559acc1b63bc391b5489f42f56a33998392b",
+  "observations": {
+    "missing": 23,
+    "inspected": 29
+  },
+  "objects": {
+    "objects": 480,
+    "parsed": 480,
+    "textures": 98,
+    "previews": 98
+  },
+  "classes": {
+    "142": 29,
+    "213": 99,
+    "28": 98,
+    "687078895": 1,
+    "114": 104,
+    "222": 37,
+    "1": 56,
+    "224": 56
+  },
+  "reference_counts": {
+    "local": 1690,
+    "null": 394,
+    "external_file": 290
+  },
+  "cross_bundle_reference_summary": {
+    "missing_bundle": 234,
+    "resolved": 56
+  },
+  "texture_inventory": [
+    {
+      "bundle": "27ISFRRXBZYHEHUOD6EQOA3N6I",
+      "name": "music_type_icon_7",
+      "path_id": "5481890774052543905",
+      "format": 25,
+      "file": "27ISFRRXBZYHEHUOD6EQOA3N6I_0_5481890774052543905.png",
+      "stream_sha256": "0c5fa34b356bfa4c9cfcc306d31e51df3fa7151723d6044becc734b4cc5a3b30",
+      "rgba_sha256": "e2629170a651acb2e261699c376f44f9a19d8ef31059463bbe1dd36d8968717a",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA",
+      "name": "music_type_Ico_attribute_4",
+      "path_id": "1888981500682303062",
+      "format": 25,
+      "file": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA_0_1888981500682303062.png",
+      "stream_sha256": "0b2ab203f31d1f1ec274954c57e9bbb3dc8eb2c1b55ba77b87a91f5245fb0fe3",
+      "rgba_sha256": "d4b7dc4373e522264633987295369086848dbe331ed28ae9abc71a0335ee96b5",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "5OTWZ5YCUQ7F6EGFXMRPJ7MV5A",
+      "name": "music_type_icon_gray_5",
+      "path_id": "4917797956556032186",
+      "format": 25,
+      "file": "5OTWZ5YCUQ7F6EGFXMRPJ7MV5A_0_4917797956556032186.png",
+      "stream_sha256": "90f3bf4ba71c7a368222d1dc721fa447cf0a133607089ca7c969a6d2f379831d",
+      "rgba_sha256": "36f7bcd594bff36497b08172d30fbe285ebdfcf0f0c79926656e8157f8cae531",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "62SLFW4NT5LRUZWDSWSHDP3RIA",
+      "name": "music_type_icon_gray_7",
+      "path_id": "-1417875336605282761",
+      "format": 25,
+      "file": "62SLFW4NT5LRUZWDSWSHDP3RIA_0_-1417875336605282761.png",
+      "stream_sha256": "b209c0c66971d2af655a76715683ecc6ef02f4b520a7ad95a1289e5b5e59a705",
+      "rgba_sha256": "86ea0c9fbe7d1fc33ae43429974f1e72f2dae53fd8ba757133260adc940886d3",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "6AJMK7N4DRQM4TOJEJN42G526Y",
+      "name": "music_type_icon_gray_2",
+      "path_id": "-2407465648169115048",
+      "format": 25,
+      "file": "6AJMK7N4DRQM4TOJEJN42G526Y_0_-2407465648169115048.png",
+      "stream_sha256": "702a422aaea404eeea735d1d02b7e96d31c0186539f68933b8f7aaa31f07f5e5",
+      "rgba_sha256": "2ae1f72e3571e37be1ea0a882ac0f346ecfdfc2e5154f49cfce223f573e7b891",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_mv",
+      "path_id": "-9158800972808155874",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-9158800972808155874.png",
+      "stream_sha256": "2f129137fbc7b93e5a6b15205c3812adde7e9ae13b9c99cf037f4fa30674ee91",
+      "rgba_sha256": "7c066efddbfd73435946e5db84df4d76350ab21b69884e401eff47036f751cc1",
+      "width": 64,
+      "height": 64
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_easy_select",
+      "path_id": "-8683674514216544587",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-8683674514216544587.png",
+      "stream_sha256": "ecdf1b02ae86a9d2c29ad7be81a6a7f23e742f02f7f6492fa4cedf80eec8fe57",
+      "rgba_sha256": "8ed4261b9b5bd3ef355a5e2031ba76e2a46567e0aeab29825861dd2ce681e686",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_expert_select",
+      "path_id": "-8384707975564911873",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-8384707975564911873.png",
+      "stream_sha256": "f339fa876f80ed1155fcfc43e82ec1761b35cfcfcaafba32d53587eefd93d59b",
+      "rgba_sha256": "0453247c7a4fb978ba1c954ef89fdb1e63d669df3b192c08c3efad564c194ce1",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "img_equalizer_pink",
+      "path_id": "-8375216232209397234",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-8375216232209397234.png",
+      "stream_sha256": "a96b56202ae7c08476a3f530fe95bffd47287f4faad16a106769a125117a02d6",
+      "rgba_sha256": "c4d2adbfd24611786107815736507dfc1a90834ea6de356b8a9c6f88ea71a587",
+      "width": 40,
+      "height": 47
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_Rate_07",
+      "path_id": "-7968836719255365743",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-7968836719255365743.png",
+      "stream_sha256": "a7b4ada64ecc8612b2fc94b1e638200b7e07f4dcd95ed31f14618a36d7e6df72",
+      "rgba_sha256": "9170e5cb2eacb9163ad0c8efd23720a26de782c5b537da339b47057debc792b3",
+      "width": 870,
+      "height": 164
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_TechnicalRate_06",
+      "path_id": "-7670939330918421503",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-7670939330918421503.png",
+      "stream_sha256": "ef7042f2c1f94c00cb8b92d2641cce57206194efe73178e9995f762d7b9cd4e9",
+      "rgba_sha256": "1b5004b65b936995b782ae3b92e9aec002740edf96cf0427dec5485230883658",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_rate_tech_switching",
+      "path_id": "-7526116161213384596",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-7526116161213384596.png",
+      "stream_sha256": "062538e64d2310d8e1f8b383d08ab5987e715213b8219aaea415b2a4daba0866",
+      "rgba_sha256": "64f702255c3dd114a0847e0d2015c0c0898a125bf0085886d1b440b316b0f07d",
+      "width": 70,
+      "height": 70
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_TechnicalRate_02",
+      "path_id": "-7409172109968322733",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-7409172109968322733.png",
+      "stream_sha256": "112d805653df645266ade66ac12417d800188900efd8da063a855a7546f0aa9c",
+      "rgba_sha256": "6df5a0360c962e6d9232717c4d48ec0414a2910fe2b3a1b96c7d24ed76ebc173",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_rank_C",
+      "path_id": "-7295681354436820329",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-7295681354436820329.png",
+      "stream_sha256": "17c35fa65466331b86b0715164f4f1e89cc8d0ece3dd3c415ebc0076e39a9ea9",
+      "rgba_sha256": "f65eea28120426354b4a84c6b2aabfad68b2bf24c7c203c003d7a30691066a7c",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_rateStar",
+      "path_id": "-7244310951195967571",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-7244310951195967571.png",
+      "stream_sha256": "6b2e28f6c05b07e2e0b3bc87a44242de1a3263af4714d81f5ddeca96256d2b33",
+      "rgba_sha256": "a571bcb598d1d2960956d859f6ee58e6a56249a2f5dc857181693a8d893ede06",
+      "width": 32,
+      "height": 32
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_Rank_D",
+      "path_id": "-6786768471428176643",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-6786768471428176643.png",
+      "stream_sha256": "2f3612806a718a0b013018210cea2d629c7672f2f0a1696310bda59d8a901f85",
+      "rgba_sha256": "7825ac67bf2333d9362ef2a6db627a2403f654b4800e23dfbb091393ea0282c2",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "sactx-1-1024x1024-BC7-MusicSelection-ab282d15",
+      "path_id": "-6774589825341278776",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-6774589825341278776.png",
+      "stream_sha256": "42cae311af9e97e8be42e97d448532fc644893f3987c9ef688bd4427f61a0f3f",
+      "rgba_sha256": "b539dc3bd424313e4d3d03ff1af9b57a992c79f64564071a6c47aa79fdc91dd3",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_HighScoreRate_03",
+      "path_id": "-6768480824703376387",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-6768480824703376387.png",
+      "stream_sha256": "25afc71e858944f9ebbafeea2d779444ab59568a07d5f37dbe8135e46ee84aa0",
+      "rgba_sha256": "f62476111bf7bf0cdccc6498d5229b036438ace6494c1cad7deee5f27b5fae98",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_rank_B",
+      "path_id": "-6740076768837222539",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-6740076768837222539.png",
+      "stream_sha256": "6921913e7ba265b172648a9a0e113786af8e4445ae4b13a1753ad3c9a7963381",
+      "rgba_sha256": "1182f8b437c12dc067a994f9ac67d685d5cf0ea4a45349aea4d9a11c25eb3618",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_hard_select",
+      "path_id": "-5670575193964401677",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-5670575193964401677.png",
+      "stream_sha256": "6005ccdc87e71a5ed95eb9517d87e27ad7a4acaa7d5d8312653a0d03f9d152ce",
+      "rgba_sha256": "4f5888055e9995d30a0ead82ac7efe6e0f25fdc54e30600898b8dc8e4d027f85",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_sub",
+      "path_id": "-5602180547407375112",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-5602180547407375112.png",
+      "stream_sha256": "ee6a2e5999da53cbdf92e9a9506ead0092e865d658f9571e0a2980d8981a8cdf",
+      "rgba_sha256": "d67b3168ffd2cde6ba90fcd9d9ded88a0b4ada3334e99313c1ae253f32eecbc1",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_cdJacket",
+      "path_id": "-5130442769934261795",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-5130442769934261795.png",
+      "stream_sha256": "63d450824630c5cc4a6b38757679b072999fe24585523f1f9a63fe0f34fa29a0",
+      "rgba_sha256": "c4db599b1f3c0e6b747351cccb0818619f48d0c0111ece1a73a85ac2295b79f6",
+      "width": 168,
+      "height": 168
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "img_equalizer_blue",
+      "path_id": "-4352556970160518796",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-4352556970160518796.png",
+      "stream_sha256": "7edb84f80f34995aa05d64b37a43b17ebf526a1e9b3fee05bf7145bd46088e03",
+      "rgba_sha256": "c0ecf86168688585b5fc5c8ad4c6adfba33b3c9092d843a7778212388a4e484f",
+      "width": 40,
+      "height": 47
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_expert",
+      "path_id": "-3839086720652078737",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-3839086720652078737.png",
+      "stream_sha256": "5ddff438595358cf65074263f1e03677827313e1e2d3b6e06907bd8856726df7",
+      "rgba_sha256": "acf798a0d9744e0f0629f815d53024a84b98c14365fc587dece8284b0ed7f9b2",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_musicSearch_on",
+      "path_id": "-3341432171605699501",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-3341432171605699501.png",
+      "stream_sha256": "38be88cf5fc3158d6ef5551af1082fc37147a8cd5ca308a79fbe69880a7b56c7",
+      "rgba_sha256": "1ccd367216030f229f64d2a37c4910e9586a1895f0cb8d125a4c92522fdc16df",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_favorite",
+      "path_id": "-3093937229156797646",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-3093937229156797646.png",
+      "stream_sha256": "1e351e73a60bb2b33f726258533355a3cb4d8cb2d96481929146a09256601fc0",
+      "rgba_sha256": "63c6286159edc3909e0fcfd031a31e23d180efe4cdcaa6f8ae7b3b8f3d735d11",
+      "width": 172,
+      "height": 172
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_unit_general",
+      "path_id": "-2969349272647540680",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-2969349272647540680.png",
+      "stream_sha256": "fef3d150f15c25b77880c47bc931e5bd2482a9ac3152957c8ca177a4d4cdd0df",
+      "rgba_sha256": "4ecd1b92a21d4d5eb849308ce8a5791a6d50b8943637496228eeeb1b14ad19de",
+      "width": 1076,
+      "height": 836
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_HighScoreRate_05",
+      "path_id": "-2583928224929808726",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-2583928224929808726.png",
+      "stream_sha256": "a13f376b785c208da007ff40eff13789448ec6280c841dfdc97f79804ee7cd5e",
+      "rgba_sha256": "7cb6e134c6b0dee67e8e5b1ad6d7397e8759138c69146c4cddb615bad8b50e77",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_TechnicalRate_04",
+      "path_id": "-2256110579785915378",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-2256110579785915378.png",
+      "stream_sha256": "2c58cc3d7db75f1258ff00f9fa405b5087ac96d3406ce31e652c834a66adbb95",
+      "rgba_sha256": "a113e8c6efc8ff0432d4009b91c186d0b2d73dcc964abf2548a1d9513f059394",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_master_select",
+      "path_id": "-1616783511133010518",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-1616783511133010518.png",
+      "stream_sha256": "2597114ae4bba28a5a8cbd41b81f2ab5dedb9b1d40d818c038e0804f11b10a9e",
+      "rgba_sha256": "e1392c7df89294972a1e64e6a35891178eae2e4a023a62436f48eea233a3b785",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_musicList",
+      "path_id": "-1218479865882062477",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-1218479865882062477.png",
+      "stream_sha256": "086167518a0e717dc90a75c53cd055a923ef91502ea7ce23a22f819463175c54",
+      "rgba_sha256": "611ba2dfd813c8884d2e71c0101cb9979791aafbc0f1cd57a609fffd486676ac",
+      "width": 230,
+      "height": 230
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_hard",
+      "path_id": "-894436140306590691",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-894436140306590691.png",
+      "stream_sha256": "9ac5d35390673184ede939eafeb577c8369f26d305a6be7c2bda6640b0f2f37f",
+      "rgba_sha256": "e57cedb55d20505a2ffef865ed1f8290ecb3e3cfa836db9684795a1642552bda",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_favorite_on",
+      "path_id": "-738429447039933866",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-738429447039933866.png",
+      "stream_sha256": "63bade48a840f91316af10119ee689317bffdc2f9e9920c431883d9ed41e05e4",
+      "rgba_sha256": "0007ff6c53dd4a5f8c6d64194aa642b048a53337b4c82b517ae4a6029c1f7877",
+      "width": 84,
+      "height": 84
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_musicInfo",
+      "path_id": "-540029553146740946",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_-540029553146740946.png",
+      "stream_sha256": "efd6c33adbe32082b7f23bd45fd62148e4c39886a084cabfbacb926b640b3d62",
+      "rgba_sha256": "0c9d237ddfb88d28046103a3f88f7bf14f42328742d83a0dbc7d0e3e2d8ca342",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "deco_cdJacketUnderline",
+      "path_id": "49045736899448063",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_49045736899448063.png",
+      "stream_sha256": "a82bc25411652d99142466a44004a0384f5ff62a3fa8513930e9fa99a5e09f01",
+      "rgba_sha256": "a82bc25411652d99142466a44004a0384f5ff62a3fa8513930e9fa99a5e09f01",
+      "width": 640,
+      "height": 33
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "sactx-0-2048x2048-BC7-MusicSelection-ab282d15",
+      "path_id": "214656133383828936",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_214656133383828936.png",
+      "stream_sha256": "3b3ea0028c5c2386aa9daec740694cb458243c22b5690646a1d2c4986ad77422",
+      "rgba_sha256": "c3ccabb50e0f8a27fe01b551505c62c1b5746da2201c29fa6a70463ba8a1516a",
+      "width": 2048,
+      "height": 2048
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_Reward",
+      "path_id": "265407646486249433",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_265407646486249433.png",
+      "stream_sha256": "d660801cb096cd98d3a66d0ff2a68484d2b37662405516bb26c0a6a216070465",
+      "rgba_sha256": "b2f69ca9c7a3594f628365f9b65c0686a96ecd41e9c04f8e168b120df1dce41d",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_musicSwitching",
+      "path_id": "427385379135257999",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_427385379135257999.png",
+      "stream_sha256": "1877c86169dec9f9bd02709f8ed6477170a2841e36f36c6652aa26a99d827917",
+      "rgba_sha256": "ced2c6c32ce0df8dfc53eb80b9069c053cc8df242e070315f89110909b0e281c",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_normal",
+      "path_id": "454260950478825313",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_454260950478825313.png",
+      "stream_sha256": "4d0acc48bfadbbbcfad0d662e47d7f0ffe1bb91aec806482278aa312b843471b",
+      "rgba_sha256": "830f99115dabac9372d4cfd49706a1a4c734f50c45c81a61453ec0c554e0994a",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_easy",
+      "path_id": "633563736879509559",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_633563736879509559.png",
+      "stream_sha256": "c2ce559b372e348686e8cae92e6243456619f6a293cccdf4d3d0fb3f989da5d9",
+      "rgba_sha256": "2a140469a32bab16ea04f5a7da0a61cf9d1e43168d7f6d20e8335ebcc9ff4f93",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_HighScoreRate_06",
+      "path_id": "662404225750679132",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_662404225750679132.png",
+      "stream_sha256": "81eee0403eaf02fe41c1e3883879e7384bd8cf6ed765368e52505eaf44eef330",
+      "rgba_sha256": "05115c2966149d42ce902c87d521aeed7ac5b25c56c8ee22d8bb60e79ba5aa5f",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_Rate_01",
+      "path_id": "972282546007972804",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_972282546007972804.png",
+      "stream_sha256": "bb748793c505a1fb6975cf90aed28e0098b9240cac21f8aeabda9c2b117ae489",
+      "rgba_sha256": "e238c6e96b5690ad2ff783a4d1b78d8644f4e1cfdca62cd1e76a9749e93ad397",
+      "width": 870,
+      "height": 164
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_rate_high_switching",
+      "path_id": "1064742571194680693",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_1064742571194680693.png",
+      "stream_sha256": "b6108a1f77482820348ce2a11e67a070b8bf94b9b3aa9aa0ad9d13991e8b98d7",
+      "rgba_sha256": "ac80aa368e0b22ee8a8a2572439cd65fe9922dba3c2d833aa7e23bb4e7812c77",
+      "width": 70,
+      "height": 70
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_Rate_09",
+      "path_id": "1440105205511365927",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_1440105205511365927.png",
+      "stream_sha256": "838035c03690ad42223185ae0bdea0088a1ffea25e8320908cffc7c8ca86189a",
+      "rgba_sha256": "8cbbeefd0215e29f58ba2d99dc619b3f3b2b5ddc6ca21730b4c4e5d25d525366",
+      "width": 870,
+      "height": 164
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_Rate_04",
+      "path_id": "1485459495403027462",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_1485459495403027462.png",
+      "stream_sha256": "fc03438efd853560855ea0809267d0fc4ef57492f3483cb72f526dea1dd50068",
+      "rgba_sha256": "2de6693c992b45681df42a23b39e81516140bda05211fb4ff8da3b3ee208417f",
+      "width": 870,
+      "height": 164
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_HighScoreRate_01",
+      "path_id": "1544643066204524689",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_1544643066204524689.png",
+      "stream_sha256": "a4c1cec6d5635360727b47fc67a76780c27ce55f01cdf96674e81ca102f95782",
+      "rgba_sha256": "fa92bb0f1b041beab65dfe6365bc0b839d87973f482041d94ed4b48539284c2e",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_favorite_off",
+      "path_id": "1818060545408438467",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_1818060545408438467.png",
+      "stream_sha256": "df0e14e98ff9f2f0c26ebafae8dfaa4a7b77acdae8304bf3b7b4886276086c2e",
+      "rgba_sha256": "6e504554669d766c3a39f7a569778881c713eeded2d09c206d7ad023350b80fa",
+      "width": 84,
+      "height": 84
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_HighScoreRate_09",
+      "path_id": "2164274668846802050",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_2164274668846802050.png",
+      "stream_sha256": "99e84af648042a047209acf6c0534138fe178badd41eacf27cb606bff88ddd91",
+      "rgba_sha256": "f07b60dbb3c29263bb397a0ec8d7a4bf8892436958ffbc3deb0e81fc7ee70bd6",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "img_noImage_inFrame",
+      "path_id": "3216270895955613378",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_3216270895955613378.png",
+      "stream_sha256": "1bebf270ffdaa541d71786ad8a7f7619ab091c8ea642e0292a91fed7b2ad87a4",
+      "rgba_sha256": "43ee9d03ab68768a8cacc01b0f0673ac065f55aa958d7a45bbac4c0c5ba738a5",
+      "width": 16,
+      "height": 16
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_HighScoreRate_04",
+      "path_id": "3368526629369348537",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_3368526629369348537.png",
+      "stream_sha256": "76e43df97b793b63592fe01d78b6a76335ce0c0938d9431d4f16d166cb3070a4",
+      "rgba_sha256": "e99e1bca93079e3e54103bd4a3c7e1e43205b42fcd788abae477e35c3d5c10ef",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_Rate_02",
+      "path_id": "3487729231281849098",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_3487729231281849098.png",
+      "stream_sha256": "5e2947add3d113d1828d26d299448667c28cf5fadbefb807b1e01b99bccc53e8",
+      "rgba_sha256": "0265bc8502517017344a886ad479724866ea9228cfd9311831464e3cd630ebd7",
+      "width": 870,
+      "height": 164
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_TechnicalRate_09",
+      "path_id": "3640331762332000594",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_3640331762332000594.png",
+      "stream_sha256": "7a1f045829933c398a8ad8af29df65c930b9bc339f2ce9f701fd304da2f4e571",
+      "rgba_sha256": "624a026f62c7119dd05c669875e1807cdd3eda75109ac8992a1ab2fdd9c19977",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_Rate_03",
+      "path_id": "3747514427313957867",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_3747514427313957867.png",
+      "stream_sha256": "6784a631c318a9475c2f4796ce5b2f8c9fd6ea963e9dfc01cb3c84097c2bb168",
+      "rgba_sha256": "4fd8be144d0cc6fb2a3ae86bf085dca2a79ba338cc7563699b87cfa140e3575c",
+      "width": 870,
+      "height": 164
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_master",
+      "path_id": "3839666489698200739",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_3839666489698200739.png",
+      "stream_sha256": "b4905de85841234c391471a8fd8a2d5dd56bb3dfc7b09ce09d252f007bc633d8",
+      "rgba_sha256": "ff97e4c4bde03ce90a0271c5efa85db1cc6f5e107f26e8d8f13d015cae2b09c8",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_rank_SS",
+      "path_id": "4654469991817183616",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_4654469991817183616.png",
+      "stream_sha256": "792b117fb5a1790ed8894d819e4e23930374a8acd7cfd647bcb61c72956da3d4",
+      "rgba_sha256": "310e976f6c4bb146db3e05db1205497a45529d271872cb68db7276c603039492",
+      "width": 100,
+      "height": 97
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_lv_normal_select",
+      "path_id": "4723422373389254499",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_4723422373389254499.png",
+      "stream_sha256": "5a3dd896c0e4a854bc595d3997cda1e1df56d87ba8ee5f2558b856cdc078dc32",
+      "rgba_sha256": "c2aea9e3ca0825ea56ebf679e6716743550239b9a9a9101c202a040c982994a2",
+      "width": 120,
+      "height": 130
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "bdg_vorcal",
+      "path_id": "5087451728690007961",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_5087451728690007961.png",
+      "stream_sha256": "ff32666fcb6647b2c449b9dd39b3e272bb084d8180b30ef8cdb2fc069eb942a3",
+      "rgba_sha256": "ff574d3ee9eef119fa47a337982b93996afd327f6c3de2bc43297929031ac112",
+      "width": 182,
+      "height": 48
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_rank_A",
+      "path_id": "5090929797162457731",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_5090929797162457731.png",
+      "stream_sha256": "78d391a1500b649434275eb3863601a814df85cfd8133e73065b9af386b9ac81",
+      "rgba_sha256": "154e33dc2d14cd917d2999a10ad5a6126d8af40eb588ad397ca12cae6bdc23bb",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_musicSearch_off",
+      "path_id": "5496369669242288359",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_5496369669242288359.png",
+      "stream_sha256": "fa7d864ac82649a2241cde2f95427ce07ba3ae546421206599e8c0b57bee98a4",
+      "rgba_sha256": "a3d1c638d51a063387d4e9d44122c8f2160388b8aca26352ad392be8a23b28b4",
+      "width": 124,
+      "height": 124
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_rank_S",
+      "path_id": "5983880522900532319",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_5983880522900532319.png",
+      "stream_sha256": "a38fee2155b4713bf1156bd7ccdff8b441ae4d2b54bb193cc3c9bb72053b6ffe",
+      "rgba_sha256": "231bf210accbc28dfe331a29b584828b1bb1ea4e818f0dc1ffc84ad56e12c5f7",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_unit_all",
+      "path_id": "6334032336418026323",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_6334032336418026323.png",
+      "stream_sha256": "ea8ceb3e117af147ff434cef5f663660daf6aa866cb519730dbb79f4267c0bcf",
+      "rgba_sha256": "93c83292a7fb1844ac2fea241ee10216c23f7e05c5f39a7a9a5e29a6a9ac2de5",
+      "width": 1076,
+      "height": 836
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "img_noImage_base",
+      "path_id": "6346536972123255914",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_6346536972123255914.png",
+      "stream_sha256": "9f9d22acf5c13249911b1bca9f65fb2705e9463fabd4255f2f7e7af4b714e5da",
+      "rgba_sha256": "9008bfd6880d9bd4e710aec71cd1674bed7a68cfa2604f1a4b1af011b482466d",
+      "width": 16,
+      "height": 480
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "tab_unit_base",
+      "path_id": "6535020592747802180",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_6535020592747802180.png",
+      "stream_sha256": "e1f9299dab5189da78afb8c98cb36a2c2e5894d5ce8754eea077321b51d8875c",
+      "rgba_sha256": "a1b143e48614f167409d79d0cec37b8f36f22c66c3e638ba962068d465a923d1",
+      "width": 60,
+      "height": 48
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_lv",
+      "path_id": "6694057749863810327",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_6694057749863810327.png",
+      "stream_sha256": "0c4b515dfc46bd34d115e5e24f77f9d9797fb74ff62d601ef570dbfc7bc30a6a",
+      "rgba_sha256": "8c4bbbb7cefe8469a3aa7dfd851e5443034bb4abefe541ef7bc85ebc6b927211",
+      "width": 98,
+      "height": 96
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_TechnicalRate_03",
+      "path_id": "6746685993866050205",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_6746685993866050205.png",
+      "stream_sha256": "55108a7e842f5b728c6022d121c64b9083c562f6f8319881c26cb5ce76416482",
+      "rgba_sha256": "95f91e26200cf5011be262fe8735f80091a4a57ec586c7e31a9d36a46ffe222e",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "img_equalizer_purple",
+      "path_id": "7214274933555870298",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_7214274933555870298.png",
+      "stream_sha256": "58e3ff8be82fe8ef2a214f4ec054b9176b90661217e686d6632da7a463502e35",
+      "rgba_sha256": "9464825b6a0db4deecfc3fc7cd0e18d06b675a09d185bda31a78935a901a883d",
+      "width": 40,
+      "height": 47
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_Rate_06",
+      "path_id": "7313956023535790375",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_7313956023535790375.png",
+      "stream_sha256": "4341c4aa50b4b7e83fe830e4ee2355947ac347f126befb7ebccf7016346e0f1b",
+      "rgba_sha256": "0f807998ddf8f22981de03926144f500ccfafd43f5c4be5c1b857762ee115c69",
+      "width": 870,
+      "height": 164
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_HighScoreRate_07",
+      "path_id": "7384801825671277640",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_7384801825671277640.png",
+      "stream_sha256": "4ddbdad06da0bbfc5222ca63d2e3180f317427cf1c294cc6fc755111281b5761",
+      "rgba_sha256": "d551460cbdd0d171720d29247bb10ccddbe8cec9e143e5f0a98b25ee401cda11",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "tab_unit_select",
+      "path_id": "7442880067937624846",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_7442880067937624846.png",
+      "stream_sha256": "93c68bad11d93ac9cb88bfc283062ef378ee0868116aeea921b6c96769490fe5",
+      "rgba_sha256": "93c68bad11d93ac9cb88bfc283062ef378ee0868116aeea921b6c96769490fe5",
+      "width": 290,
+      "height": 4
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_TechnicalRate_07",
+      "path_id": "7678819880504231584",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_7678819880504231584.png",
+      "stream_sha256": "d3777ac17c392f3f4a4f217d6e24aa6e5908f9636dd84d7af46068b679f4d1a1",
+      "rgba_sha256": "15654328607af484d656b98af0bdf167519f06812ad939591465da6ff061b3b6",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_TechnicalRate_01",
+      "path_id": "8339078329941477063",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_8339078329941477063.png",
+      "stream_sha256": "f650947a48303ce092c9d818a94d00b078b29e6e3c4a513383f685a5530ec039",
+      "rgba_sha256": "24e26a035b7fb50389c20256548037db2be1bcb288c36debfce32d5a3c57e70f",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_ranking",
+      "path_id": "8489219653265581353",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_8489219653265581353.png",
+      "stream_sha256": "9fb682f55e6d4477f16f34aa418d5c7b54d8096400d3fcb08d8bbef8d13d19ce",
+      "rgba_sha256": "900ffd3cd161fadad88f37160bea1d5ac087a352d9e62058fb5c199b03b0d4aa",
+      "width": 48,
+      "height": 48
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "base_Rate_05",
+      "path_id": "8571894116602087932",
+      "format": 4,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_8571894116602087932.png",
+      "stream_sha256": "6966c501e0615fdf7754c2f50ba76e95e92afb68dc4d19d2f985f9c0855f70b6",
+      "rgba_sha256": "2209e2fc574a7caaa1211c8894a63994c14f51bba35ab574043539bd7a398282",
+      "width": 870,
+      "height": 164
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "btn_musicList_select",
+      "path_id": "8618490912647921084",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_8618490912647921084.png",
+      "stream_sha256": "f6fd390e41f7214d3f43d797ea18ec48105ff587b52dd9c863baaf3b67adcbb2",
+      "rgba_sha256": "a1405b41b4203325de90dbb9866bb4de395e4976c6d2132a440a5585e46f9131",
+      "width": 1120,
+      "height": 312
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_HighScoreRate_02",
+      "path_id": "9080688580827726750",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_9080688580827726750.png",
+      "stream_sha256": "3c68867258a67e68a5580a917273a1464c192624422d0d30de9a408d93c4499b",
+      "rgba_sha256": "c16bb306c59bcb6ef90dea1e89b7871ec6aa39c5d8cba662b86d9b78d10a5e5b",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "name": "ico_TechnicalRate_05",
+      "path_id": "9159756517566416907",
+      "format": 25,
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4_0_9159756517566416907.png",
+      "stream_sha256": "ae42082ca036d6e9651c04b948cdf8f27dbb41a8143217dfbc00b3fae4252161",
+      "rgba_sha256": "4624c94d0f8518af131422514585f5d5b400d8939a6566d791fbc7d5ea92d596",
+      "width": 112,
+      "height": 112
+    },
+    {
+      "bundle": "7YPMDOYHGLQXQCAJB2ZXUYHCJI",
+      "name": "ico_BGMsetting",
+      "path_id": "-4498659157687809335",
+      "format": 25,
+      "file": "7YPMDOYHGLQXQCAJB2ZXUYHCJI_0_-4498659157687809335.png",
+      "stream_sha256": "0b13c5875db68c80410a4b6594f45846e9097d08a38bb77e040970e775eea403",
+      "rgba_sha256": "b15032b89f96f9e3b2ce972263f0deafb5dc4200e0b23326c8c7727f83aa119c",
+      "width": 80,
+      "height": 80
+    },
+    {
+      "bundle": "BBO7WPA4R6L5YLFYIOXJRKQS5Q",
+      "name": "music_type_icon_4",
+      "path_id": "-1398127835478042630",
+      "format": 25,
+      "file": "BBO7WPA4R6L5YLFYIOXJRKQS5Q_0_-1398127835478042630.png",
+      "stream_sha256": "b506a4f92d5a91ad65eb6224d474be4fa762a66ecd9a810983f78702c35ff05b",
+      "rgba_sha256": "3c0c6fb40b7b17cf74c77d9914cf56457170eb31cd00b4f5a234220f12565039",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "BW52R3HLTMNXQ546SAP34IT7SE",
+      "name": "music_type_icon_71",
+      "path_id": "-2298414609372954131",
+      "format": 25,
+      "file": "BW52R3HLTMNXQ546SAP34IT7SE_0_-2298414609372954131.png",
+      "stream_sha256": "22d2913992d20f39bdd8f02d16497d31ff6700840cc7518440f8d10510d3f24a",
+      "rgba_sha256": "0303766b9969a15fd2773b952058b5623e8416cc5f95c830be64abcefda1eb8b",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "FKLEAFOHU3EYGKWSSSIATCF72Q",
+      "name": "music_type_icon_2",
+      "path_id": "7489987705436951191",
+      "format": 25,
+      "file": "FKLEAFOHU3EYGKWSSSIATCF72Q_0_7489987705436951191.png",
+      "stream_sha256": "a30d26b198b0c28338fb0f0c3309b29d4c07e9fb894f8b36ec406a62b7e0cb6b",
+      "rgba_sha256": "ad5eecb37a15f5127c11406da01d561fc3b2f248f88ee63523512cc993b5ed2d",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "FTIOU4WVNSFPNHCOHE57Z5BE5U",
+      "name": "music_type_icon_6",
+      "path_id": "4982907507779733826",
+      "format": 25,
+      "file": "FTIOU4WVNSFPNHCOHE57Z5BE5U_0_4982907507779733826.png",
+      "stream_sha256": "30e5c221fe33f192dd1c0a5d3fa5fa6e8bbd8136303e376496b8e131b0fe4e2a",
+      "rgba_sha256": "df9bd2c23e0f8bf5bad9ba53c03a2e408fe937da1288825dc431769f09784d8d",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "FZHOZL7KB2AB4NWHWDQ6UQ3AHE",
+      "name": "music_type_icon_5",
+      "path_id": "-7885555603852940917",
+      "format": 25,
+      "file": "FZHOZL7KB2AB4NWHWDQ6UQ3AHE_0_-7885555603852940917.png",
+      "stream_sha256": "297f82774f5a02ec6d24839c3c807ed207eb11ebf34ae326d30762b29e37aa21",
+      "rgba_sha256": "9e77382aae21cd0973b2ddb7113657a4982f7138422224800e5a95006cf3cc09",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "GSPRYIOX42NYKPHNLD22Q45A5Q",
+      "name": "music_type_icon_8",
+      "path_id": "1328005739660868105",
+      "format": 25,
+      "file": "GSPRYIOX42NYKPHNLD22Q45A5Q_0_1328005739660868105.png",
+      "stream_sha256": "33623e91f082b25b3a2f86b3728a05eb87dc1735c038cc3f1af45fe84ea9c4f2",
+      "rgba_sha256": "f83d03b8efd818c6becf29ef4f743c4c573a0a295726cae3d594b226497aab56",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "HDG42OFY6AG7LBXBSF2OIZW36A",
+      "name": "music_type_icon_gray_8",
+      "path_id": "-4967865180178120832",
+      "format": 25,
+      "file": "HDG42OFY6AG7LBXBSF2OIZW36A_0_-4967865180178120832.png",
+      "stream_sha256": "917bb39f06b1031ddfa7bd90afce0b5c6e63532bf5eaffef3d455f3b84c08e37",
+      "rgba_sha256": "b0239f91bcc327add68848aa12de710c06843cbb6493cc8bc9be67799891c885",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "HH7JZ73R3YKHRPPAAFLHX4GXZQ",
+      "name": "music_type_icon_50",
+      "path_id": "8647271436553116872",
+      "format": 25,
+      "file": "HH7JZ73R3YKHRPPAAFLHX4GXZQ_0_8647271436553116872.png",
+      "stream_sha256": "36d5b4a5477adad39b74bb6678ef2a0fedebbd0f70715c71b019ac59ab9284b1",
+      "rgba_sha256": "5259e6b5a10d2f9d3a9e650b5a7f98e028ba3a6e7ea976697aeec2cb19015973",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "JWXBSJNF6IWHBW6FF5VNQ7AAWI",
+      "name": "music_type_icon_gray_9",
+      "path_id": "2808872695771309529",
+      "format": 25,
+      "file": "JWXBSJNF6IWHBW6FF5VNQ7AAWI_0_2808872695771309529.png",
+      "stream_sha256": "8584792fbc9a0d6fd54807e9dc99ebf72408ec40870011234cd4559d529402f1",
+      "rgba_sha256": "71ad4a8d7ca9c957c7325d5355c7b46473f723ce773bb88e77283b5ea9fa19c5",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "KGMHO7CDEYQUOM52FD4APOICPM",
+      "name": "music_type_icon_3",
+      "path_id": "2474724467823784258",
+      "format": 25,
+      "file": "KGMHO7CDEYQUOM52FD4APOICPM_0_2474724467823784258.png",
+      "stream_sha256": "97b7788c7c25d43402fa2d0bf222f06034846201cde4de8cf57da79155289694",
+      "rgba_sha256": "73c7c6ebc02ef7cc277e9b2c83bd9d6fd658a1a6ed5821d8b09318693224862e",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "KGTOSCLRF5OOHCWDQ5WMHCPKI4",
+      "name": "music_type_icon_100",
+      "path_id": "-7810843383850253321",
+      "format": 25,
+      "file": "KGTOSCLRF5OOHCWDQ5WMHCPKI4_0_-7810843383850253321.png",
+      "stream_sha256": "ef67a604b646d930f4403e0ace8b52e281f9b029a22659194935c8552423418c",
+      "rgba_sha256": "5ad833afa7fb41d231cee09ebaca069cb2861619d972d3437db2f42e41e33851",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "KZKCUZ4KV3VSPZG3ZN7VHSJJF4",
+      "name": "music_type_icon_9",
+      "path_id": "8673338259823921693",
+      "format": 25,
+      "file": "KZKCUZ4KV3VSPZG3ZN7VHSJJF4_0_8673338259823921693.png",
+      "stream_sha256": "7484e1688ab501ca0e5ebd6e0a4ec1753205fbbafe340dc07c81748ad7d2e13f",
+      "rgba_sha256": "6351f88f50c5911f7e36409a1dd631282aa8b7acf62cbbd224700f3e6926b83b",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "MKNFKEZPOCY5LERR3QV76KCMJ4",
+      "name": "music_type_Ico_attribute_2",
+      "path_id": "-5291205291106719248",
+      "format": 25,
+      "file": "MKNFKEZPOCY5LERR3QV76KCMJ4_0_-5291205291106719248.png",
+      "stream_sha256": "0b7ffc6173f2ac1e0aa4c1e1f4afd266bf7373c79806914b7a661575219c2188",
+      "rgba_sha256": "1c0f05db4e00e814b03e894b2f1ca9345a8c042fad1f3613fd7c005fde49b64c",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "OV6A2WSZV7JKMP2NR2MKBP3DHQ",
+      "name": "music_type_Ico_attribute_3",
+      "path_id": "-7540890750039007805",
+      "format": 25,
+      "file": "OV6A2WSZV7JKMP2NR2MKBP3DHQ_0_-7540890750039007805.png",
+      "stream_sha256": "fd9a39fc247d90f72559b884f0f97bb8e244ec24f94d491c3cf1919f35389588",
+      "rgba_sha256": "c0d451e1de867602fb9107784c94fd6519c4e37e7d2615ed4ea242d7c4606a75",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "PHAJTGIEHRVTEA5JT6OHETHWUQ",
+      "name": "music_type_icon_ShinyRunway",
+      "path_id": "-1805420377891786652",
+      "format": 25,
+      "file": "PHAJTGIEHRVTEA5JT6OHETHWUQ_0_-1805420377891786652.png",
+      "stream_sha256": "d3de5ee604723577be4e6dfd774c8dee16a994114996dc12ee96d46f8781d64d",
+      "rgba_sha256": "7ed38477f5308e58b5d0019c69dee7d5b6126f878bbd370a767c5a36d8c51d47",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "RCTD7SPAVSD3UGA7XHWBCFDUQQ",
+      "name": "music_type_icon_gray_6",
+      "path_id": "-8458582903808883075",
+      "format": 25,
+      "file": "RCTD7SPAVSD3UGA7XHWBCFDUQQ_0_-8458582903808883075.png",
+      "stream_sha256": "2405f3b0061388f018e08332df40fd63a3d3300622ffa957847e9030af28f08a",
+      "rgba_sha256": "4bdfb0494b7f756ae477e870af95eff51cbdbad716fdcff8dbb59a62117e5b7c",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "T7KWPU3CXMBDMZDJE2OUZ7PGYE",
+      "name": "music_type_icon_gray_3",
+      "path_id": "-4683500169098373817",
+      "format": 25,
+      "file": "T7KWPU3CXMBDMZDJE2OUZ7PGYE_0_-4683500169098373817.png",
+      "stream_sha256": "6870615ca33d5d61df7486e3a09aa5a5497be66c5046f1e0a2767cede220c1dc",
+      "rgba_sha256": "a79a40bc6d8a2d190c5f205afb2b608ee858f830b7846ffa23761d5bc95c03d1",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "VTNN2N755QIRVB3HVK3UWU6WWE",
+      "name": "music_type_icon_30",
+      "path_id": "4590007360311894023",
+      "format": 25,
+      "file": "VTNN2N755QIRVB3HVK3UWU6WWE_0_4590007360311894023.png",
+      "stream_sha256": "ef67a604b646d930f4403e0ace8b52e281f9b029a22659194935c8552423418c",
+      "rgba_sha256": "5ad833afa7fb41d231cee09ebaca069cb2861619d972d3437db2f42e41e33851",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "XCVBYXF6TPLBP22N23BBYA7IYM",
+      "name": "music_jacket_ShinyRunway",
+      "path_id": "-3299749231636959550",
+      "format": 25,
+      "file": "XCVBYXF6TPLBP22N23BBYA7IYM_0_-3299749231636959550.png",
+      "stream_sha256": "fd1a9dd0c6840c9138230f334288591687e6d2674cd2bde63c669be7aabdd7fc",
+      "rgba_sha256": "af39dbc7cf3c978a802bd4dd5160331737895b9d68aebc59491c2adbbe329cd0",
+      "width": 720,
+      "height": 720
+    },
+    {
+      "bundle": "XQ2W4LO3AMG2VQRSWQ2HW2EU3I",
+      "name": "music_type_icon_gray_4",
+      "path_id": "5728003960038349060",
+      "format": 25,
+      "file": "XQ2W4LO3AMG2VQRSWQ2HW2EU3I_0_5728003960038349060.png",
+      "stream_sha256": "0b2b88b4c8e6b6225731284f31fb06b759d35e27df602eba81173522257f4c21",
+      "rgba_sha256": "6eb425256f3ce6d8659102513b8663daa21a23232c2b9b38073df5d39db99dba",
+      "width": 100,
+      "height": 100
+    },
+    {
+      "bundle": "YVXUWVESCTIZJGWZ424MX2QTXY",
+      "name": "music_type_icon_1",
+      "path_id": "6313212423785712397",
+      "format": 25,
+      "file": "YVXUWVESCTIZJGWZ424MX2QTXY_0_6313212423785712397.png",
+      "stream_sha256": "69f7243e5370dd007d3346f2061431f3adf19c01e723b8a450bf14a5cc75c288",
+      "rgba_sha256": "f0e452240fa02e13dddb30a72b8e5c31d34accd2f2b3bd6841b8d48d0112589f",
+      "width": 100,
+      "height": 100
+    }
+  ],
+  "atlas_packed_names": [
+    "tab_unit_base2",
+    "base_Rate_05",
+    "ico_rank_SS",
+    "ico_HighScoreRate_10",
+    "ico_favorite",
+    "btn_lv_hard",
+    "ico_mv",
+    "btn_lv_expert_select",
+    "ico_TechnicalRate_05",
+    "ico_HighScoreRate_09",
+    "ico_rank_C",
+    "btn_musicList_select",
+    "base_Rate_10",
+    "ico_TechnicalRate_11",
+    "base_Rate_01",
+    "ico_TechnicalRate_12",
+    "ico_TechnicalRate_07",
+    "base_Rate_11",
+    "btn_favorite_off",
+    "btn_musicSwitching",
+    "btn_lv_easy_select",
+    "btn_musicList",
+    "base_Rate_12",
+    "ico_HighScoreRate_04",
+    "ico_HighScoreRate_02",
+    "ico_rank_S",
+    "ico_TechnicalRate_09",
+    "btn_lv_easy",
+    "btn_musicRandom",
+    "btn_lv_expert",
+    "base_Rate_04",
+    "ico_TechnicalRate_04",
+    "ico_rank_B",
+    "ico_Rank_D",
+    "ico_HighScoreRate_11",
+    "ico_rank_A",
+    "btn_favorite_on",
+    "img_equalizer_purple",
+    "btn_musicSearch_on",
+    "ico_TechnicalRate_06",
+    "ico_HighScoreRate_01",
+    "img_noImage_base",
+    "ico_TechnicalRate_03",
+    "ico_Reward",
+    "btn_lv_hard_select",
+    "ico_rateStar",
+    "ico_TechnicalRate_10",
+    "base_Rate_08",
+    "bdg_vorcal",
+    "btn_musicSearch_off",
+    "ico_TechnicalRate_08",
+    "MusicSelection_Deco_MvLine",
+    "base_Rate_03",
+    "ico_ranking",
+    "base_Rate_07",
+    "tab_unit_base",
+    "ico_HighScoreRate_07",
+    "img_noImage_inFrame",
+    "btn_musicInfo",
+    "ico_HighScoreRate_12",
+    "btn_rate_tech_switching",
+    "ico_HighScoreRate_03",
+    "ico_HighScoreRate_06",
+    "tab_unit_select",
+    "ico_HighScoreRate_08",
+    "base_cdJacket",
+    "base_unit_all",
+    "btn_sub",
+    "base_Rate_06",
+    "base_unit_general",
+    "ico_TechnicalRate_01",
+    "ico_HighScoreRate_05",
+    "base_Rate_09",
+    "img_equalizer_blue",
+    "btn_rate_high_switching",
+    "base_lv",
+    "img_equalizer_pink",
+    "ico_TechnicalRate_02",
+    "btn_lv_normal_select",
+    "btn_lv_normal",
+    "btn_lv_master",
+    "btn_musicTopScroll",
+    "MusicSelection_bdg_LimitedTime",
+    "btn_lv_master_select",
+    "base_Rate_02",
+    "deco_cdJacketUnderline"
+  ],
+  "runway_jacket_evidence": [
+    {
+      "bundle": "Q6PN7QTEIIOKPXNHBC7IUMUX6M",
+      "source_object": "-1464436835698418588",
+      "jacket_ref": {
+        "field": "jacketIcon",
+        "file_id": 0,
+        "path_id": "-847799167139586972",
+        "offset": 32,
+        "target_type": "PPtr<$RawImage>",
+        "resolution": "local",
+        "target_class": 114,
+        "target_name": ""
+      },
+      "texture_refs": [
+        {
+          "field": "m_Texture",
+          "file_id": 0,
+          "path_id": "0",
+          "offset": 88,
+          "target_type": "PPtr<$Texture>",
+          "resolution": "null"
+        }
+      ]
+    }
+  ],
+  "pixel_exact_comparisons": [
+    {
+      "name": "sactx-1-1024x1024-BC7-MusicSelection-ab282d15",
+      "size": [
+        1024,
+        1024
+      ],
+      "rgba_sha256": "b539dc3bd424313e4d3d03ff1af9b57a992c79f64564071a6c47aa79fdc91dd3"
+    },
+    {
+      "name": "base_cdJacket",
+      "size": [
+        168,
+        168
+      ],
+      "rgba_sha256": "c4db599b1f3c0e6b747351cccb0818619f48d0c0111ece1a73a85ac2295b79f6"
+    },
+    {
+      "name": "deco_cdJacketUnderline",
+      "size": [
+        640,
+        33
+      ],
+      "rgba_sha256": "a82bc25411652d99142466a44004a0384f5ff62a3fa8513930e9fa99a5e09f01"
+    },
+    {
+      "name": "sactx-0-2048x2048-BC7-MusicSelection-ab282d15",
+      "size": [
+        2048,
+        2048
+      ],
+      "rgba_sha256": "c3ccabb50e0f8a27fe01b551505c62c1b5746da2201c29fa6a70463ba8a1516a"
+    },
+    {
+      "name": "img_noImage_inFrame",
+      "size": [
+        16,
+        16
+      ],
+      "rgba_sha256": "43ee9d03ab68768a8cacc01b0f0673ac065f55aa958d7a45bbac4c0c5ba738a5"
+    },
+    {
+      "name": "img_noImage_base",
+      "size": [
+        16,
+        480
+      ],
+      "rgba_sha256": "9008bfd6880d9bd4e710aec71cd1674bed7a68cfa2604f1a4b1af011b482466d"
+    }
+  ],
+  "missing": [
+    {
+      "name": "4idokmq/livemusictypeandattributeview.prefab",
+      "file": "OIARKDLMHRPV3YWA4WXZWEDDOI",
+      "size": 4526
+    },
+    {
+      "name": "livemusicrewardpopupview.prefab",
+      "file": "FRTP5YMH7DX7YKEPTKTUHQZ2CM",
+      "size": 185575
+    },
+    {
+      "name": "livemusicselectionview.prefab",
+      "file": "T7S3VE7CWLA4JTASV2LGS2PJ54",
+      "size": 290195
+    },
+    {
+      "name": "musicaddtofavoritepopupview.prefab",
+      "file": "P2PP32JOVOFOFIOQH5XAAPTUXQ",
+      "size": 16101
+    },
+    {
+      "name": "musicinfooverlayview.prefab",
+      "file": "LIBZIBWACOIFOD5YN6YVJRBORQ",
+      "size": 40393
+    },
+    {
+      "name": "musicmasterdifficultyunlockedpopupview.prefab",
+      "file": "74V4NZWRQIVHTUUHSCFC54NLIE",
+      "size": 5533
+    },
+    {
+      "name": "musicrankingoverlayview.prefab",
+      "file": "6MP25GKKA7ZDCCIMAGZEWC6EAA",
+      "size": 235560
+    },
+    {
+      "name": "musicrateoverlayview.prefab",
+      "file": "Z32CIE6TSO66RW7SEJIMA7OH2A",
+      "size": 760906
+    },
+    {
+      "name": "musicselectiongridpopupview.prefab",
+      "file": "NGPNKOT7TJ5S6GLEZS5BBAMXPA",
+      "size": 10420
+    },
+    {
+      "name": "nsdo5ca/livemusicdifficultyselector.prefab",
+      "file": "G2T2HWZZY2W3PDNMJGENYAG654",
+      "size": 5402
+    },
+    {
+      "name": "nsdo5ca/musicbasicinfoview.prefab",
+      "file": "IEPS4HAOX7PHJJ7AFM344UD454",
+      "size": 8519
+    },
+    {
+      "name": "nsdo5ca/musicclearstatuslamp.prefab",
+      "file": "HCOUSMVNX7YW4DUE6RRXZRJB34",
+      "size": 6126
+    },
+    {
+      "name": "oqniwsi/livesettingpopupsoundtab.prefab",
+      "file": "KRTCDWUDZXS7HIGSYHXGI4757Y",
+      "size": 52991
+    },
+    {
+      "name": "soundview.prefab",
+      "file": "B4GTC2BHHBGZTI7KKCETNDO3ZU",
+      "size": 1986
+    },
+    {
+      "name": "baseatlas.spriteatlas",
+      "file": "FCWUF7JDT624JZPIXJ4C52EP2E",
+      "size": 8235
+    },
+    {
+      "name": "charaiconframeatlas_sq_1.spriteatlas",
+      "file": "A33QS25MR4OBIBRCNFL7FZTBHA",
+      "size": 57092
+    },
+    {
+      "name": "charaiconframeatlas_sq_5.spriteatlas",
+      "file": "RHSSCENFJ5TQ2SKE77ZWBY2LSY",
+      "size": 118570
+    },
+    {
+      "name": "pghqpga/staratlas.spriteatlas",
+      "file": "MP35YNWVRWMTKPAGY4AHWDDSTM",
+      "size": 17830
+    },
+    {
+      "name": "xywfyyq/ui.spriteatlas",
+      "file": "L6RHX7OEFZSJ2WWYTWMOWJUF74",
+      "size": 1397549
+    },
+    {
+      "name": "4ewifua/music_type_ico_attribute_1.png",
+      "file": "3PPCH5MKVVE5PMZIBD5NQ5H5PU",
+      "size": 11952
+    },
+    {
+      "name": "pygjdwy/limitedvoiceseparate_jacket_bg.png",
+      "file": "YOBFJUZDCCDHQ6KYJHC2LDY5ZI",
+      "size": 5465
+    },
+    {
+      "name": "zpjz5oa/eff_ui_jacket_distort.png",
+      "file": "O2YHA4ROMTOQDMPD4BCNB5D46M",
+      "size": 24157
+    },
+    {
+      "name": "zpjz5oa/eff_ui_jacket_glow.png",
+      "file": "3GOSZ7DWSZB7XAOBUJKF2WLNZ4",
+      "size": 20533
+    }
+  ],
+  "replay": "exact same report, 29 object files and 98 PNGs",
+  "research_queue_mock_transport_real_raw": {
+    "first": {
+      "downloaded": 2,
+      "skipped": 0,
+      "failed": 1,
+      "remaining": 0,
+      "results": [
+        {
+          "name": "4ewifua/music_type_ico_attribute_2.png",
+          "file": "MKNFKEZPOCY5LERR3QV76KCMJ4",
+          "size": 11002,
+          "status": "failed",
+          "error": "文件大小不符"
+        },
+        {
+          "name": "4ewifua/music_type_ico_attribute_3.png",
+          "file": "OV6A2WSZV7JKMP2NR2MKBP3DHQ",
+          "size": 11689,
+          "status": "downloaded"
+        },
+        {
+          "name": "4ewifua/music_type_ico_attribute_4.png",
+          "file": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA",
+          "size": 12116,
+          "status": "downloaded"
+        }
+      ],
+      "stop_reason": null
+    },
+    "retry": {
+      "downloaded": 1,
+      "skipped": 2,
+      "failed": 0,
+      "remaining": 0,
+      "results": [
+        {
+          "name": "4ewifua/music_type_ico_attribute_2.png",
+          "file": "MKNFKEZPOCY5LERR3QV76KCMJ4",
+          "size": 11002,
+          "status": "downloaded"
+        },
+        {
+          "name": "4ewifua/music_type_ico_attribute_3.png",
+          "file": "OV6A2WSZV7JKMP2NR2MKBP3DHQ",
+          "status": "skipped"
+        },
+        {
+          "name": "4ewifua/music_type_ico_attribute_4.png",
+          "file": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA",
+          "status": "skipped"
+        }
+      ],
+      "stop_reason": null
+    }
+  },
+  "scope": "26 historical decoded bundles and 3 current raw resources; fake transport for fault injection, not CDN or Windows validation; no new ordinary BGM original cover confirmed"
+}

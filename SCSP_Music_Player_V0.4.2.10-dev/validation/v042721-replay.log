@@ -1,0 +1,1 @@
+PASS: {'objects': 480, 'parsed': 480, 'textures': 98, 'previews': 98} {'missing': 23, 'inspected': 29} six reference image checks deterministic replay; actual stream fault injection and resume

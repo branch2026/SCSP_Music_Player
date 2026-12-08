@@ -1,0 +1,5983 @@
+{
+  "schema": 1,
+  "version": "0.4.2.7.1-dev",
+  "game_version": "2.20.0",
+  "resource_version": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+  "index_sha256": "788b75236734765c5b029eb926a9fc7a81477df908016558eb98104028d0cded",
+  "extractor_sha256": "eb664db54d7e4d3237c13d9f3fa6c104a3ce53c022a15f0f042c85a04e6ed1ed",
+  "extractor_version": "V0.3.3-dev",
+  "observations_sha256": "aa6b93d2028f178d921260d4937a65fb45b9ca0532d8716872831bccd179cd00",
+  "research_only": true,
+  "auto_apply": false,
+  "scope": "sample-derived path and name candidates; no official BGM cover claim",
+  "records": [
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.acb",
+      "source_file": "ETW2PDWXJOI6ISAPNJVC5DWSUU",
+      "subsong": 1,
+      "aliases": [
+        "bgm_babelc_end"
+      ],
+      "song_candidates": [
+        {
+          "code": "004_babelc",
+          "id": 4,
+          "title": "バベルシティ・グレイス",
+          "audio": {
+            "id": "root/raw/004_babelc.acb",
+            "name": "004_babelc.acb",
+            "type": "acb",
+            "file": "GRBQKKJZLV5KVAGHGRIY2QZMTA",
+            "size": 3360992,
+            "checksum": 10601276208676778841,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 7864775116246882447
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_4.png",
+            "name": "music_jacket_4.png",
+            "type": "png",
+            "file": "V5BW4BCRHV4N5WDV6ING35OFPM",
+            "size": 468399,
+            "checksum": 15000375614068991231,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 12252691745139622866
+          },
+          "matched_aliases": [
+            "bgm_babelc_end"
+          ]
+        }
+      ],
+      "scenario": null,
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_feel_breathe"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_feel_comical"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_feel_concentration"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 4,
+      "aliases": [
+        "bgm_adv_feel_distress"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 5,
+      "aliases": [
+        "bgm_adv_feel_funny"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 6,
+      "aliases": [
+        "bgm_adv_feel_joke"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 7,
+      "aliases": [
+        "bgm_adv_feel_relief",
+        "bgm_adv_feel_relief_alternate"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 8,
+      "aliases": [
+        "bgm_adv_feel_serious"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 9,
+      "aliases": [
+        "bgm_adv_feel_thinking"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 10,
+      "aliases": [
+        "bgm_adv_feel_twilight"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 11,
+      "aliases": [
+        "bgm_adv_feel_serious_very"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 12,
+      "aliases": [
+        "bgm_adv_feel_worry"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 13,
+      "aliases": [
+        "bgm_adv_place_city_day"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 14,
+      "aliases": [
+        "bgm_adv_place_lessonroom_day"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 15,
+      "aliases": [
+        "bgm_adv_place_office_day"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 16,
+      "aliases": [
+        "bgm_adv_place_office_night"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 17,
+      "aliases": [
+        "bgm_adv_place_park_day"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 18,
+      "aliases": [
+        "bgm_adv_place_park_night"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 19,
+      "aliases": [
+        "bgm_adv_place_stage_cyberpunk"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 20,
+      "aliases": [
+        "bgm_adv_place_stage_cyberpunk_StageReverb"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 21,
+      "aliases": [
+        "bgm_adv_place_stage_dance"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 22,
+      "aliases": [
+        "bgm_adv_place_stage_dance_StageReverb"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 23,
+      "aliases": [
+        "bgm_adv_place_urban_day"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 24,
+      "aliases": [
+        "bgm_adv_usual_active"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 25,
+      "aliases": [
+        "bgm_adv_usual_calm"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 26,
+      "aliases": [
+        "bgm_adv_usual_light"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 27,
+      "aliases": [
+        "bgm_adv_usual_mild"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 28,
+      "aliases": [
+        "bgm_adv_specific_gothic_outro"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv",
+      "source": "bgm_adv.awb",
+      "source_file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+      "subsong": 29,
+      "aliases": [
+        "bgm_adv_place_audition"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_musicbox_HnoKoe_fast"
+      ],
+      "song_candidates": [
+        {
+          "code": "042_hnokoe",
+          "id": 42,
+          "title": "星の声",
+          "audio": {
+            "id": "root/raw/042_hnokoe.acb",
+            "name": "042_hnokoe.acb",
+            "type": "acb",
+            "file": "SNWFWG2VGESIOGYKF5RRHI2C6M",
+            "size": 5123104,
+            "checksum": 12809383643846999905,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3567721198581208626
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_42.png",
+            "name": "music_jacket_42.png",
+            "type": "png",
+            "file": "AAPP54DDUSR54TCZQNV2XYKXZ4",
+            "size": 428931,
+            "checksum": 2179866953818854057,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 3661745385237665339
+          },
+          "matched_aliases": [
+            "bgm_adv_musicbox_HnoKoe_fast"
+          ]
+        }
+      ],
+      "scenario": null,
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_musicbox_HnoKoe_mid"
+      ],
+      "song_candidates": [
+        {
+          "code": "042_hnokoe",
+          "id": 42,
+          "title": "星の声",
+          "audio": {
+            "id": "root/raw/042_hnokoe.acb",
+            "name": "042_hnokoe.acb",
+            "type": "acb",
+            "file": "SNWFWG2VGESIOGYKF5RRHI2C6M",
+            "size": 5123104,
+            "checksum": 12809383643846999905,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3567721198581208626
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_42.png",
+            "name": "music_jacket_42.png",
+            "type": "png",
+            "file": "AAPP54DDUSR54TCZQNV2XYKXZ4",
+            "size": 428931,
+            "checksum": 2179866953818854057,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 3661745385237665339
+          },
+          "matched_aliases": [
+            "bgm_adv_musicbox_HnoKoe_mid"
+          ]
+        }
+      ],
+      "scenario": null,
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_musicbox_HnoKoe_slow"
+      ],
+      "song_candidates": [
+        {
+          "code": "042_hnokoe",
+          "id": 42,
+          "title": "星の声",
+          "audio": {
+            "id": "root/raw/042_hnokoe.acb",
+            "name": "042_hnokoe.acb",
+            "type": "acb",
+            "file": "SNWFWG2VGESIOGYKF5RRHI2C6M",
+            "size": 5123104,
+            "checksum": 12809383643846999905,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3567721198581208626
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_42.png",
+            "name": "music_jacket_42.png",
+            "type": "png",
+            "file": "AAPP54DDUSR54TCZQNV2XYKXZ4",
+            "size": 428931,
+            "checksum": 2179866953818854057,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 3661745385237665339
+          },
+          "matched_aliases": [
+            "bgm_adv_musicbox_HnoKoe_slow"
+          ]
+        }
+      ],
+      "scenario": null,
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 4,
+      "aliases": [
+        "bgm_adv_neutral_EmoBallad"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 5,
+      "aliases": [
+        "bgm_adv_neutral_analog"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 6,
+      "aliases": [
+        "bgm_adv_neutral_analog_alt"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 7,
+      "aliases": [
+        "bgm_adv_neutral_botanical"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 8,
+      "aliases": [
+        "bgm_adv_neutral_climax"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 9,
+      "aliases": [
+        "bgm_adv_neutral_climax_AddIntro"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 10,
+      "aliases": [
+        "bgm_adv_neutral_epiano"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 11,
+      "aliases": [
+        "bgm_adv_neutral_epiano_NoDrum"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 12,
+      "aliases": [
+        "bgm_adv_neutral_epiano_alt"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 13,
+      "aliases": [
+        "bgm_adv_neutral_thirst"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 14,
+      "aliases": [
+        "bgm_adv_neutral_warm"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2024",
+      "source": "bgm_adv_2024.awb",
+      "source_file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+      "subsong": 15,
+      "aliases": [
+        "bgm_adv_stream_casual"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_neutral_circle"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_neutral_daily"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_neutral_easyplay"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 4,
+      "aliases": [
+        "bgm_adv_neutral_memory"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 5,
+      "aliases": [
+        "bgm_adv_neutral_relax"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 6,
+      "aliases": [
+        "bgm_adv_neutral_routine"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 7,
+      "aliases": [
+        "bgm_adv_neutral_spring"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 8,
+      "aliases": [
+        "bgm_adv_neutral_stillness"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_2025",
+      "source": "bgm_adv_2025.awb",
+      "source_file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+      "subsong": 9,
+      "aliases": [
+        "bgm_adv_neutral_togather"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202509",
+      "source": "bgm_adv_202509.awb",
+      "source_file": "DLTZNPZ3Y3SGMAMG2JZV5L3FKA",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_neutral_spring_volume_up"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202510",
+      "source": "bgm_adv_202510.awb",
+      "source_file": "NIZPOIFUMZMF7ZIKK4GRP4QFI4",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_bossa_cafe"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202510",
+      "source": "bgm_adv_202510.awb",
+      "source_file": "NIZPOIFUMZMF7ZIKK4GRP4QFI4",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_chill_radio"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202512",
+      "source": "bgm_adv_202512.awb",
+      "source_file": "5QH6SUN7FX6R3UBS5AAQJQ4L54",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_neutral_circle_volume_up"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202601",
+      "source": "bgm_adv_202601.awb",
+      "source_file": "KB2ODPLQ5RUHJV2ZKSX5L2XWJY",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_oldies_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202601",
+      "source": "bgm_adv_202601.awb",
+      "source_file": "KB2ODPLQ5RUHJV2ZKSX5L2XWJY",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_oldies_ama"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202601",
+      "source": "bgm_adv_202601.awb",
+      "source_file": "KB2ODPLQ5RUHJV2ZKSX5L2XWJY",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_oldies_pro"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202601_2",
+      "source": "bgm_adv_202601_2.awb",
+      "source_file": "YQPKCNQ46SGX7V62WSEDFPN2IU",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_neutral_easyplay_volume_up"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_202603",
+      "source": "bgm_adv_202603.awb",
+      "source_file": "WGZBVCTIK4WANGWOB5YP4YA4JU",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_neutral_warm_volume_up"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_01020000_06",
+      "source": "bgm_adv_s01_01020000_06.acb",
+      "source_file": "55QKB3G7PMGV4IYTC2YL4DTNPM",
+      "subsong": 1,
+      "aliases": [
+        "011_Wcango_adv"
+      ],
+      "song_candidates": [
+        {
+          "code": "011_wcango",
+          "id": 11,
+          "title": "We can go now!",
+          "audio": {
+            "id": "root/raw/011_wcango.acb",
+            "name": "011_wcango.acb",
+            "type": "acb",
+            "file": "ULMI6H2XMUDWVSBLGR2H4TEWPI",
+            "size": 4381120,
+            "checksum": 17813185845753982080,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 18250851676503826879
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_11.png",
+            "name": "music_jacket_11.png",
+            "type": "png",
+            "file": "EXAEPINGLKA26CAWBYCBNM5SRY",
+            "size": 284063,
+            "checksum": 16654309646966291158,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5257917772170917306
+          },
+          "matched_aliases": [
+            "011_Wcango_adv"
+          ]
+        }
+      ],
+      "scenario": "s01_01020000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_01020000_06",
+      "source": "bgm_adv_s01_01020000_06.awb",
+      "source_file": "UA35CIXE3VYSVH2AWIHY4TTCDA",
+      "subsong": 1,
+      "aliases": [],
+      "song_candidates": [],
+      "scenario": "s01_01020000",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_05020000",
+      "source": "bgm_adv_s01_05020000.acb",
+      "source_file": "XFZUW3IXPYVDDO6TCQPMXQL5NQ",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_HideAt_lessonroom_1"
+      ],
+      "song_candidates": [
+        {
+          "code": "013_hideat",
+          "id": 13,
+          "title": "Hide & Attack",
+          "audio": {
+            "id": "root/raw/013_hideat.acb",
+            "name": "013_hideat.acb",
+            "type": "acb",
+            "file": "Z2WHSRFQESDCUG4DW4RA2SUAWE",
+            "size": 4259968,
+            "checksum": 11077853636748760329,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 9737764361196084926
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_13.png",
+            "name": "music_jacket_13.png",
+            "type": "png",
+            "file": "GK3BI7KLWRS6I4Z7ZXVLVUX45E",
+            "size": 486958,
+            "checksum": 7434568704898853091,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 12025509627214965594
+          },
+          "matched_aliases": [
+            "bgm_adv_HideAt_lessonroom_1"
+          ]
+        }
+      ],
+      "scenario": "s01_05020000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_05020000",
+      "source": "bgm_adv_s01_05020000.acb",
+      "source_file": "XFZUW3IXPYVDDO6TCQPMXQL5NQ",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_HideAt_lessonroom_2"
+      ],
+      "song_candidates": [
+        {
+          "code": "013_hideat",
+          "id": 13,
+          "title": "Hide & Attack",
+          "audio": {
+            "id": "root/raw/013_hideat.acb",
+            "name": "013_hideat.acb",
+            "type": "acb",
+            "file": "Z2WHSRFQESDCUG4DW4RA2SUAWE",
+            "size": 4259968,
+            "checksum": 11077853636748760329,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 9737764361196084926
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_13.png",
+            "name": "music_jacket_13.png",
+            "type": "png",
+            "file": "GK3BI7KLWRS6I4Z7ZXVLVUX45E",
+            "size": 486958,
+            "checksum": 7434568704898853091,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 12025509627214965594
+          },
+          "matched_aliases": [
+            "bgm_adv_HideAt_lessonroom_2"
+          ]
+        }
+      ],
+      "scenario": "s01_05020000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_07010000",
+      "source": "bgm_adv_s01_07010000.awb",
+      "source_file": "L2PE6EGY6VARDU5JLFU6RTK2O4",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_sp_homesweet_duo"
+      ],
+      "song_candidates": [],
+      "scenario": "s01_07010000",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_07010000",
+      "source": "bgm_adv_s01_07010000.awb",
+      "source_file": "L2PE6EGY6VARDU5JLFU6RTK2O4",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_sp_homesweet_solo"
+      ],
+      "song_candidates": [],
+      "scenario": "s01_07010000",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_07010000",
+      "source": "bgm_adv_s01_07010000.awb",
+      "source_file": "L2PE6EGY6VARDU5JLFU6RTK2O4",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_sp_mendelssohn"
+      ],
+      "song_candidates": [],
+      "scenario": "s01_07010000",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_07010000",
+      "source": "bgm_adv_s01_07010000.awb",
+      "source_file": "L2PE6EGY6VARDU5JLFU6RTK2O4",
+      "subsong": 4,
+      "aliases": [
+        "bgm_adv_sp_idolsong_friendship"
+      ],
+      "song_candidates": [],
+      "scenario": "s01_07010000",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_08030000",
+      "source": "bgm_adv_s01_08030000.acb",
+      "source_file": "YVX7DP6YDB6U63WJVPRIL4ZX7Q",
+      "subsong": 1,
+      "aliases": [
+        "bgm_MeiMei_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "132_meimei",
+          "id": 132,
+          "title": "泥濘鳴鳴",
+          "audio": {
+            "id": "root/raw/132_meimei.acb",
+            "name": "132_meimei.acb",
+            "type": "acb",
+            "file": "K7ZN6NTPWN6WKHBY2S3SVHZMXE",
+            "size": 2331520,
+            "checksum": 15958077619902959800,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 1269365433719804157
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_132.png",
+            "name": "music_jacket_132.png",
+            "type": "png",
+            "file": "TPT2SWKI4IR72ZRXEOCZA5ANZE",
+            "size": 406858,
+            "checksum": 4918173268241397939,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 70926813897681754
+          },
+          "matched_aliases": [
+            "bgm_MeiMei_inst"
+          ]
+        }
+      ],
+      "scenario": "s01_08030000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s01_08030000",
+      "source": "bgm_adv_s01_08030000.acb",
+      "source_file": "YVX7DP6YDB6U63WJVPRIL4ZX7Q",
+      "subsong": 2,
+      "aliases": [
+        "bgm_Aprior_billboard"
+      ],
+      "song_candidates": [
+        {
+          "code": "040_aprior",
+          "id": 40,
+          "title": "無自覚アプリオリ",
+          "audio": {
+            "id": "root/raw/040_aprior.acb",
+            "name": "040_aprior.acb",
+            "type": "acb",
+            "file": "N7IRCKROR6ZWCILXZTF4GVWGE4",
+            "size": 2010144,
+            "checksum": 10577300460828458229,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 9983299297147219312
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_40.png",
+            "name": "music_jacket_40.png",
+            "type": "png",
+            "file": "MNZTB47J7NKZNA6IKZY3QCPT2I",
+            "size": 415887,
+            "checksum": 16820790976228979483,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 15908388539272890587
+          },
+          "matched_aliases": [
+            "bgm_Aprior_billboard"
+          ]
+        }
+      ],
+      "scenario": "s01_08030000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [
+        {
+          "resource_id": "root/raw/s01_08030000_00.bytes",
+          "path": "Bgm/bgm_adv_s01_08030000/bgm_Aprior_billboard",
+          "path_offset": 304,
+          "references": [
+            {
+              "offset": 1348,
+              "opcode": 45,
+              "word_index": 2,
+              "words": [
+                45,
+                0,
+                10001,
+                0,
+                0
+              ]
+            },
+            {
+              "offset": 1368,
+              "opcode": 32,
+              "word_index": 1,
+              "words": [
+                32,
+                10001,
+                0,
+                0,
+                0
+              ]
+            },
+            {
+              "offset": 1488,
+              "opcode": 43,
+              "word_index": 1,
+              "words": [
+                43,
+                10001,
+                0,
+                0,
+                10
+              ]
+            }
+          ],
+          "match_status": "unique_historical_track"
+        }
+      ],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s02_02280000",
+      "source": "bgm_adv_s02_02280000.acb",
+      "source_file": "Z6Q3VBMT53JWASFW6QNTIBA6ZU",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_Aprior_lessonroom"
+      ],
+      "song_candidates": [
+        {
+          "code": "040_aprior",
+          "id": 40,
+          "title": "無自覚アプリオリ",
+          "audio": {
+            "id": "root/raw/040_aprior.acb",
+            "name": "040_aprior.acb",
+            "type": "acb",
+            "file": "N7IRCKROR6ZWCILXZTF4GVWGE4",
+            "size": 2010144,
+            "checksum": 10577300460828458229,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 9983299297147219312
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_40.png",
+            "name": "music_jacket_40.png",
+            "type": "png",
+            "file": "MNZTB47J7NKZNA6IKZY3QCPT2I",
+            "size": 415887,
+            "checksum": 16820790976228979483,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 15908388539272890587
+          },
+          "matched_aliases": [
+            "bgm_adv_Aprior_lessonroom"
+          ]
+        }
+      ],
+      "scenario": "s02_02280000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s10_30900400",
+      "source": "bgm_adv_s10_30900400.acb",
+      "source_file": "G52OWSHGAGQJA2UVMENTGKZOSM",
+      "subsong": 1,
+      "aliases": [
+        "bgm_sentai_tv"
+      ],
+      "song_candidates": [],
+      "scenario": "s10_30900400",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s20_31100600",
+      "source": "bgm_adv_s20_31100600.awb",
+      "source_file": "RDOY2TJ27XBL2EGWLNOK3ZHOVI",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_band_fes_loop"
+      ],
+      "song_candidates": [],
+      "scenario": "s20_31100600",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s20_32000500",
+      "source": "bgm_adv_s20_32000500.acb",
+      "source_file": "KIHEL6UZAI4TFPQWXXLABZT2Q4",
+      "subsong": 1,
+      "aliases": [
+        "bgm_Future_loop"
+      ],
+      "song_candidates": [
+        {
+          "code": "143_future",
+          "id": 143,
+          "title": "Future Transit",
+          "audio": {
+            "id": "root/raw/143_future.acb",
+            "name": "143_future.acb",
+            "type": "acb",
+            "file": "4C3RJV72KGURHGCPEO4MJPL3LA",
+            "size": 2483296,
+            "checksum": 7116907878321614340,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 17542223153996691335
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_143.png",
+            "name": "music_jacket_143.png",
+            "type": "png",
+            "file": "KFPX4H7PHBOOWQRV7A4XLFSLBQ",
+            "size": 511585,
+            "checksum": 5851748137827383050,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 4479258743058427968
+          },
+          "matched_aliases": [
+            "bgm_Future_loop"
+          ]
+        }
+      ],
+      "scenario": "s20_32000500",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s41_14000000_01",
+      "source": "bgm_adv_s41_14000000_01.awb",
+      "source_file": "IIB6KCX33VWX266KWOSDWTQSSQ",
+      "subsong": 1,
+      "aliases": [
+        "008_Alstro_bgm_live_tv"
+      ],
+      "song_candidates": [
+        {
+          "code": "008_alstro",
+          "id": 8,
+          "title": "アルストロメリア",
+          "audio": {
+            "id": "root/raw/008_alstro.acb",
+            "name": "008_alstro.acb",
+            "type": "acb",
+            "file": "SSQYMQOHADMBUC7JWH7FGDXQ3U",
+            "size": 3982496,
+            "checksum": 7995404691877797550,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 2366180684024983233
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_8.png",
+            "name": "music_jacket_8.png",
+            "type": "png",
+            "file": "TMOEOZQFVX3UJGYBHTYMHG7ZXI",
+            "size": 219701,
+            "checksum": 561448369945850258,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5445251667721201844
+          },
+          "matched_aliases": [
+            "008_Alstro_bgm_live_tv"
+          ]
+        }
+      ],
+      "scenario": "s41_14000000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01010200",
+      "source": "bgm_adv_s42_01010200.acb",
+      "source_file": "INTFCUFB3ZIVPVBASFKG2CFN7E",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_Shower"
+      ],
+      "song_candidates": [
+        {
+          "code": "122_shower",
+          "id": 122,
+          "title": "Shower of light",
+          "audio": {
+            "id": "root/raw/122_shower.acb",
+            "name": "122_shower.acb",
+            "type": "acb",
+            "file": "JHPGSXBBPEV5WZG6CBFEO2YOYI",
+            "size": 1714336,
+            "checksum": 8958543640360356870,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 13243873203408825489
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_122.png",
+            "name": "music_jacket_122.png",
+            "type": "png",
+            "file": "KDKOQW2DY6HBVTOQRNNCOCJS4E",
+            "size": 375068,
+            "checksum": 12230859240740103536,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 17650658174630789934
+          },
+          "matched_aliases": [
+            "bgm_adv_Shower"
+          ]
+        }
+      ],
+      "scenario": "s42_01010200",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01020300",
+      "source": "bgm_adv_s42_01020300.acb",
+      "source_file": "4ZQV2GMHJJM6DN3EZEFFEPDAG4",
+      "subsong": 1,
+      "aliases": [
+        "bgm_QueenP_outro"
+      ],
+      "song_candidates": [
+        {
+          "code": "147_queenp",
+          "id": 147,
+          "title": "QUEEN OF THE PIRATES",
+          "audio": {
+            "id": "root/raw/147_queenp.acb",
+            "name": "147_queenp.acb",
+            "type": "acb",
+            "file": "5GVD6AAIO2FGZMVQXDKJCVSLP4",
+            "size": 2499328,
+            "checksum": 16084806568028772074,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3872272476813946777
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_147.png",
+            "name": "music_jacket_147.png",
+            "type": "png",
+            "file": "55JURN2Z4PI3T2J7LMVBQLKCOQ",
+            "size": 446542,
+            "checksum": 17194654666689100169,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 11596986538804574995
+          },
+          "matched_aliases": [
+            "bgm_QueenP_outro"
+          ]
+        }
+      ],
+      "scenario": "s42_01020300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01040200",
+      "source": "bgm_adv_s42_01040200.acb",
+      "source_file": "JR455C7QIJ7HF63DNHNSC2NXAM",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_Alstro_outro_tv"
+      ],
+      "song_candidates": [
+        {
+          "code": "008_alstro",
+          "id": 8,
+          "title": "アルストロメリア",
+          "audio": {
+            "id": "root/raw/008_alstro.acb",
+            "name": "008_alstro.acb",
+            "type": "acb",
+            "file": "SSQYMQOHADMBUC7JWH7FGDXQ3U",
+            "size": 3982496,
+            "checksum": 7995404691877797550,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 2366180684024983233
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_8.png",
+            "name": "music_jacket_8.png",
+            "type": "png",
+            "file": "TMOEOZQFVX3UJGYBHTYMHG7ZXI",
+            "size": 219701,
+            "checksum": 561448369945850258,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5445251667721201844
+          },
+          "matched_aliases": [
+            "bgm_adv_Alstro_outro_tv"
+          ]
+        }
+      ],
+      "scenario": "s42_01040200",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01040200",
+      "source": "bgm_adv_s42_01040200.acb",
+      "source_file": "JR455C7QIJ7HF63DNHNSC2NXAM",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_Mellow_smartphone_loop"
+      ],
+      "song_candidates": [
+        {
+          "code": "110_mellow",
+          "id": 110,
+          "title": "mellow mellow",
+          "audio": {
+            "id": "root/raw/110_mellow.acb",
+            "name": "110_mellow.acb",
+            "type": "acb",
+            "file": "IZQ2U52MZA2JSRVPCW53BT3AB4",
+            "size": 2107840,
+            "checksum": 3593971116098372257,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 2472972464483534488
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_110.png",
+            "name": "music_jacket_110.png",
+            "type": "png",
+            "file": "UTFLI6UCJGJG75LME6YFQFCUHY",
+            "size": 307372,
+            "checksum": 7402694352544727323,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 4904213586139599809
+          },
+          "matched_aliases": [
+            "bgm_adv_Mellow_smartphone_loop"
+          ]
+        }
+      ],
+      "scenario": "s42_01040200",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01040200",
+      "source": "bgm_adv_s42_01040200.acb",
+      "source_file": "JR455C7QIJ7HF63DNHNSC2NXAM",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_Mellow_outro_lessonroom"
+      ],
+      "song_candidates": [
+        {
+          "code": "110_mellow",
+          "id": 110,
+          "title": "mellow mellow",
+          "audio": {
+            "id": "root/raw/110_mellow.acb",
+            "name": "110_mellow.acb",
+            "type": "acb",
+            "file": "IZQ2U52MZA2JSRVPCW53BT3AB4",
+            "size": 2107840,
+            "checksum": 3593971116098372257,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 2472972464483534488
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_110.png",
+            "name": "music_jacket_110.png",
+            "type": "png",
+            "file": "UTFLI6UCJGJG75LME6YFQFCUHY",
+            "size": 307372,
+            "checksum": 7402694352544727323,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 4904213586139599809
+          },
+          "matched_aliases": [
+            "bgm_adv_Mellow_outro_lessonroom"
+          ]
+        }
+      ],
+      "scenario": "s42_01040200",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01050100",
+      "source": "bgm_adv_s42_01050100.acb",
+      "source_file": "QMKUU5JGXXSGQVEY4KAKCU5YIM",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_Linkss"
+      ],
+      "song_candidates": [
+        {
+          "code": "109_linkss",
+          "id": 109,
+          "title": "LINKs",
+          "audio": {
+            "id": "root/raw/109_linkss.acb",
+            "name": "109_linkss.acb",
+            "type": "acb",
+            "file": "6BI44Z6B7GNRRHUE2IP3S3J7JM",
+            "size": 2403808,
+            "checksum": 11342174323347813995,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 6053989979256943311
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_109.png",
+            "name": "music_jacket_109.png",
+            "type": "png",
+            "file": "3WFVBMZ2B2LIQGFZ4FJWFMAPLU",
+            "size": 449947,
+            "checksum": 9655351533049467001,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 13280848318535595248
+          },
+          "matched_aliases": [
+            "bgm_adv_Linkss"
+          ]
+        }
+      ],
+      "scenario": "s42_01050100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01050200",
+      "source": "bgm_adv_s42_01050200.acb",
+      "source_file": "MAOZ2NOHELZTUCA2C6BVLL6YFA",
+      "subsong": 1,
+      "aliases": [
+        "bgm_RealMS_outro"
+      ],
+      "song_candidates": [
+        {
+          "code": "125_realms",
+          "id": 125,
+          "title": "Real Mind Shakes",
+          "audio": {
+            "id": "root/raw/125_realms.acb",
+            "name": "125_realms.acb",
+            "type": "acb",
+            "file": "RJWVACK2RRH5VQ3GT7AXYW77UA",
+            "size": 2215616,
+            "checksum": 13921363610694571798,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 14494382599963165948
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_125.png",
+            "name": "music_jacket_125.png",
+            "type": "png",
+            "file": "LDC6R2XSPOJHNHI5EBHGIVRPQQ",
+            "size": 440849,
+            "checksum": 10111281229595338417,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 17524709319959919085
+          },
+          "matched_aliases": [
+            "bgm_RealMS_outro"
+          ]
+        }
+      ],
+      "scenario": "s42_01050200",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01050200",
+      "source": "bgm_adv_s42_01050200.acb",
+      "source_file": "MAOZ2NOHELZTUCA2C6BVLL6YFA",
+      "subsong": 2,
+      "aliases": [
+        "bgm_Wanddc_intro_loop"
+      ],
+      "song_candidates": [
+        {
+          "code": "009_wanddc",
+          "id": 9,
+          "title": "Wandering Dream Chaser",
+          "audio": {
+            "id": "root/raw/009_wanddc.acb",
+            "name": "009_wanddc.acb",
+            "type": "acb",
+            "file": "DTPPUIHDNWWEPAX4UKDZ4JP7JA",
+            "size": 3531680,
+            "checksum": 11072900092860680136,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 6628093772607825868
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_9.png",
+            "name": "music_jacket_9.png",
+            "type": "png",
+            "file": "BTZJECCK3TMDIO5E5TNLFUNWHE",
+            "size": 405171,
+            "checksum": 5614611920604034916,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 4367087572191725508
+          },
+          "matched_aliases": [
+            "bgm_Wanddc_intro_loop"
+          ]
+        }
+      ],
+      "scenario": "s42_01050200",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01060300",
+      "source": "bgm_adv_s42_01060300.acb",
+      "source_file": "RO43ZF6SFH4IWQZGZSWTHRM2YE",
+      "subsong": 1,
+      "aliases": [
+        "adv_bgm_Itoshi"
+      ],
+      "song_candidates": [
+        {
+          "code": "145_itoshi",
+          "id": 145,
+          "title": "愛しき日々",
+          "audio": {
+            "id": "root/raw/145_itoshi.acb",
+            "name": "145_itoshi.acb",
+            "type": "acb",
+            "file": "YYMH7XGSRPSRK6VTDB6LNOJMOI",
+            "size": 2501376,
+            "checksum": 3222477195688042832,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 5277114852611286207
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_145.png",
+            "name": "music_jacket_145.png",
+            "type": "png",
+            "file": "LZMBA7NRSK4U7SME7FPAZMUK3U",
+            "size": 434855,
+            "checksum": 18055799426785162581,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5684691451748492787
+          },
+          "matched_aliases": [
+            "adv_bgm_Itoshi"
+          ]
+        }
+      ],
+      "scenario": "s42_01060300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01060300",
+      "source": "bgm_adv_s42_01060300.acb",
+      "source_file": "RO43ZF6SFH4IWQZGZSWTHRM2YE",
+      "subsong": 2,
+      "aliases": [
+        "adv_bgm_Itubok_smartphone"
+      ],
+      "song_candidates": [
+        {
+          "code": "007_itubok",
+          "id": 7,
+          "title": "いつだって僕らは",
+          "audio": {
+            "id": "root/raw/007_itubok.acb",
+            "name": "007_itubok.acb",
+            "type": "acb",
+            "file": "REPDIXZZ5WOPXMTLKGYIEH5LVE",
+            "size": 5669920,
+            "checksum": 10169267000688912553,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 8318118370891249888
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_7.png",
+            "name": "music_jacket_7.png",
+            "type": "png",
+            "file": "JWQ257TFOPTIJA6OEG6H6GFFGI",
+            "size": 374391,
+            "checksum": 13817347032438088262,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 3680839064695583298
+          },
+          "matched_aliases": [
+            "adv_bgm_Itubok_smartphone"
+          ]
+        }
+      ],
+      "scenario": "s42_01060300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01070300",
+      "source": "bgm_adv_s42_01070300.acb",
+      "source_file": "XL7LZQJANU2HW46GEGKZHYE6ZM",
+      "subsong": 1,
+      "aliases": [
+        "bgm_Fading"
+      ],
+      "song_candidates": [
+        {
+          "code": "142_fading",
+          "id": 142,
+          "title": "Fading Stars",
+          "audio": {
+            "id": "root/raw/142_fading.acb",
+            "name": "142_fading.acb",
+            "type": "acb",
+            "file": "TBKT525Q3XCZTGQZCC4C3N7P7I",
+            "size": 2486368,
+            "checksum": 2435353177807834137,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 113682149593690259
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_142.png",
+            "name": "music_jacket_142.png",
+            "type": "png",
+            "file": "ATBDFX7B3A5SUV4X7RFTXJ2GNQ",
+            "size": 440546,
+            "checksum": 5802467753996567164,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5270318294579912496
+          },
+          "matched_aliases": [
+            "bgm_Fading"
+          ]
+        }
+      ],
+      "scenario": "s42_01070300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01080100",
+      "source": "bgm_adv_s42_01080100.acb",
+      "source_file": "G5NURP3BCQYJMZ7R2CUIWLXH2E",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_s42_HanaMK_outro_tvshow"
+      ],
+      "song_candidates": [
+        {
+          "code": "101_hanamk",
+          "id": 101,
+          "title": "ハナムケのハナタバ",
+          "audio": {
+            "id": "root/raw/101_hanamk.acb",
+            "name": "101_hanamk.acb",
+            "type": "acb",
+            "file": "KIBPXHFB24CNYAC7RCIPMI6SBA",
+            "size": 4963264,
+            "checksum": 1122659190874968373,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 15840145445722916016
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_101.png",
+            "name": "music_jacket_101.png",
+            "type": "png",
+            "file": "O3DLR4UK5CEGTFP7MUJNH32LD4",
+            "size": 488330,
+            "checksum": 9038592843609765,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 14343238401480807621
+          },
+          "matched_aliases": [
+            "bgm_adv_s42_HanaMK_outro_tvshow"
+          ]
+        }
+      ],
+      "scenario": "s42_01080100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01080100",
+      "source": "bgm_adv_s42_01080100.acb",
+      "source_file": "G5NURP3BCQYJMZ7R2CUIWLXH2E",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_s42_HanaMK_outro_monitor"
+      ],
+      "song_candidates": [
+        {
+          "code": "101_hanamk",
+          "id": 101,
+          "title": "ハナムケのハナタバ",
+          "audio": {
+            "id": "root/raw/101_hanamk.acb",
+            "name": "101_hanamk.acb",
+            "type": "acb",
+            "file": "KIBPXHFB24CNYAC7RCIPMI6SBA",
+            "size": 4963264,
+            "checksum": 1122659190874968373,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 15840145445722916016
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_101.png",
+            "name": "music_jacket_101.png",
+            "type": "png",
+            "file": "O3DLR4UK5CEGTFP7MUJNH32LD4",
+            "size": 488330,
+            "checksum": 9038592843609765,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 14343238401480807621
+          },
+          "matched_aliases": [
+            "bgm_adv_s42_HanaMK_outro_monitor"
+          ]
+        }
+      ],
+      "scenario": "s42_01080100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01080100",
+      "source": "bgm_adv_s42_01080100.acb",
+      "source_file": "G5NURP3BCQYJMZ7R2CUIWLXH2E",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_s42_HanaMK_billboard"
+      ],
+      "song_candidates": [
+        {
+          "code": "101_hanamk",
+          "id": 101,
+          "title": "ハナムケのハナタバ",
+          "audio": {
+            "id": "root/raw/101_hanamk.acb",
+            "name": "101_hanamk.acb",
+            "type": "acb",
+            "file": "KIBPXHFB24CNYAC7RCIPMI6SBA",
+            "size": 4963264,
+            "checksum": 1122659190874968373,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 15840145445722916016
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_101.png",
+            "name": "music_jacket_101.png",
+            "type": "png",
+            "file": "O3DLR4UK5CEGTFP7MUJNH32LD4",
+            "size": 488330,
+            "checksum": 9038592843609765,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 14343238401480807621
+          },
+          "matched_aliases": [
+            "bgm_adv_s42_HanaMK_billboard"
+          ]
+        }
+      ],
+      "scenario": "s42_01080100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01080100",
+      "source": "bgm_adv_s42_01080100.acb",
+      "source_file": "G5NURP3BCQYJMZ7R2CUIWLXH2E",
+      "subsong": 4,
+      "aliases": [
+        "bgm_adv_s42_HanaMK_outro_recording"
+      ],
+      "song_candidates": [
+        {
+          "code": "101_hanamk",
+          "id": 101,
+          "title": "ハナムケのハナタバ",
+          "audio": {
+            "id": "root/raw/101_hanamk.acb",
+            "name": "101_hanamk.acb",
+            "type": "acb",
+            "file": "KIBPXHFB24CNYAC7RCIPMI6SBA",
+            "size": 4963264,
+            "checksum": 1122659190874968373,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 15840145445722916016
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_101.png",
+            "name": "music_jacket_101.png",
+            "type": "png",
+            "file": "O3DLR4UK5CEGTFP7MUJNH32LD4",
+            "size": 488330,
+            "checksum": 9038592843609765,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 14343238401480807621
+          },
+          "matched_aliases": [
+            "bgm_adv_s42_HanaMK_outro_recording"
+          ]
+        }
+      ],
+      "scenario": "s42_01080100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01080200",
+      "source": "bgm_adv_s42_01080200.acb",
+      "source_file": "EQV3UNL2T6JAPSU2XHEABO4VOQ",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_HeadsT_intro"
+      ],
+      "song_candidates": [
+        {
+          "code": "116_headst",
+          "id": 116,
+          "title": "Heads or Tails？",
+          "audio": {
+            "id": "root/raw/116_headst.acb",
+            "name": "116_headst.acb",
+            "type": "acb",
+            "file": "TEBG4LFCOLDQU7SHNCHHRDXP4Y",
+            "size": 2451232,
+            "checksum": 10738597685950252738,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 8127906780563281074
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_116.png",
+            "name": "music_jacket_116.png",
+            "type": "png",
+            "file": "DRF4KLUPJR2ZHGCOQ3W3BSYWHM",
+            "size": 160380,
+            "checksum": 16240386060526814245,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 3801837002875897458
+          },
+          "matched_aliases": [
+            "bgm_adv_HeadsT_intro"
+          ]
+        }
+      ],
+      "scenario": "s42_01080200",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s42_01890100",
+      "source": "bgm_adv_s42_01890100.acb",
+      "source_file": "Q3HKGQQ7Y5LUJOD6EZMKMMFH4Q",
+      "subsong": 1,
+      "aliases": [
+        "bgm_Clover_speaker"
+      ],
+      "song_candidates": [
+        {
+          "code": "148_clover",
+          "id": 148,
+          "title": "クローバー",
+          "audio": {
+            "id": "root/raw/148_clover.acb",
+            "name": "148_clover.acb",
+            "type": "acb",
+            "file": "SIOSYKBHOPTH63RA4Q5EKLFWYQ",
+            "size": 2667424,
+            "checksum": 96363523804279329,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 11524652951863395821
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_148.png",
+            "name": "music_jacket_148.png",
+            "type": "png",
+            "file": "EA4R3M5IZMXSNPHXQDEVU2YKNI",
+            "size": 482896,
+            "checksum": 10780634898679219043,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 15597471816887656933
+          },
+          "matched_aliases": [
+            "bgm_Clover_speaker"
+          ]
+        }
+      ],
+      "scenario": "s42_01890100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_02010000",
+      "source": "bgm_adv_s43_02010000.acb",
+      "source_file": "WPQI3INGSMQEBDZLXUSAZQRQ5Q",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_s43_02010000_Ambeve_earphone"
+      ],
+      "song_candidates": [
+        {
+          "code": "001_ambeve",
+          "id": 1,
+          "title": "Ambitious Eve",
+          "audio": {
+            "id": "root/raw/001_ambeve.acb",
+            "name": "001_ambeve.acb",
+            "type": "acb",
+            "file": "MDT3SZOLLRMDX4LYHFOP3Z6TTU",
+            "size": 1987808,
+            "checksum": 8603778748684095561,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 18428457646546849135
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_1.png",
+            "name": "music_jacket_1.png",
+            "type": "png",
+            "file": "2VNRZSAMJD6CTYM3U7XJ2GUP6E",
+            "size": 442553,
+            "checksum": 6616130389335523389,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 4889050441065424881
+          },
+          "matched_aliases": [
+            "bgm_adv_s43_02010000_Ambeve_earphone"
+          ]
+        }
+      ],
+      "scenario": "s43_02010000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_02010000",
+      "source": "bgm_adv_s43_02010000.acb",
+      "source_file": "WPQI3INGSMQEBDZLXUSAZQRQ5Q",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_s43_02010000_Ambeve_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "001_ambeve",
+          "id": 1,
+          "title": "Ambitious Eve",
+          "audio": {
+            "id": "root/raw/001_ambeve.acb",
+            "name": "001_ambeve.acb",
+            "type": "acb",
+            "file": "MDT3SZOLLRMDX4LYHFOP3Z6TTU",
+            "size": 1987808,
+            "checksum": 8603778748684095561,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 18428457646546849135
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_1.png",
+            "name": "music_jacket_1.png",
+            "type": "png",
+            "file": "2VNRZSAMJD6CTYM3U7XJ2GUP6E",
+            "size": 442553,
+            "checksum": 6616130389335523389,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 4889050441065424881
+          },
+          "matched_aliases": [
+            "bgm_adv_s43_02010000_Ambeve_inst"
+          ]
+        }
+      ],
+      "scenario": "s43_02010000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_02010000",
+      "source": "bgm_adv_s43_02010000.acb",
+      "source_file": "WPQI3INGSMQEBDZLXUSAZQRQ5Q",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_s43_02010000_joke_smartphone"
+      ],
+      "song_candidates": [],
+      "scenario": "s43_02010000",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_02020000",
+      "source": "bgm_adv_s43_02020000.acb",
+      "source_file": "H72G55V636P46ZDJGKZOJALKMY",
+      "subsong": 1,
+      "aliases": [
+        "bgm_ShineG_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "036_shineg",
+          "id": 36,
+          "title": "シャイノグラフィ",
+          "audio": {
+            "id": "root/raw/036_shineg.acb",
+            "name": "036_shineg.acb",
+            "type": "acb",
+            "file": "U44VQHIJQ4VUA4MFRMGKI6IW4U",
+            "size": 2035648,
+            "checksum": 16019807621889177903,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 15397316732971019965
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_36.png",
+            "name": "music_jacket_36.png",
+            "type": "png",
+            "file": "XMKWGZKFQSZZ4AXGS3DFHN274E",
+            "size": 438775,
+            "checksum": 11646801493507001562,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 16559864275009775874
+          },
+          "matched_aliases": [
+            "bgm_ShineG_inst"
+          ]
+        }
+      ],
+      "scenario": "s43_02020000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_03010000",
+      "source": "bgm_adv_s43_03010000.acb",
+      "source_file": "LOW5AYCCR4P4KH6NEL5KAKO62I",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_CmonJU"
+      ],
+      "song_candidates": [
+        {
+          "code": "111_cmonju",
+          "id": 111,
+          "title": "C’mon! Join Us",
+          "audio": {
+            "id": "root/raw/111_cmonju.acb",
+            "name": "111_cmonju.acb",
+            "type": "acb",
+            "file": "4FJ2WLJSS3UE3X3ZOXSQO2L5GM",
+            "size": 2092832,
+            "checksum": 1329025878471743801,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 1462431845468492029
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_111.png",
+            "name": "music_jacket_111.png",
+            "type": "png",
+            "file": "RPSYL3XDWDJUYCAQAVCCMPVPUQ",
+            "size": 388614,
+            "checksum": 8453023776550736793,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 3676393930147773617
+          },
+          "matched_aliases": [
+            "bgm_adv_CmonJU"
+          ]
+        }
+      ],
+      "scenario": "s43_03010000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_03010000",
+      "source": "bgm_adv_s43_03010000.acb",
+      "source_file": "LOW5AYCCR4P4KH6NEL5KAKO62I",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_HnoKoe"
+      ],
+      "song_candidates": [
+        {
+          "code": "042_hnokoe",
+          "id": 42,
+          "title": "星の声",
+          "audio": {
+            "id": "root/raw/042_hnokoe.acb",
+            "name": "042_hnokoe.acb",
+            "type": "acb",
+            "file": "SNWFWG2VGESIOGYKF5RRHI2C6M",
+            "size": 5123104,
+            "checksum": 12809383643846999905,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3567721198581208626
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_42.png",
+            "name": "music_jacket_42.png",
+            "type": "png",
+            "file": "AAPP54DDUSR54TCZQNV2XYKXZ4",
+            "size": 428931,
+            "checksum": 2179866953818854057,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 3661745385237665339
+          },
+          "matched_aliases": [
+            "bgm_adv_HnoKoe"
+          ]
+        }
+      ],
+      "scenario": "s43_03010000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_03020000",
+      "source": "bgm_adv_s43_03020000.acb",
+      "source_file": "7LSUJO52OFXHUMRCLO6QHPCPPQ",
+      "subsong": 1,
+      "aliases": [
+        "bgm_Border_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "178_border",
+          "id": 178,
+          "title": "Borderline",
+          "audio": {
+            "id": "root/raw/178_border.acb",
+            "name": "178_border.acb",
+            "type": "acb",
+            "file": "5LIVTSST47UOYEXBWIQB2Z6W6Y",
+            "size": 2467264,
+            "checksum": 1845268524943803797,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 5572546503955285217
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_178.png",
+            "name": "music_jacket_178.png",
+            "type": "png",
+            "file": "CXFSFTYFGMJFHC4N4UEBH5HAN4",
+            "size": 483794,
+            "checksum": 11672968351030737823,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 9700033115523444714
+          },
+          "matched_aliases": [
+            "bgm_Border_inst"
+          ]
+        }
+      ],
+      "scenario": "s43_03020000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_04010000",
+      "source": "bgm_adv_s43_04010000.acb",
+      "source_file": "66ME63UGZNGV3EKDCAR6U763OA",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_s43_Tubasa"
+      ],
+      "song_candidates": [
+        {
+          "code": "020_tubasa",
+          "id": 20,
+          "title": "ツバサグラビティ",
+          "audio": {
+            "id": "root/raw/020_tubasa.acb",
+            "name": "020_tubasa.acb",
+            "type": "acb",
+            "file": "I2OTHY5DHH5E4EMST7LH2PQDEM",
+            "size": 4148864,
+            "checksum": 5006409823396027889,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 18160530211764916716
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_20.png",
+            "name": "music_jacket_20.png",
+            "type": "png",
+            "file": "CRCDMJ2J3U37K7YL35ISKC55HI",
+            "size": 430594,
+            "checksum": 16849912579340030282,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 6995675237771285701
+          },
+          "matched_aliases": [
+            "bgm_adv_s43_Tubasa"
+          ]
+        }
+      ],
+      "scenario": "s43_04010000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s43_04010000",
+      "source": "bgm_adv_s43_04010000.acb",
+      "source_file": "66ME63UGZNGV3EKDCAR6U763OA",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_s43_STWing_butaisode"
+      ],
+      "song_candidates": [
+        {
+          "code": "005_stwing",
+          "id": 5,
+          "title": "Spread the Wings!!",
+          "audio": {
+            "id": "root/raw/005_stwing.acb",
+            "name": "005_stwing.acb",
+            "type": "acb",
+            "file": "VSUQ6QYYSIP7ROTI5CDD4U3CMQ",
+            "size": 6239776,
+            "checksum": 12617724375523909237,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 1574314165416382492
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_5.png",
+            "name": "music_jacket_5.png",
+            "type": "png",
+            "file": "WSPWDW5KDPEAPPLFC6Q2UGPKAQ",
+            "size": 373657,
+            "checksum": 7567222602085826602,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 15924770826042895522
+          },
+          "matched_aliases": [
+            "bgm_adv_s43_STWing_butaisode"
+          ]
+        }
+      ],
+      "scenario": "s43_04010000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_s44_01120100",
+      "source": "bgm_adv_s44_01120100.awb",
+      "source_file": "63ZIYWTP6KJR2RTSUE2PUVHSGA",
+      "subsong": 1,
+      "aliases": [
+        "bgm_etenraku"
+      ],
+      "song_candidates": [],
+      "scenario": "s44_01120100",
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_unit_theme",
+      "source": "bgm_adv_unit_theme.awb",
+      "source_file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+      "subsong": 1,
+      "aliases": [
+        "bgm_adv_unit_01_1",
+        "bgm_adv_unit_01_2",
+        "bgm_adv_unit_01_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_unit_theme",
+      "source": "bgm_adv_unit_theme.awb",
+      "source_file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+      "subsong": 2,
+      "aliases": [
+        "bgm_adv_unit_02_1",
+        "bgm_adv_unit_02_2",
+        "bgm_adv_unit_02_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_unit_theme",
+      "source": "bgm_adv_unit_theme.awb",
+      "source_file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+      "subsong": 3,
+      "aliases": [
+        "bgm_adv_unit_03_1",
+        "bgm_adv_unit_03_2",
+        "bgm_adv_unit_03_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_unit_theme",
+      "source": "bgm_adv_unit_theme.awb",
+      "source_file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+      "subsong": 4,
+      "aliases": [
+        "bgm_adv_unit_04_1",
+        "bgm_adv_unit_04_2",
+        "bgm_adv_unit_04_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_unit_theme",
+      "source": "bgm_adv_unit_theme.awb",
+      "source_file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+      "subsong": 5,
+      "aliases": [
+        "bgm_adv_unit_05_1",
+        "bgm_adv_unit_05_2",
+        "bgm_adv_unit_05_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_unit_theme",
+      "source": "bgm_adv_unit_theme.awb",
+      "source_file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+      "subsong": 6,
+      "aliases": [
+        "bgm_adv_unit_06_1",
+        "bgm_adv_unit_06_2",
+        "bgm_adv_unit_06_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_unit_theme",
+      "source": "bgm_adv_unit_theme.awb",
+      "source_file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+      "subsong": 7,
+      "aliases": [
+        "bgm_adv_unit_07_1",
+        "bgm_adv_unit_07_2",
+        "bgm_adv_unit_07_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_adv_unit_theme",
+      "source": "bgm_adv_unit_theme.awb",
+      "source_file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+      "subsong": 8,
+      "aliases": [
+        "bgm_adv_unit_08_1",
+        "bgm_adv_unit_08_2",
+        "bgm_adv_unit_08_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_april_2026",
+      "source": "bgm_april_2026.awb",
+      "source_file": "KY7FZ5GBWQZVLTYOG33TMZNTWY",
+      "subsong": 1,
+      "aliases": [
+        "april_2026_top"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_birthday",
+      "source": "bgm_birthday.awb",
+      "source_file": "LG3TQ7JVVYE6DNUR5U2KK5QXLY",
+      "subsong": 1,
+      "aliases": [
+        "bgm_birthday_reward"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza",
+      "source": "bgm_enza.acb",
+      "source_file": "UWCTRHCYZIJFGAYJ7ZTZQ52HM4",
+      "subsong": 1,
+      "aliases": [
+        "0197"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza",
+      "source": "bgm_enza.acb",
+      "source_file": "UWCTRHCYZIJFGAYJ7ZTZQ52HM4",
+      "subsong": 2,
+      "aliases": [
+        "0199"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza",
+      "source": "bgm_enza.acb",
+      "source_file": "UWCTRHCYZIJFGAYJ7ZTZQ52HM4",
+      "subsong": 3,
+      "aliases": [
+        "0122"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza",
+      "source": "bgm_enza.acb",
+      "source_file": "UWCTRHCYZIJFGAYJ7ZTZQ52HM4",
+      "subsong": 4,
+      "aliases": [
+        "1611_loop"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza",
+      "source": "bgm_enza.acb",
+      "source_file": "UWCTRHCYZIJFGAYJ7ZTZQ52HM4",
+      "subsong": 5,
+      "aliases": [
+        "4step2"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza",
+      "source": "bgm_enza.acb",
+      "source_file": "UWCTRHCYZIJFGAYJ7ZTZQ52HM4",
+      "subsong": 6,
+      "aliases": [
+        "BGM075"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_2",
+      "source": "bgm_enza_2.awb",
+      "source_file": "GLAD2UXET4YKXWHK6DJXLDFR6Y",
+      "subsong": 1,
+      "aliases": [
+        "BGM1016"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_3",
+      "source": "bgm_enza_3.awb",
+      "source_file": "PVUZWXZUETXC2ZWZBGZ7Q7F4T4",
+      "subsong": 1,
+      "aliases": [
+        "BGM075_earphone"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_4",
+      "source": "bgm_enza_4.awb",
+      "source_file": "XQ6NSAFRENTMVWB7FEW3Y3UF2Q",
+      "subsong": 1,
+      "aliases": [
+        "107"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_5",
+      "source": "bgm_enza_5.awb",
+      "source_file": "LHNTM6YWJXHF2KPFL3VMPTDBMU",
+      "subsong": 1,
+      "aliases": [
+        "128"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_6",
+      "source": "bgm_enza_6.awb",
+      "source_file": "3YPV5W5WTCWOWZJA5AY42RKXCI",
+      "subsong": 1,
+      "aliases": [
+        "090"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_6",
+      "source": "bgm_enza_6.awb",
+      "source_file": "3YPV5W5WTCWOWZJA5AY42RKXCI",
+      "subsong": 2,
+      "aliases": [
+        "131",
+        "131_volume_up"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_8",
+      "source": "bgm_enza_8.awb",
+      "source_file": "UUMP56RLJYNERXECVGML2DWH7U",
+      "subsong": 1,
+      "aliases": [
+        "090_looped"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 1,
+      "aliases": [
+        "0052"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 2,
+      "aliases": [
+        "047"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 3,
+      "aliases": [
+        "062"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 4,
+      "aliases": [
+        "065"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 5,
+      "aliases": [
+        "076"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 6,
+      "aliases": [
+        "077"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 7,
+      "aliases": [
+        "083"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 8,
+      "aliases": [
+        "089"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 9,
+      "aliases": [
+        "091"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 10,
+      "aliases": [
+        "097"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 11,
+      "aliases": [
+        "099"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 12,
+      "aliases": [
+        "100"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 13,
+      "aliases": [
+        "101"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 14,
+      "aliases": [
+        "102"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 15,
+      "aliases": [
+        "105"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 16,
+      "aliases": [
+        "108"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 17,
+      "aliases": [
+        "119"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 18,
+      "aliases": [
+        "123"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 19,
+      "aliases": [
+        "124"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_enza_9",
+      "source": "bgm_enza_9.awb",
+      "source_file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+      "subsong": 20,
+      "aliases": [
+        "127"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha",
+      "source": "bgm_gasha.awb",
+      "source_file": "P4N6OEC5PKUCKDWVLLVTFYXS2U",
+      "subsong": 1,
+      "aliases": [
+        "gasha_pidle_rotate",
+        "gasha_rotate"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha",
+      "source": "bgm_gasha.awb",
+      "source_file": "P4N6OEC5PKUCKDWVLLVTFYXS2U",
+      "subsong": 2,
+      "aliases": [
+        "gasha_pidle_rotate_before"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha",
+      "source": "bgm_gasha.awb",
+      "source_file": "P4N6OEC5PKUCKDWVLLVTFYXS2U",
+      "subsong": 3,
+      "aliases": [
+        "gasha_schara_rotate"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha",
+      "source": "bgm_gasha.awb",
+      "source_file": "P4N6OEC5PKUCKDWVLLVTFYXS2U",
+      "subsong": 4,
+      "aliases": [
+        "gasha_top"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha2",
+      "source": "bgm_gasha2.acb",
+      "source_file": "IMIQZVCXRFUGFZEHAPRYFN2SPE",
+      "subsong": 1,
+      "aliases": [
+        "gasha_scene1"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha2",
+      "source": "bgm_gasha2.acb",
+      "source_file": "IMIQZVCXRFUGFZEHAPRYFN2SPE",
+      "subsong": 2,
+      "aliases": [
+        "gasha_scene1"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha2",
+      "source": "bgm_gasha2.acb",
+      "source_file": "IMIQZVCXRFUGFZEHAPRYFN2SPE",
+      "subsong": 3,
+      "aliases": [
+        "gasha_scene3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha2",
+      "source": "bgm_gasha2.acb",
+      "source_file": "IMIQZVCXRFUGFZEHAPRYFN2SPE",
+      "subsong": 4,
+      "aliases": [
+        "gasha_scene3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha2",
+      "source": "bgm_gasha2.acb",
+      "source_file": "IMIQZVCXRFUGFZEHAPRYFN2SPE",
+      "subsong": 5,
+      "aliases": [
+        "gasha_scene4"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha2",
+      "source": "bgm_gasha2.acb",
+      "source_file": "IMIQZVCXRFUGFZEHAPRYFN2SPE",
+      "subsong": 6,
+      "aliases": [
+        "gasha_scene4"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_gasha2",
+      "source": "bgm_gasha2.awb",
+      "source_file": "XPBTNY7V6MRA6ZZLXQ2G43NCZ4",
+      "subsong": 1,
+      "aliases": [],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.acb",
+      "source_file": "Y6PE3OHUDIYTPLAXK36GRS4S7E",
+      "subsong": 1,
+      "aliases": [
+        "title"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 1,
+      "aliases": [
+        "home_main_day_e"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 2,
+      "aliases": [
+        "home_main_day_b"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 3,
+      "aliases": [
+        "home_main_day_c"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 4,
+      "aliases": [
+        "home_main_day_d"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 5,
+      "aliases": [
+        "home_main_day_f"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 6,
+      "aliases": [
+        "home_main_day_a"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 7,
+      "aliases": [
+        "home_main_morning_e"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 8,
+      "aliases": [
+        "home_main_morning_b"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 9,
+      "aliases": [
+        "home_main_morning_c"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 10,
+      "aliases": [
+        "home_main_morning_d"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 11,
+      "aliases": [
+        "home_main_morning_f"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 12,
+      "aliases": [
+        "home_main_morning_a"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 13,
+      "aliases": [
+        "home_main_night_e"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 14,
+      "aliases": [
+        "home_main_night_b"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 15,
+      "aliases": [
+        "home_main_night_c"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 16,
+      "aliases": [
+        "home_main_night_d"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 17,
+      "aliases": [
+        "home_main_night_f"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_home",
+      "source": "bgm_home.awb",
+      "source_file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+      "subsong": 18,
+      "aliases": [
+        "home_main_night_a"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_live",
+      "source": "bgm_live.awb",
+      "source_file": "WSHLZUQ7BB3HOBFMSIUP6EXCTE",
+      "subsong": 1,
+      "aliases": [
+        "live_result_clear"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_live",
+      "source": "bgm_live.awb",
+      "source_file": "WSHLZUQ7BB3HOBFMSIUP6EXCTE",
+      "subsong": 2,
+      "aliases": [
+        "live_result_failed"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_live_technical",
+      "source": "bgm_live_technical.awb",
+      "source_file": "KSME2XY6LJGV2DLCF2B5PQLMWU",
+      "subsong": 1,
+      "aliases": [
+        "live_result_technical"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_photo",
+      "source": "bgm_photo.awb",
+      "source_file": "VPPG6LUXOXP2CUHSPPJHJU2EZ4",
+      "subsong": 1,
+      "aliases": [
+        "bgm_photo"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 1,
+      "aliases": [
+        "audition_result",
+        "audition_result_failed"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 2,
+      "aliases": [
+        "lesson_result_failure",
+        "lesson_result_success"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 3,
+      "aliases": [
+        "produce_lesson_sp"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 4,
+      "aliases": [
+        "produce_lesson_vi"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 5,
+      "aliases": [
+        "produce_result"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 6,
+      "aliases": [],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 7,
+      "aliases": [
+        "produce_top_01_1",
+        "produce_top_02_1",
+        "produce_top_03_1"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 8,
+      "aliases": [
+        "produce_top_01_2",
+        "produce_top_02_2",
+        "produce_top_03_2"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 9,
+      "aliases": [
+        "produce_top_01_3",
+        "produce_top_02_3",
+        "produce_top_03_3"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 10,
+      "aliases": [
+        "produce_unit_01"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 11,
+      "aliases": [
+        "produce_unit_02"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 12,
+      "aliases": [
+        "produce_unit_03"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 13,
+      "aliases": [
+        "produce_unit_04"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 14,
+      "aliases": [
+        "produce_unit_05"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 15,
+      "aliases": [
+        "produce_unit_06"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 16,
+      "aliases": [
+        "produce_unit_07"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 17,
+      "aliases": [
+        "produce_unit_08"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 18,
+      "aliases": [
+        "select"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 19,
+      "aliases": [
+        "tour_top"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_produce",
+      "source": "bgm_produce.awb",
+      "source_file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+      "subsong": 20,
+      "aliases": [
+        "lesson_jingle_success"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s10_30100900_1",
+      "source": "bgm_s10_30100900_1.acb",
+      "source_file": "VBCYKTLQHJ5EKTXPKRIO6NKOSQ",
+      "subsong": 1,
+      "aliases": [
+        "bgm_ShinyD_full"
+      ],
+      "song_candidates": [
+        {
+          "code": "025_shinyd",
+          "id": 25,
+          "title": "いつか Shiny Days",
+          "audio": {
+            "id": "root/raw/025_shinyd.acb",
+            "name": "025_shinyd.acb",
+            "type": "acb",
+            "file": "V73YYYCTPJZDKKTUXDZMRVB26Y",
+            "size": 2283456,
+            "checksum": 7946716183695683777,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 16817987766230353581
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_25.png",
+            "name": "music_jacket_25.png",
+            "type": "png",
+            "file": "5VF52XLJMUHG7XFS5OF265JRE4",
+            "size": 462511,
+            "checksum": 3228673281544492944,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 9855717464407142630
+          },
+          "matched_aliases": [
+            "bgm_ShinyD_full"
+          ]
+        }
+      ],
+      "scenario": "s10_30100900",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s10_30100900_1",
+      "source": "bgm_s10_30100900_1.acb",
+      "source_file": "VBCYKTLQHJ5EKTXPKRIO6NKOSQ",
+      "subsong": 2,
+      "aliases": [
+        "bgm_ShinyD_inst_full"
+      ],
+      "song_candidates": [
+        {
+          "code": "025_shinyd",
+          "id": 25,
+          "title": "いつか Shiny Days",
+          "audio": {
+            "id": "root/raw/025_shinyd.acb",
+            "name": "025_shinyd.acb",
+            "type": "acb",
+            "file": "V73YYYCTPJZDKKTUXDZMRVB26Y",
+            "size": 2283456,
+            "checksum": 7946716183695683777,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 16817987766230353581
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_25.png",
+            "name": "music_jacket_25.png",
+            "type": "png",
+            "file": "5VF52XLJMUHG7XFS5OF265JRE4",
+            "size": 462511,
+            "checksum": 3228673281544492944,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 9855717464407142630
+          },
+          "matched_aliases": [
+            "bgm_ShinyD_inst_full"
+          ]
+        }
+      ],
+      "scenario": "s10_30100900",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s10_31101000",
+      "source": "bgm_s10_31101000.acb",
+      "source_file": "XLAOMBQRBNXQHP3CKJYZKTDYKY",
+      "subsong": 1,
+      "aliases": [
+        "bgm_SuperD_outro"
+      ],
+      "song_candidates": [
+        {
+          "code": "182_superd",
+          "id": 182,
+          "title": "SUPER DUPER DREAMER",
+          "audio": {
+            "id": "root/raw/182_superd.acb",
+            "name": "182_superd.acb",
+            "type": "acb",
+            "file": "REHKXDYLIUV6DZ5XGZJX7JGHJA",
+            "size": 1941440,
+            "checksum": 13775501084005732904,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3593876041179126276
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_182.png",
+            "name": "music_jacket_182.png",
+            "type": "png",
+            "file": "A3AMNSIS3MPS6FCXYTDRNCEMU4",
+            "size": 507106,
+            "checksum": 8762073236003691408,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 8103007576715792799
+          },
+          "matched_aliases": [
+            "bgm_SuperD_outro"
+          ]
+        }
+      ],
+      "scenario": "s10_31101000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s10_32701000",
+      "source": "bgm_s10_32701000.acb",
+      "source_file": "MNWRMK7XNDFYQC7WR5CKTCUR2M",
+      "subsong": 1,
+      "aliases": [
+        "bgm_CountD_outro_smartphone"
+      ],
+      "song_candidates": [
+        {
+          "code": "174_countd",
+          "id": 174,
+          "title": "カウントダウンラブ",
+          "audio": {
+            "id": "root/raw/174_countd.acb",
+            "name": "174_countd.acb",
+            "type": "acb",
+            "file": "AMWGHFLEPWPTDIXIKPMINAXZJU",
+            "size": 6017824,
+            "checksum": 3756244480175681266,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 15807895979644874752
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_174.png",
+            "name": "music_jacket_174.png",
+            "type": "png",
+            "file": "IEWK4AZIYOEFLMNQLBFEMYBEKM",
+            "size": 498405,
+            "checksum": 6282059789971308499,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 7423714541030360204
+          },
+          "matched_aliases": [
+            "bgm_CountD_outro_smartphone"
+          ]
+        }
+      ],
+      "scenario": "s10_32701000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01040300",
+      "source": "bgm_s42_01040300.acb",
+      "source_file": "NRQKEMCFBFQ4DII7PDDZLK6Y74",
+      "subsong": 1,
+      "aliases": [
+        "bgm_SleepN_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "172_sleepn",
+          "id": 172,
+          "title": "Sleepless Nights",
+          "audio": {
+            "id": "root/raw/172_sleepn.acb",
+            "name": "172_sleepn.acb",
+            "type": "acb",
+            "file": "OZKL446PPVOG6GM3OPHGWMHWYA",
+            "size": 2220384,
+            "checksum": 16372568795747868947,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 13983329409537295366
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_172.png",
+            "name": "music_jacket_172.png",
+            "type": "png",
+            "file": "HVPUSDVSRAVMZTRL35CIGAY2JE",
+            "size": 388594,
+            "checksum": 14870787071693194793,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 1714683794178445631
+          },
+          "matched_aliases": [
+            "bgm_SleepN_inst"
+          ]
+        }
+      ],
+      "scenario": "s42_01040300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01080300",
+      "source": "bgm_s42_01080300.acb",
+      "source_file": "GDRXR5SBH7Q72L4U4FVQRLXU2A",
+      "subsong": 1,
+      "aliases": [
+        "bgm_Aiknow"
+      ],
+      "song_candidates": [
+        {
+          "code": "173_aiknow",
+          "id": 173,
+          "title": "アイノウ",
+          "audio": {
+            "id": "root/raw/173_aiknow.acb",
+            "name": "173_aiknow.acb",
+            "type": "acb",
+            "file": "FVAHKSQGQTCABIAT6ZNZYOHSKA",
+            "size": 1924064,
+            "checksum": 9887078175593681248,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 11671946686511415191
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_173.png",
+            "name": "music_jacket_173.png",
+            "type": "png",
+            "file": "OFOLYI5NEU6HYWF7I6P3RVYLTY",
+            "size": 456384,
+            "checksum": 13289713891866252257,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 6972046505712746063
+          },
+          "matched_aliases": [
+            "bgm_Aiknow"
+          ]
+        }
+      ],
+      "scenario": "s42_01080300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01080300",
+      "source": "bgm_s42_01080300.acb",
+      "source_file": "GDRXR5SBH7Q72L4U4FVQRLXU2A",
+      "subsong": 2,
+      "aliases": [
+        "bgm_Aiknow_inst_1C5s"
+      ],
+      "song_candidates": [
+        {
+          "code": "173_aiknow",
+          "id": 173,
+          "title": "アイノウ",
+          "audio": {
+            "id": "root/raw/173_aiknow.acb",
+            "name": "173_aiknow.acb",
+            "type": "acb",
+            "file": "FVAHKSQGQTCABIAT6ZNZYOHSKA",
+            "size": 1924064,
+            "checksum": 9887078175593681248,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 11671946686511415191
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_173.png",
+            "name": "music_jacket_173.png",
+            "type": "png",
+            "file": "OFOLYI5NEU6HYWF7I6P3RVYLTY",
+            "size": 456384,
+            "checksum": 13289713891866252257,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 6972046505712746063
+          },
+          "matched_aliases": [
+            "bgm_Aiknow_inst_1C5s"
+          ]
+        }
+      ],
+      "scenario": "s42_01080300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01210100",
+      "source": "bgm_s42_01210100.acb",
+      "source_file": "5WYKUDOCLCBINVFLT6TKWIUHHM",
+      "subsong": 1,
+      "aliases": [
+        "bgm_BlesNs_inst_smartphone"
+      ],
+      "song_candidates": [
+        {
+          "code": "181_blesns",
+          "id": 181,
+          "title": "ボーダーレス・ノンストレス",
+          "audio": {
+            "id": "root/raw/181_blesns.acb",
+            "name": "181_blesns.acb",
+            "type": "acb",
+            "file": "NWFOX2J5ZU7CRTGJTHF3Y2AOLQ",
+            "size": 3923488,
+            "checksum": 8222515139701777150,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3094137192125496323
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_181.png",
+            "name": "music_jacket_181.png",
+            "type": "png",
+            "file": "ND4TFDIOLU7M2F6X2QIFD5MYKE",
+            "size": 310284,
+            "checksum": 17802589268577837366,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 16820122089839566863
+          },
+          "matched_aliases": [
+            "bgm_BlesNs_inst_smartphone"
+          ]
+        }
+      ],
+      "scenario": "s42_01210100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01220100",
+      "source": "bgm_s42_01220100.acb",
+      "source_file": "3UQXZRKWEXRFDNFWZM7OKBFVVI",
+      "subsong": 1,
+      "aliases": [
+        "bgm_RingRR"
+      ],
+      "song_candidates": [
+        {
+          "code": "184_ringrr",
+          "id": 184,
+          "title": "Ring Ring Ringの魔法",
+          "audio": {
+            "id": "root/raw/184_ringrr.acb",
+            "name": "184_ringrr.acb",
+            "type": "acb",
+            "file": "PEUYDBC4LTBUMU2ENB4A564HQU",
+            "size": 2430432,
+            "checksum": 6531489681948023799,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 17043414675112429090
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_184.png",
+            "name": "music_jacket_184.png",
+            "type": "png",
+            "file": "YYJW7AG3PH4ML66FGDBYVTD4EA",
+            "size": 510686,
+            "checksum": 455780252459867498,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 53542557167502380
+          },
+          "matched_aliases": [
+            "bgm_RingRR"
+          ]
+        }
+      ],
+      "scenario": "s42_01220100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01220100",
+      "source": "bgm_s42_01220100.acb",
+      "source_file": "3UQXZRKWEXRFDNFWZM7OKBFVVI",
+      "subsong": 2,
+      "aliases": [
+        "bgm_RingRR_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "184_ringrr",
+          "id": 184,
+          "title": "Ring Ring Ringの魔法",
+          "audio": {
+            "id": "root/raw/184_ringrr.acb",
+            "name": "184_ringrr.acb",
+            "type": "acb",
+            "file": "PEUYDBC4LTBUMU2ENB4A564HQU",
+            "size": 2430432,
+            "checksum": 6531489681948023799,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 17043414675112429090
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_184.png",
+            "name": "music_jacket_184.png",
+            "type": "png",
+            "file": "YYJW7AG3PH4ML66FGDBYVTD4EA",
+            "size": 510686,
+            "checksum": 455780252459867498,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 53542557167502380
+          },
+          "matched_aliases": [
+            "bgm_RingRR_inst"
+          ]
+        }
+      ],
+      "scenario": "s42_01220100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01230100",
+      "source": "bgm_s42_01230100.awb",
+      "source_file": "ELM6L2VIGWOD6DW5GNJ4ZEL72E",
+      "subsong": 1,
+      "aliases": [
+        "bgm_SuperD_inst_live"
+      ],
+      "song_candidates": [
+        {
+          "code": "182_superd",
+          "id": 182,
+          "title": "SUPER DUPER DREAMER",
+          "audio": {
+            "id": "root/raw/182_superd.acb",
+            "name": "182_superd.acb",
+            "type": "acb",
+            "file": "REHKXDYLIUV6DZ5XGZJX7JGHJA",
+            "size": 1941440,
+            "checksum": 13775501084005732904,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3593876041179126276
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_182.png",
+            "name": "music_jacket_182.png",
+            "type": "png",
+            "file": "A3AMNSIS3MPS6FCXYTDRNCEMU4",
+            "size": 507106,
+            "checksum": 8762073236003691408,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 8103007576715792799
+          },
+          "matched_aliases": [
+            "bgm_SuperD_inst_live"
+          ]
+        }
+      ],
+      "scenario": "s42_01230100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01230100",
+      "source": "bgm_s42_01230100.awb",
+      "source_file": "ELM6L2VIGWOD6DW5GNJ4ZEL72E",
+      "subsong": 2,
+      "aliases": [
+        "bgm_SuperD_inst_smartpone"
+      ],
+      "song_candidates": [
+        {
+          "code": "182_superd",
+          "id": 182,
+          "title": "SUPER DUPER DREAMER",
+          "audio": {
+            "id": "root/raw/182_superd.acb",
+            "name": "182_superd.acb",
+            "type": "acb",
+            "file": "REHKXDYLIUV6DZ5XGZJX7JGHJA",
+            "size": 1941440,
+            "checksum": 13775501084005732904,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3593876041179126276
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_182.png",
+            "name": "music_jacket_182.png",
+            "type": "png",
+            "file": "A3AMNSIS3MPS6FCXYTDRNCEMU4",
+            "size": 507106,
+            "checksum": 8762073236003691408,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 8103007576715792799
+          },
+          "matched_aliases": [
+            "bgm_SuperD_inst_smartpone"
+          ]
+        }
+      ],
+      "scenario": "s42_01230100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01230100",
+      "source": "bgm_s42_01230100.awb",
+      "source_file": "ELM6L2VIGWOD6DW5GNJ4ZEL72E",
+      "subsong": 3,
+      "aliases": [
+        "bgm_SuperD",
+        "bgm_SuperD_volume_up"
+      ],
+      "song_candidates": [
+        {
+          "code": "182_superd",
+          "id": 182,
+          "title": "SUPER DUPER DREAMER",
+          "audio": {
+            "id": "root/raw/182_superd.acb",
+            "name": "182_superd.acb",
+            "type": "acb",
+            "file": "REHKXDYLIUV6DZ5XGZJX7JGHJA",
+            "size": 1941440,
+            "checksum": 13775501084005732904,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 3593876041179126276
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_182.png",
+            "name": "music_jacket_182.png",
+            "type": "png",
+            "file": "A3AMNSIS3MPS6FCXYTDRNCEMU4",
+            "size": 507106,
+            "checksum": 8762073236003691408,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 8103007576715792799
+          },
+          "matched_aliases": [
+            "bgm_SuperD",
+            "bgm_SuperD_volume_up"
+          ]
+        }
+      ],
+      "scenario": "s42_01230100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01250100",
+      "source": "bgm_s42_01250100.acb",
+      "source_file": "OPVF2OJCYBTR4TT572LM45GUJU",
+      "subsong": 1,
+      "aliases": [
+        "bgm_CountD_intro"
+      ],
+      "song_candidates": [
+        {
+          "code": "174_countd",
+          "id": 174,
+          "title": "カウントダウンラブ",
+          "audio": {
+            "id": "root/raw/174_countd.acb",
+            "name": "174_countd.acb",
+            "type": "acb",
+            "file": "AMWGHFLEPWPTDIXIKPMINAXZJU",
+            "size": 6017824,
+            "checksum": 3756244480175681266,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 15807895979644874752
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_174.png",
+            "name": "music_jacket_174.png",
+            "type": "png",
+            "file": "IEWK4AZIYOEFLMNQLBFEMYBEKM",
+            "size": 498405,
+            "checksum": 6282059789971308499,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 7423714541030360204
+          },
+          "matched_aliases": [
+            "bgm_CountD_intro"
+          ]
+        }
+      ],
+      "scenario": "s42_01250100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01260102",
+      "source": "bgm_s42_01260102.acb",
+      "source_file": "EC2LPKH6RWSBYFPE6LLXMS7GOM",
+      "subsong": 1,
+      "aliases": [
+        "bgm_SankaF"
+      ],
+      "song_candidates": [
+        {
+          "code": "185_sankaf",
+          "id": 185,
+          "title": "散花-sanka-",
+          "audio": {
+            "id": "root/raw/185_sankaf.acb",
+            "name": "185_sankaf.acb",
+            "type": "acb",
+            "file": "7CGMMKM3MU5IGEBKW6PGOIBD4Q",
+            "size": 2619008,
+            "checksum": 1042764428429683092,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 16226043465331622099
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_185.png",
+            "name": "music_jacket_185.png",
+            "type": "png",
+            "file": "F5CA3NANQIT3DCTJGTAUH4C3QI",
+            "size": 479933,
+            "checksum": 9897879765399866367,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 8625607306047335260
+          },
+          "matched_aliases": [
+            "bgm_SankaF"
+          ]
+        }
+      ],
+      "scenario": "s42_01260102",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01260102",
+      "source": "bgm_s42_01260102.acb",
+      "source_file": "EC2LPKH6RWSBYFPE6LLXMS7GOM",
+      "subsong": 2,
+      "aliases": [
+        "bgm_SankaF_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "185_sankaf",
+          "id": 185,
+          "title": "散花-sanka-",
+          "audio": {
+            "id": "root/raw/185_sankaf.acb",
+            "name": "185_sankaf.acb",
+            "type": "acb",
+            "file": "7CGMMKM3MU5IGEBKW6PGOIBD4Q",
+            "size": 2619008,
+            "checksum": 1042764428429683092,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 16226043465331622099
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_185.png",
+            "name": "music_jacket_185.png",
+            "type": "png",
+            "file": "F5CA3NANQIT3DCTJGTAUH4C3QI",
+            "size": 479933,
+            "checksum": 9897879765399866367,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 8625607306047335260
+          },
+          "matched_aliases": [
+            "bgm_SankaF_inst"
+          ]
+        }
+      ],
+      "scenario": "s42_01260102",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01260102",
+      "source": "bgm_s42_01260102.acb",
+      "source_file": "EC2LPKH6RWSBYFPE6LLXMS7GOM",
+      "subsong": 3,
+      "aliases": [
+        "bgm_SankaF_tv"
+      ],
+      "song_candidates": [
+        {
+          "code": "185_sankaf",
+          "id": 185,
+          "title": "散花-sanka-",
+          "audio": {
+            "id": "root/raw/185_sankaf.acb",
+            "name": "185_sankaf.acb",
+            "type": "acb",
+            "file": "7CGMMKM3MU5IGEBKW6PGOIBD4Q",
+            "size": 2619008,
+            "checksum": 1042764428429683092,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 16226043465331622099
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_185.png",
+            "name": "music_jacket_185.png",
+            "type": "png",
+            "file": "F5CA3NANQIT3DCTJGTAUH4C3QI",
+            "size": 479933,
+            "checksum": 9897879765399866367,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 8625607306047335260
+          },
+          "matched_aliases": [
+            "bgm_SankaF_tv"
+          ]
+        }
+      ],
+      "scenario": "s42_01260102",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01270100",
+      "source": "bgm_s42_01270100.acb",
+      "source_file": "5NWRIOSWVZXJA3JJEMGAAS6ZFE",
+      "subsong": 1,
+      "aliases": [
+        "bgm_TokyoG"
+      ],
+      "song_candidates": [
+        {
+          "code": "189_tokyog",
+          "id": 189,
+          "title": "Tokyo自由系*ガール",
+          "audio": {
+            "id": "root/raw/189_tokyog.acb",
+            "name": "189_tokyog.acb",
+            "type": "acb",
+            "file": "FZ2SFCWQFMOY4FKRZYIZSYFVJU",
+            "size": 2340768,
+            "checksum": 13875848061670320278,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 10295994974094403597
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_189.png",
+            "name": "music_jacket_189.png",
+            "type": "png",
+            "file": "YKDTNEGHBFVO3XYQIIYVFFEL4M",
+            "size": 494559,
+            "checksum": 15895801039216861047,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 10821997724698640442
+          },
+          "matched_aliases": [
+            "bgm_TokyoG"
+          ]
+        }
+      ],
+      "scenario": "s42_01270100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01270100",
+      "source": "bgm_s42_01270100.acb",
+      "source_file": "5NWRIOSWVZXJA3JJEMGAAS6ZFE",
+      "subsong": 2,
+      "aliases": [
+        "bgm_TokyoG_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "189_tokyog",
+          "id": 189,
+          "title": "Tokyo自由系*ガール",
+          "audio": {
+            "id": "root/raw/189_tokyog.acb",
+            "name": "189_tokyog.acb",
+            "type": "acb",
+            "file": "FZ2SFCWQFMOY4FKRZYIZSYFVJU",
+            "size": 2340768,
+            "checksum": 13875848061670320278,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 10295994974094403597
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_189.png",
+            "name": "music_jacket_189.png",
+            "type": "png",
+            "file": "YKDTNEGHBFVO3XYQIIYVFFEL4M",
+            "size": 494559,
+            "checksum": 15895801039216861047,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 10821997724698640442
+          },
+          "matched_aliases": [
+            "bgm_TokyoG_inst"
+          ]
+        }
+      ],
+      "scenario": "s42_01270100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01270100",
+      "source": "bgm_s42_01270100.acb",
+      "source_file": "5NWRIOSWVZXJA3JJEMGAAS6ZFE",
+      "subsong": 3,
+      "aliases": [
+        "bgm_TokyoG_inst_smartphone"
+      ],
+      "song_candidates": [
+        {
+          "code": "189_tokyog",
+          "id": 189,
+          "title": "Tokyo自由系*ガール",
+          "audio": {
+            "id": "root/raw/189_tokyog.acb",
+            "name": "189_tokyog.acb",
+            "type": "acb",
+            "file": "FZ2SFCWQFMOY4FKRZYIZSYFVJU",
+            "size": 2340768,
+            "checksum": 13875848061670320278,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 10295994974094403597
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_189.png",
+            "name": "music_jacket_189.png",
+            "type": "png",
+            "file": "YKDTNEGHBFVO3XYQIIYVFFEL4M",
+            "size": 494559,
+            "checksum": 15895801039216861047,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 10821997724698640442
+          },
+          "matched_aliases": [
+            "bgm_TokyoG_inst_smartphone"
+          ]
+        }
+      ],
+      "scenario": "s42_01270100",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01890300",
+      "source": "bgm_s42_01890300.acb",
+      "source_file": "XZMRHJME6WIW2RNAYDHKJZVPRI",
+      "subsong": 1,
+      "aliases": [
+        "bgm_Utakat"
+      ],
+      "song_candidates": [
+        {
+          "code": "210_utakat",
+          "id": 210,
+          "title": "泡沫に染まる",
+          "audio": {
+            "id": "root/raw/210_utakat.acb",
+            "name": "210_utakat.acb",
+            "type": "acb",
+            "file": "UWURCNTFPE32SLD6RN2MPY6SLU",
+            "size": 4964000,
+            "checksum": 13202430184407022777,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 8788220195206217463
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_210.png",
+            "name": "music_jacket_210.png",
+            "type": "png",
+            "file": "32HRJNUC7NNKAVIGCCI3RMLLYU",
+            "size": 506582,
+            "checksum": 4015712461850148085,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5668365107041542214
+          },
+          "matched_aliases": [
+            "bgm_Utakat"
+          ]
+        }
+      ],
+      "scenario": "s42_01890300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s42_01890300",
+      "source": "bgm_s42_01890300.acb",
+      "source_file": "XZMRHJME6WIW2RNAYDHKJZVPRI",
+      "subsong": 2,
+      "aliases": [
+        "bgm_Utakat_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "210_utakat",
+          "id": 210,
+          "title": "泡沫に染まる",
+          "audio": {
+            "id": "root/raw/210_utakat.acb",
+            "name": "210_utakat.acb",
+            "type": "acb",
+            "file": "UWURCNTFPE32SLD6RN2MPY6SLU",
+            "size": 4964000,
+            "checksum": 13202430184407022777,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 8788220195206217463
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_210.png",
+            "name": "music_jacket_210.png",
+            "type": "png",
+            "file": "32HRJNUC7NNKAVIGCCI3RMLLYU",
+            "size": 506582,
+            "checksum": 4015712461850148085,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5668365107041542214
+          },
+          "matched_aliases": [
+            "bgm_Utakat_inst"
+          ]
+        }
+      ],
+      "scenario": "s42_01890300",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s43_02030000",
+      "source": "bgm_s43_02030000.acb",
+      "source_file": "4YG7IR4ZNVEIEOJC2JINPU2N2I",
+      "subsong": 1,
+      "aliases": [
+        "bgm_Alstro_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "008_alstro",
+          "id": 8,
+          "title": "アルストロメリア",
+          "audio": {
+            "id": "root/raw/008_alstro.acb",
+            "name": "008_alstro.acb",
+            "type": "acb",
+            "file": "SSQYMQOHADMBUC7JWH7FGDXQ3U",
+            "size": 3982496,
+            "checksum": 7995404691877797550,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 2366180684024983233
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_8.png",
+            "name": "music_jacket_8.png",
+            "type": "png",
+            "file": "TMOEOZQFVX3UJGYBHTYMHG7ZXI",
+            "size": 219701,
+            "checksum": 561448369945850258,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5445251667721201844
+          },
+          "matched_aliases": [
+            "bgm_Alstro_inst"
+          ]
+        }
+      ],
+      "scenario": "s43_02030000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s43_02030000",
+      "source": "bgm_s43_02030000.acb",
+      "source_file": "4YG7IR4ZNVEIEOJC2JINPU2N2I",
+      "subsong": 2,
+      "aliases": [
+        "bgm_Noichi_piano"
+      ],
+      "song_candidates": [
+        {
+          "code": "176_noichi",
+          "id": 176,
+          "title": "1/3",
+          "audio": {
+            "id": "root/raw/176_noichi.acb",
+            "name": "176_noichi.acb",
+            "type": "acb",
+            "file": "OOHGCXJMBK5OGMZHXVTY36KHQQ",
+            "size": 2188992,
+            "checksum": 11357058864741829443,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 8613520385110788660
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_176.png",
+            "name": "music_jacket_176.png",
+            "type": "png",
+            "file": "25IS47RSR77W2XZCJBMHBUEI4A",
+            "size": 433303,
+            "checksum": 7630405664660641488,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 9877102184498305644
+          },
+          "matched_aliases": [
+            "bgm_Noichi_piano"
+          ]
+        }
+      ],
+      "scenario": "s43_02030000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s43_02030000",
+      "source": "bgm_s43_02030000.acb",
+      "source_file": "4YG7IR4ZNVEIEOJC2JINPU2N2I",
+      "subsong": 3,
+      "aliases": [
+        "bgm_Resona"
+      ],
+      "song_candidates": [
+        {
+          "code": "063_resona",
+          "id": 63,
+          "title": "Resonance⁺",
+          "audio": {
+            "id": "root/raw/063_resona.acb",
+            "name": "063_resona.acb",
+            "type": "acb",
+            "file": "3IDLYMMO6XXXHPZVBVMOISTYZE",
+            "size": 2095104,
+            "checksum": 10266421004186061975,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 1383939186329756569
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_63.png",
+            "name": "music_jacket_63.png",
+            "type": "png",
+            "file": "B3LRU63Q4JW7CB2BH25IDXFRFU",
+            "size": 508857,
+            "checksum": 15022740628600475073,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 17238411949267902256
+          },
+          "matched_aliases": [
+            "bgm_Resona"
+          ]
+        }
+      ],
+      "scenario": "s43_02030000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s43_02030000",
+      "source": "bgm_s43_02030000.acb",
+      "source_file": "4YG7IR4ZNVEIEOJC2JINPU2N2I",
+      "subsong": 4,
+      "aliases": [
+        "bgm_Resona_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "063_resona",
+          "id": 63,
+          "title": "Resonance⁺",
+          "audio": {
+            "id": "root/raw/063_resona.acb",
+            "name": "063_resona.acb",
+            "type": "acb",
+            "file": "3IDLYMMO6XXXHPZVBVMOISTYZE",
+            "size": 2095104,
+            "checksum": 10266421004186061975,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 1383939186329756569
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_63.png",
+            "name": "music_jacket_63.png",
+            "type": "png",
+            "file": "B3LRU63Q4JW7CB2BH25IDXFRFU",
+            "size": 508857,
+            "checksum": 15022740628600475073,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 17238411949267902256
+          },
+          "matched_aliases": [
+            "bgm_Resona_inst"
+          ]
+        }
+      ],
+      "scenario": "s43_02030000",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s43_overlh",
+      "source": "bgm_s43_overlh.acb",
+      "source_file": "J3CJ4I6M6K2GMGXKHNRDQZ23HM",
+      "subsong": 1,
+      "aliases": [
+        "bgm_OverLH"
+      ],
+      "song_candidates": [
+        {
+          "code": "219_overlh",
+          "id": 219,
+          "title": "OVERLAY OF HOPES",
+          "audio": {
+            "id": "root/raw/219_overlh.acb",
+            "name": "219_overlh.acb",
+            "type": "acb",
+            "file": "G23LFZ2FSHFXHTLQE45HFR6IAU",
+            "size": 2236192,
+            "checksum": 17815879033490438413,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 10308346603735947306
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_219.png",
+            "name": "music_jacket_219.png",
+            "type": "png",
+            "file": "F6CEC3GZMZRVAGPXT2ASNZ55DQ",
+            "size": 500613,
+            "checksum": 15496405026977521200,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5107674596990381827
+          },
+          "matched_aliases": [
+            "bgm_OverLH"
+          ]
+        }
+      ],
+      "scenario": null,
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s43_overlh",
+      "source": "bgm_s43_overlh.acb",
+      "source_file": "J3CJ4I6M6K2GMGXKHNRDQZ23HM",
+      "subsong": 2,
+      "aliases": [
+        "bgm_OverLH_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "219_overlh",
+          "id": 219,
+          "title": "OVERLAY OF HOPES",
+          "audio": {
+            "id": "root/raw/219_overlh.acb",
+            "name": "219_overlh.acb",
+            "type": "acb",
+            "file": "G23LFZ2FSHFXHTLQE45HFR6IAU",
+            "size": 2236192,
+            "checksum": 17815879033490438413,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 10308346603735947306
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_219.png",
+            "name": "music_jacket_219.png",
+            "type": "png",
+            "file": "F6CEC3GZMZRVAGPXT2ASNZ55DQ",
+            "size": 500613,
+            "checksum": 15496405026977521200,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5107674596990381827
+          },
+          "matched_aliases": [
+            "bgm_OverLH_inst"
+          ]
+        }
+      ],
+      "scenario": null,
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s43_overlh",
+      "source": "bgm_s43_overlh.acb",
+      "source_file": "J3CJ4I6M6K2GMGXKHNRDQZ23HM",
+      "subsong": 3,
+      "aliases": [
+        "bgm_OverLH_inst_earphone"
+      ],
+      "song_candidates": [
+        {
+          "code": "219_overlh",
+          "id": 219,
+          "title": "OVERLAY OF HOPES",
+          "audio": {
+            "id": "root/raw/219_overlh.acb",
+            "name": "219_overlh.acb",
+            "type": "acb",
+            "file": "G23LFZ2FSHFXHTLQE45HFR6IAU",
+            "size": 2236192,
+            "checksum": 17815879033490438413,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 10308346603735947306
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_219.png",
+            "name": "music_jacket_219.png",
+            "type": "png",
+            "file": "F6CEC3GZMZRVAGPXT2ASNZ55DQ",
+            "size": 500613,
+            "checksum": 15496405026977521200,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 5107674596990381827
+          },
+          "matched_aliases": [
+            "bgm_OverLH_inst_earphone"
+          ]
+        }
+      ],
+      "scenario": null,
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s44_01140199",
+      "source": "bgm_s44_01140199.acb",
+      "source_file": "AGOP5SHS663ATKLBMS3VQ3I47E",
+      "subsong": 1,
+      "aliases": [
+        "bgm_Wanddc"
+      ],
+      "song_candidates": [
+        {
+          "code": "009_wanddc",
+          "id": 9,
+          "title": "Wandering Dream Chaser",
+          "audio": {
+            "id": "root/raw/009_wanddc.acb",
+            "name": "009_wanddc.acb",
+            "type": "acb",
+            "file": "DTPPUIHDNWWEPAX4UKDZ4JP7JA",
+            "size": 3531680,
+            "checksum": 11072900092860680136,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 6628093772607825868
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_9.png",
+            "name": "music_jacket_9.png",
+            "type": "png",
+            "file": "BTZJECCK3TMDIO5E5TNLFUNWHE",
+            "size": 405171,
+            "checksum": 5614611920604034916,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 4367087572191725508
+          },
+          "matched_aliases": [
+            "bgm_Wanddc"
+          ]
+        }
+      ],
+      "scenario": "s44_01140199",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_s44_01140199",
+      "source": "bgm_s44_01140199.acb",
+      "source_file": "AGOP5SHS663ATKLBMS3VQ3I47E",
+      "subsong": 2,
+      "aliases": [
+        "bgm_Wanddc_inst"
+      ],
+      "song_candidates": [
+        {
+          "code": "009_wanddc",
+          "id": 9,
+          "title": "Wandering Dream Chaser",
+          "audio": {
+            "id": "root/raw/009_wanddc.acb",
+            "name": "009_wanddc.acb",
+            "type": "acb",
+            "file": "DTPPUIHDNWWEPAX4UKDZ4JP7JA",
+            "size": 3531680,
+            "checksum": 11072900092860680136,
+            "seed": 0,
+            "resource_type": 64,
+            "label_crc": 6628093772607825868
+          },
+          "cover_candidate": {
+            "id": "root/assetbundles/music_jacket_9.png",
+            "name": "music_jacket_9.png",
+            "type": "png",
+            "file": "BTZJECCK3TMDIO5E5TNLFUNWHE",
+            "size": 405171,
+            "checksum": 5614611920604034916,
+            "seed": 0,
+            "resource_type": 1,
+            "label_crc": 4367087572191725508
+          },
+          "matched_aliases": [
+            "bgm_Wanddc_inst"
+          ]
+        }
+      ],
+      "scenario": "s44_01140199",
+      "classification": "song_code_candidate",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_shinycompetition",
+      "source": "bgm_shinycompetition.awb",
+      "source_file": "OUXZ2RN2A5KTYBYUBG6SIE5XNU",
+      "subsong": 1,
+      "aliases": [
+        "bgm_ShinyCompetition_top"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_shinyrunway2025",
+      "source": "bgm_shinyrunway2025.acb",
+      "source_file": "DRXXP7YU7R4EJ6QLDPVIOMKD6M",
+      "subsong": 1,
+      "aliases": [
+        "bgm_ShinyRunway2025_preview"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "existing_runway_theme",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_stream",
+      "source": "bgm_stream.awb",
+      "source_file": "3DSMK5KHSFOGAGCGQFLENTS6QU",
+      "subsong": 1,
+      "aliases": [
+        "stream_town"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    },
+    {
+      "bank": "bgm_valentine_whiteday",
+      "source": "bgm_valentine_whiteday.awb",
+      "source_file": "K6MWA2NXGIARTK5R4ZLLNB5N3A",
+      "subsong": 1,
+      "aliases": [
+        "valentine_whiteday"
+      ],
+      "song_candidates": [],
+      "scenario": null,
+      "classification": "unresolved",
+      "ordinary_official_cover_confirmed": false,
+      "auto_apply": false,
+      "scenario_path_evidence": [],
+      "new_official_cover_confirmed": false
+    }
+  ]
+}

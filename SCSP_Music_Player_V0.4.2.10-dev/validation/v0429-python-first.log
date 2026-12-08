@@ -1,0 +1,17 @@
+..................................................................................E...........................................
+======================================================================
+ERROR: test_explicit_banks_and_fallback_on_changed_identity (test_music_extensions.ExtensionTests.test_explicit_banks_and_fallback_on_changed_identity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/mnt/data/work_scsp/SCSP_Music_Player_V0.4.2.8-dev/engine/test_music_extensions.py", line 73, in test_explicit_banks_and_fallback_on_changed_identity
+    self.assertTrue(all(x['cover']=='无封面候选' for x in r['details']))
+                    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/mnt/data/work_scsp/SCSP_Music_Player_V0.4.2.8-dev/engine/test_music_extensions.py", line 73, in <genexpr>
+    self.assertTrue(all(x['cover']=='无封面候选' for x in r['details']))
+                        ~^^^^^^^^^
+KeyError: 'cover'
+
+----------------------------------------------------------------------
+Ran 126 tests in 11.575s
+
+FAILED (errors=1)

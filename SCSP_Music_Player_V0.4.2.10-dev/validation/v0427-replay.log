@@ -1,0 +1,17 @@
+{
+  "banks": 71,
+  "tracks": 237,
+  "unique_song_candidate_tracks": 68,
+  "ambiguous_song_candidate_tracks": 0,
+  "unique_candidate_songs": 39,
+  "tracks_with_candidate_cover": 68,
+  "scenario_banks": 39,
+  "scenario_banks_with_master": 38,
+  "scenario_banks_with_payload_candidates": 38,
+  "scenario_payload_candidates": 606,
+  "scenario_payload_bytes": 672041,
+  "priority_files": 10,
+  "priority_bytes": 8785,
+  "catalog_exact_references": 0,
+  "new_confirmed_ordinary_covers": 0
+}

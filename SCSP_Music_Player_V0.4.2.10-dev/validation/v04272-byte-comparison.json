@@ -1,0 +1,16 @@
+{
+  "changed_previous_files": [
+    "CURRENT_VERSION_zh-CN.md",
+    "DEVELOPMENT_HISTORY_zh-CN.md",
+    "README_\u7b80\u4f53\u4e2d\u6587.md",
+    "SOURCE_NOTES.md",
+    "VALIDATION.md",
+    "engine/bgm_scenario_gui.py",
+    "engine/bgm_scenario_research.py",
+    "src/MainForm.cs",
+    "src/SCSPMusicPlayer.csproj",
+    "tests/test_v04241_contract.py"
+  ],
+  "unchanged_count": 130,
+  "history_prefix_preserved": true
+}

@@ -1,0 +1,5426 @@
+{
+  "schema": 1,
+  "version": "0.4.2.7.2-dev",
+  "game_version": "2.20.0",
+  "resource_version": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+  "index_entries": 195513,
+  "atlas_inventory": [
+    {
+      "name": "musicselection.spriteatlas",
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "size": 5275885,
+      "contents": [
+        "btn_musicinfo.png",
+        "btn_sub.png",
+        "ico_favorite.png",
+        "img_equalizer_purple.png",
+        "ico_highscorerate_03.png",
+        "tab_unit_select.png",
+        "ico_reward.png",
+        "base_rate_07.png",
+        "btn_lv_easy_select.png",
+        "ico_technicalrate_06.png",
+        "base_rate_09.png",
+        "tab_unit_base.png",
+        "ico_technicalrate_02.png",
+        "base_rate_05.png",
+        "base_cdjacket.png",
+        "btn_lv_easy.png",
+        "ico_highscorerate_09.png",
+        "ico_mv.png",
+        "btn_lv_expert_select.png",
+        "base_rate_02.png",
+        "btn_favorite_off.png",
+        "img_noimage_inframe.png",
+        "ico_highscorerate_01.png",
+        "btn_lv_expert.png",
+        "ico_technicalrate_04.png",
+        "ico_technicalrate_05.png",
+        "btn_lv_hard_select.png",
+        "ico_highscorerate_02.png",
+        "btn_musiclist.png",
+        "base_unit_general.png",
+        "ico_highscorerate_05.png",
+        "ico_rank_b.png",
+        "ico_highscorerate_06.png",
+        "btn_lv_master.png",
+        "btn_rate_tech_switching.png",
+        "ico_technicalrate_03.png",
+        "ico_ranking.png",
+        "base_lv.png",
+        "ico_rank_ss.png",
+        "ico_rank_c.png",
+        "ico_rank_a.png",
+        "base_rate_04.png",
+        "ico_technicalrate_09.png",
+        "btn_favorite_on.png",
+        "btn_musicsearch_on.png",
+        "btn_lv_normal_select.png",
+        "img_equalizer_pink.png",
+        "ico_technicalrate_01.png",
+        "base_unit_all.png",
+        "base_rate_01.png",
+        "img_noimage_base.png",
+        "bdg_vorcal.png",
+        "btn_lv_normal.png",
+        "btn_musiclist_select.png",
+        "btn_lv_hard.png",
+        "ico_highscorerate_04.png",
+        "base_rate_06.png",
+        "btn_lv_master_select.png",
+        "btn_rate_high_switching.png",
+        "base_rate_03.png",
+        "btn_musicsearch_off.png",
+        "ico_highscorerate_07.png",
+        "ico_ratestar.png",
+        "ico_technicalrate_07.png",
+        "ico_rank_s.png",
+        "ico_rank_d.png",
+        "btn_musicswitching.png",
+        "deco_cdjacketunderline.png",
+        "img_equalizer_blue.png"
+      ],
+      "content_addresses": [
+        "btn_musicinfo",
+        "btn_sub",
+        "ico_favorite",
+        "img_equalizer_purple",
+        "ico_highscorerate_03",
+        "tab_unit_select",
+        "ico_reward",
+        "base_rate_07",
+        "btn_lv_easy_select",
+        "ico_technicalrate_06",
+        "base_rate_09",
+        "tab_unit_base",
+        "ico_technicalrate_02",
+        "base_rate_05",
+        "base_cdjacket",
+        "btn_lv_easy",
+        "ico_highscorerate_09",
+        "ico_mv",
+        "btn_lv_expert_select",
+        "base_rate_02",
+        "btn_favorite_off",
+        "img_noimage_inframe",
+        "ico_highscorerate_01",
+        "btn_lv_expert",
+        "ico_technicalrate_04",
+        "ico_technicalrate_05",
+        "btn_lv_hard_select",
+        "ico_highscorerate_02",
+        "btn_musiclist",
+        "base_unit_general",
+        "ico_highscorerate_05",
+        "ico_rank_b",
+        "ico_highscorerate_06",
+        "btn_lv_master",
+        "btn_rate_tech_switching",
+        "ico_technicalrate_03",
+        "ico_ranking",
+        "base_lv",
+        "ico_rank_ss",
+        "ico_rank_c",
+        "ico_rank_a",
+        "base_rate_04",
+        "ico_technicalrate_09",
+        "btn_favorite_on",
+        "btn_musicsearch_on",
+        "btn_lv_normal_select",
+        "img_equalizer_pink",
+        "ico_technicalrate_01",
+        "base_unit_all",
+        "base_rate_01",
+        "img_noimage_base",
+        "bdg_vorcal",
+        "btn_lv_normal",
+        "btn_musiclist_select",
+        "btn_lv_hard",
+        "ico_highscorerate_04",
+        "base_rate_06",
+        "btn_lv_master_select",
+        "btn_rate_high_switching",
+        "base_rate_03",
+        "btn_musicsearch_off",
+        "ico_highscorerate_07",
+        "ico_ratestar",
+        "ico_technicalrate_07",
+        "ico_rank_s",
+        "ico_rank_d",
+        "btn_musicswitching",
+        "deco_cdjacketunderline",
+        "img_equalizer_blue"
+      ]
+    },
+    {
+      "name": "buffdebufficonatlas.spriteatlas",
+      "file": "URW2TWNWYPYP7H6G6KEDIVS644",
+      "size": 6472910,
+      "contents": [
+        "buffdebufficon_12007.png",
+        "buffdebufficon_130001.png",
+        "buffdebufficon_21001.png",
+        "buffdebufficon_13501.png",
+        "buffdebufficon_13006.png",
+        "buffdebufficon_122001.png",
+        "buffdebufficon_170002.png",
+        "buffdebufficon_69.png",
+        "buffdebufficon_72.png",
+        "buffdebufficon_20001.png",
+        "buffdebufficon_3.png",
+        "buffdebufficon_220501.png",
+        "buffdebufficon_13003.png",
+        "buffdebufficon_11001.png",
+        "buffdebufficon_180001.png",
+        "buffdebufficon_37.png",
+        "buffdebufficon_12014.png",
+        "buffdebufficon_190001.png",
+        "buffdebufficon_13012.png",
+        "buffdebufficon_30502.png",
+        "buffdebufficon_70001.png",
+        "buffdebufficon_10004.png",
+        "buffdebufficon_41.png",
+        "buffdebufficon_26.png",
+        "buffdebufficon_8.png",
+        "buffdebufficon_29.png",
+        "buffdebufficon_250501.png",
+        "buffdebufficon_52.png",
+        "buffdebufficon_60001.png",
+        "buffdebufficon_10010.png",
+        "buffdebufficon_170003.png",
+        "buffdebufficon_11012.png",
+        "buffdebufficon_36.png",
+        "buffdebufficon_50002.png",
+        "buffdebufficon_10003.png",
+        "buffdebufficon_20014.png",
+        "buffdebufficon_27.png",
+        "buffdebufficon_11002.png",
+        "buffdebufficon_31.png",
+        "buffdebufficon_50502.png",
+        "buffdebufficon_17.png",
+        "buffdebufficon_180501.png",
+        "buffdebufficon_10001.png",
+        "buffdebufficon_110001.png",
+        "buffdebufficon_62001.png",
+        "buffdebufficon_23001.png",
+        "buffdebufficon_10008.png",
+        "buffdebufficon_100002.png",
+        "buffdebufficon_123002.png",
+        "buffdebufficon_12502.png",
+        "buffdebufficon_12013.png",
+        "buffdebufficon_11006.png",
+        "buffdebufficon_250001.png",
+        "buffdebufficon_70002.png",
+        "buffdebufficon_40501.png",
+        "buffdebufficon_60501.png",
+        "buffdebufficon_60002.png",
+        "buffdebufficon_10.png",
+        "buffdebufficon_4.png",
+        "buffdebufficon_20011.png",
+        "buffdebufficon_121002.png",
+        "buffdebufficon_42.png",
+        "buffdebufficon_12012.png",
+        "buffdebufficon_21.png",
+        "buffdebufficon_50.png",
+        "buffdebufficon_30501.png",
+        "buffdebufficon_39.png",
+        "buffdebufficon_170001.png",
+        "buffdebufficon_140001.png",
+        "buffdebufficon_12002.png",
+        "buffdebufficon_40.png",
+        "buffdebufficon_7.png",
+        "buffdebufficon_1.png",
+        "buffdebufficon_12001.png",
+        "buffdebufficon_5.png",
+        "buffdebufficon_19.png",
+        "buffdebufficon_170004.png",
+        "buffdebufficon_220001.png",
+        "buffdebufficon_24.png",
+        "buffdebufficon_240001.png",
+        "buffdebufficon_9.png",
+        "buffdebufficon_80001.png",
+        "buffdebufficon_40502.png",
+        "buffdebufficon_20015.png",
+        "buffdebufficon_150001.png",
+        "buffdebufficon_90005.png",
+        "buffdebufficon_6.png",
+        "buffdebufficon_999.png",
+        "buffdebufficon_160001.png",
+        "buffdebufficon_12009.png",
+        "buffdebufficon_70004.png",
+        "buffdebufficon_22001.png",
+        "buffdebufficon_10014.png",
+        "buffdebufficon_51.png",
+        "buffdebufficon_11014.png",
+        "buffdebufficon_100006.png",
+        "buffdebufficon_10005.png",
+        "buffdebufficon_30.png",
+        "buffdebufficon_90001.png",
+        "buffdebufficon_10002.png",
+        "buffdebufficon_230001.png",
+        "buffdebufficon_13013.png",
+        "buffdebufficon_40001.png",
+        "buffdebufficon_22.png",
+        "buffdebufficon_18.png",
+        "buffdebufficon_13010.png",
+        "buffdebufficon_170501.png",
+        "buffdebufficon_10012.png",
+        "buffdebufficon_10501.png",
+        "buffdebufficon_30001.png",
+        "buffdebufficon_23.png",
+        "buffdebufficon_70.png",
+        "buffdebufficon_10007.png",
+        "buffdebufficon_16.png",
+        "buffdebufficon_990501.png",
+        "buffdebufficon_121001.png",
+        "buffdebufficon_80003.png",
+        "buffdebufficon_61001.png",
+        "buffdebufficon_30003.png",
+        "buffdebufficon_13014.png",
+        "buffdebufficon_38.png",
+        "buffdebufficon_20013.png",
+        "buffdebufficon_10015.png",
+        "buffdebufficon_13007.png",
+        "buffdebufficon_50001.png",
+        "buffdebufficon_20012.png",
+        "buffdebufficon_11013.png",
+        "buffdebufficon_12006.png",
+        "buffdebufficon_63001.png",
+        "buffdebufficon_123001.png",
+        "buffdebufficon_100005.png",
+        "buffdebufficon_13002.png",
+        "buffdebufficon_90003.png",
+        "buffdebufficon_124001.png",
+        "buffdebufficon_30002.png",
+        "buffdebufficon_25.png",
+        "buffdebufficon_71.png",
+        "buffdebufficon_13502.png",
+        "buffdebufficon_200001.png",
+        "buffdebufficon_200501.png",
+        "buffdebufficon_11009.png",
+        "buffdebufficon_20010.png",
+        "buffdebufficon_100003.png",
+        "buffdebufficon_13001.png",
+        "buffdebufficon_80002.png",
+        "buffdebufficon_120001.png",
+        "buffdebufficon_15.png",
+        "buffdebufficon_11003.png",
+        "buffdebufficon_100001.png",
+        "buffdebufficon_11010.png",
+        "buffdebufficon_13009.png",
+        "buffdebufficon_11501.png",
+        "buffdebufficon_90002.png",
+        "buffdebufficon_90008.png",
+        "buffdebufficon_35.png",
+        "buffdebufficon_210001.png",
+        "buffdebufficon_11502.png",
+        "buffdebufficon_10011.png",
+        "buffdebufficon_10013.png",
+        "buffdebufficon_90007.png",
+        "buffdebufficon_12501.png",
+        "buffdebufficon_59.png",
+        "buffdebufficon_2.png",
+        "buffdebufficon_20.png",
+        "buffdebufficon_11.png",
+        "buffdebufficon_122002.png",
+        "buffdebufficon_190501.png",
+        "buffdebufficon_12003.png",
+        "buffdebufficon_73.png",
+        "buffdebufficon_110002.png",
+        "buffdebufficon_90004.png",
+        "buffdebufficon_10006.png",
+        "buffdebufficon_12010.png",
+        "buffdebufficon_990001.png",
+        "buffdebufficon_49.png",
+        "buffdebufficon_50501.png",
+        "buffdebufficon_40002.png",
+        "buffdebufficon_28.png",
+        "buffdebufficon_90006.png",
+        "buffdebufficon_10009.png",
+        "buffdebufficon_11007.png"
+      ],
+      "content_addresses": [
+        "buffdebufficon_12007",
+        "buffdebufficon_130001",
+        "buffdebufficon_21001",
+        "buffdebufficon_13501",
+        "buffdebufficon_13006",
+        "buffdebufficon_122001",
+        "buffdebufficon_170002",
+        "buffdebufficon_69",
+        "buffdebufficon_72",
+        "buffdebufficon_20001",
+        "buffdebufficon_3",
+        "buffdebufficon_220501",
+        "buffdebufficon_13003",
+        "buffdebufficon_11001",
+        "buffdebufficon_180001",
+        "buffdebufficon_37",
+        "buffdebufficon_12014",
+        "buffdebufficon_190001",
+        "buffdebufficon_13012",
+        "buffdebufficon_30502",
+        "buffdebufficon_70001",
+        "buffdebufficon_10004",
+        "buffdebufficon_41",
+        "buffdebufficon_26",
+        "buffdebufficon_8",
+        "buffdebufficon_29",
+        "buffdebufficon_250501",
+        "buffdebufficon_52",
+        "buffdebufficon_60001",
+        "buffdebufficon_10010",
+        "buffdebufficon_170003",
+        "buffdebufficon_11012",
+        "buffdebufficon_36",
+        "buffdebufficon_50002",
+        "buffdebufficon_10003",
+        "buffdebufficon_20014",
+        "buffdebufficon_27",
+        "buffdebufficon_11002",
+        "buffdebufficon_31",
+        "buffdebufficon_50502",
+        "buffdebufficon_17",
+        "buffdebufficon_180501",
+        "buffdebufficon_10001",
+        "buffdebufficon_110001",
+        "buffdebufficon_62001",
+        "buffdebufficon_23001",
+        "buffdebufficon_10008",
+        "buffdebufficon_100002",
+        "buffdebufficon_123002",
+        "buffdebufficon_12502",
+        "buffdebufficon_12013",
+        "buffdebufficon_11006",
+        "buffdebufficon_250001",
+        "buffdebufficon_70002",
+        "buffdebufficon_40501",
+        "buffdebufficon_60501",
+        "buffdebufficon_60002",
+        "buffdebufficon_10",
+        "buffdebufficon_4",
+        "buffdebufficon_20011",
+        "buffdebufficon_121002",
+        "buffdebufficon_42",
+        "buffdebufficon_12012",
+        "buffdebufficon_21",
+        "buffdebufficon_50",
+        "buffdebufficon_30501",
+        "buffdebufficon_39",
+        "buffdebufficon_170001",
+        "buffdebufficon_140001",
+        "buffdebufficon_12002",
+        "buffdebufficon_40",
+        "buffdebufficon_7",
+        "buffdebufficon_1",
+        "buffdebufficon_12001",
+        "buffdebufficon_5",
+        "buffdebufficon_19",
+        "buffdebufficon_170004",
+        "buffdebufficon_220001",
+        "buffdebufficon_24",
+        "buffdebufficon_240001",
+        "buffdebufficon_9",
+        "buffdebufficon_80001",
+        "buffdebufficon_40502",
+        "buffdebufficon_20015",
+        "buffdebufficon_150001",
+        "buffdebufficon_90005",
+        "buffdebufficon_6",
+        "buffdebufficon_999",
+        "buffdebufficon_160001",
+        "buffdebufficon_12009",
+        "buffdebufficon_70004",
+        "buffdebufficon_22001",
+        "buffdebufficon_10014",
+        "buffdebufficon_51",
+        "buffdebufficon_11014",
+        "buffdebufficon_100006",
+        "buffdebufficon_10005",
+        "buffdebufficon_30",
+        "buffdebufficon_90001",
+        "buffdebufficon_10002",
+        "buffdebufficon_230001",
+        "buffdebufficon_13013",
+        "buffdebufficon_40001",
+        "buffdebufficon_22",
+        "buffdebufficon_18",
+        "buffdebufficon_13010",
+        "buffdebufficon_170501",
+        "buffdebufficon_10012",
+        "buffdebufficon_10501",
+        "buffdebufficon_30001",
+        "buffdebufficon_23",
+        "buffdebufficon_70",
+        "buffdebufficon_10007",
+        "buffdebufficon_16",
+        "buffdebufficon_990501",
+        "buffdebufficon_121001",
+        "buffdebufficon_80003",
+        "buffdebufficon_61001",
+        "buffdebufficon_30003",
+        "buffdebufficon_13014",
+        "buffdebufficon_38",
+        "buffdebufficon_20013",
+        "buffdebufficon_10015",
+        "buffdebufficon_13007",
+        "buffdebufficon_50001",
+        "buffdebufficon_20012",
+        "buffdebufficon_11013",
+        "buffdebufficon_12006",
+        "buffdebufficon_63001",
+        "buffdebufficon_123001",
+        "buffdebufficon_100005",
+        "buffdebufficon_13002",
+        "buffdebufficon_90003",
+        "buffdebufficon_124001",
+        "buffdebufficon_30002",
+        "buffdebufficon_25",
+        "buffdebufficon_71",
+        "buffdebufficon_13502",
+        "buffdebufficon_200001",
+        "buffdebufficon_200501",
+        "buffdebufficon_11009",
+        "buffdebufficon_20010",
+        "buffdebufficon_100003",
+        "buffdebufficon_13001",
+        "buffdebufficon_80002",
+        "buffdebufficon_120001",
+        "buffdebufficon_15",
+        "buffdebufficon_11003",
+        "buffdebufficon_100001",
+        "buffdebufficon_11010",
+        "buffdebufficon_13009",
+        "buffdebufficon_11501",
+        "buffdebufficon_90002",
+        "buffdebufficon_90008",
+        "buffdebufficon_35",
+        "buffdebufficon_210001",
+        "buffdebufficon_11502",
+        "buffdebufficon_10011",
+        "buffdebufficon_10013",
+        "buffdebufficon_90007",
+        "buffdebufficon_12501",
+        "buffdebufficon_59",
+        "buffdebufficon_2",
+        "buffdebufficon_20",
+        "buffdebufficon_11",
+        "buffdebufficon_122002",
+        "buffdebufficon_190501",
+        "buffdebufficon_12003",
+        "buffdebufficon_73",
+        "buffdebufficon_110002",
+        "buffdebufficon_90004",
+        "buffdebufficon_10006",
+        "buffdebufficon_12010",
+        "buffdebufficon_990001",
+        "buffdebufficon_49",
+        "buffdebufficon_50501",
+        "buffdebufficon_40002",
+        "buffdebufficon_28",
+        "buffdebufficon_90006",
+        "buffdebufficon_10009",
+        "buffdebufficon_11007"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_rct_0.spriteatlas",
+      "file": "CLTJVBF6QTMRWOC2OO2PMB3X7I",
+      "size": 125783,
+      "contents": [
+        "line_rct_0.png",
+        "base_rct_0.png"
+      ],
+      "content_addresses": [
+        "line_rct_0",
+        "base_rct_0"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_rct_1.spriteatlas",
+      "file": "KG4EOPZJFW3GCCD2VTS425KQNE",
+      "size": 136569,
+      "contents": [
+        "base_rct_1.png",
+        "line_rct_1.png"
+      ],
+      "content_addresses": [
+        "base_rct_1",
+        "line_rct_1"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_rct_2.spriteatlas",
+      "file": "4JBQ5TI5NG6333RXPZOEZIIMIQ",
+      "size": 136800,
+      "contents": [
+        "base_rct_2.png",
+        "line_rct_2.png"
+      ],
+      "content_addresses": [
+        "base_rct_2",
+        "line_rct_2"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_rct_3.spriteatlas",
+      "file": "CHUB6AMSPRHP5I6RHY6SXJJI4U",
+      "size": 173547,
+      "contents": [
+        "line_rct_3.png",
+        "base_rct_3.png"
+      ],
+      "content_addresses": [
+        "line_rct_3",
+        "base_rct_3"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_rct_4.spriteatlas",
+      "file": "23KNQPUIKGFR3CHGJ5NJIFPMAM",
+      "size": 201236,
+      "contents": [
+        "base_rct_4.png",
+        "line_rct_4.png"
+      ],
+      "content_addresses": [
+        "base_rct_4",
+        "line_rct_4"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_rct_5.spriteatlas",
+      "file": "HWUFEJ3WX2QHQ2M6WVCURLJ7LQ",
+      "size": 287651,
+      "contents": [
+        "base_rct_5.png",
+        "line_rct_5.png"
+      ],
+      "content_addresses": [
+        "base_rct_5",
+        "line_rct_5"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_sq_0.spriteatlas",
+      "file": "E447JXLT4K3TJKT7J2L2PBAWCA",
+      "size": 50917,
+      "contents": [
+        "line_sq_0.png",
+        "base_sq_0.png"
+      ],
+      "content_addresses": [
+        "line_sq_0",
+        "base_sq_0"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_sq_1.spriteatlas",
+      "file": "A33QS25MR4OBIBRCNFL7FZTBHA",
+      "size": 57092,
+      "contents": [
+        "base_sq_1.png",
+        "line_sq_1.png"
+      ],
+      "content_addresses": [
+        "base_sq_1",
+        "line_sq_1"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_sq_2.spriteatlas",
+      "file": "P4PRCXLJLGXVKDJG6H7RBJKU5M",
+      "size": 68605,
+      "contents": [
+        "line_sq_2.png",
+        "base_sq_2.png"
+      ],
+      "content_addresses": [
+        "line_sq_2",
+        "base_sq_2"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_sq_3.spriteatlas",
+      "file": "YKKIY5533SW72GPTVOLPPXX54Q",
+      "size": 89328,
+      "contents": [
+        "base_sq_3.png",
+        "line_sq_3.png"
+      ],
+      "content_addresses": [
+        "base_sq_3",
+        "line_sq_3"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_sq_4.spriteatlas",
+      "file": "27K5KKYFRSBUBUVKY4LQ5EAJMY",
+      "size": 109971,
+      "contents": [
+        "line_sq_4.png",
+        "base_sq_4.png"
+      ],
+      "content_addresses": [
+        "line_sq_4",
+        "base_sq_4"
+      ]
+    },
+    {
+      "name": "charaiconframeatlas_sq_5.spriteatlas",
+      "file": "RHSSCENFJ5TQ2SKE77ZWBY2LSY",
+      "size": 118570,
+      "contents": [
+        "base_sq_5.png",
+        "line_sq_5.png"
+      ],
+      "content_addresses": [
+        "base_sq_5",
+        "line_sq_5"
+      ]
+    },
+    {
+      "name": "awekeningatlas.spriteatlas",
+      "file": "TRAXJZMMNY3QUOJCJE6LLSJOBU",
+      "size": 173042,
+      "contents": [
+        "ico_awekeningarrow.png",
+        "text_ awakening_1.png",
+        "text_ awakening_2.png",
+        "text_ awakening_5.png",
+        "text_ awakening_3.png",
+        "text_ awakening_4.png"
+      ],
+      "content_addresses": [
+        "ico_awekeningarrow",
+        "text_ awakening_1",
+        "text_ awakening_2",
+        "text_ awakening_5",
+        "text_ awakening_3",
+        "text_ awakening_4"
+      ]
+    },
+    {
+      "name": "baseatlas.spriteatlas",
+      "file": "FCWUF7JDT624JZPIXJ4C52EP2E",
+      "size": 8235,
+      "contents": [
+        "base_staging.png",
+        "base_updetail.png"
+      ],
+      "content_addresses": [
+        "base_staging",
+        "base_updetail"
+      ]
+    },
+    {
+      "name": "mastertraningatlas.spriteatlas",
+      "file": "3KUIOOEKDC5HCS42NAPY5DAE6Q",
+      "size": 226125,
+      "contents": [
+        "text_mastertraning_8.png",
+        "ico_mastertraning.png",
+        "text_mastertraning_9.png",
+        "text_mastertraning_12.png",
+        "text_mastertraning_10.png",
+        "text_mastertraning_2.png",
+        "text_mastertraning_3.png",
+        "text_mastertraning_7.png",
+        "text_mastertraning_4.png",
+        "text_mastertraning_1.png",
+        "text_mastertraning_5.png",
+        "text_mastertraning_6.png",
+        "ico_mastertraning_blank.png",
+        "text_mastertraning_11.png"
+      ],
+      "content_addresses": [
+        "text_mastertraning_8",
+        "ico_mastertraning",
+        "text_mastertraning_9",
+        "text_mastertraning_12",
+        "text_mastertraning_10",
+        "text_mastertraning_2",
+        "text_mastertraning_3",
+        "text_mastertraning_7",
+        "text_mastertraning_4",
+        "text_mastertraning_1",
+        "text_mastertraning_5",
+        "text_mastertraning_6",
+        "ico_mastertraning_blank",
+        "text_mastertraning_11"
+      ]
+    },
+    {
+      "name": "traningatlas.spriteatlas",
+      "file": "R367RWSX2M43UODYDEHIKDUBKU",
+      "size": 184991,
+      "contents": [
+        "text_training_2.png",
+        "ico_traningstar.png",
+        "text_training_1.png",
+        "text_training_4.png",
+        "ico_ traningstar_blank.png",
+        "text_training_3.png",
+        "text_training_5.png"
+      ],
+      "content_addresses": [
+        "text_training_2",
+        "ico_traningstar",
+        "text_training_1",
+        "text_training_4",
+        "ico_ traningstar_blank",
+        "text_training_3",
+        "text_training_5"
+      ]
+    },
+    {
+      "name": "xywfyyq/ui.spriteatlas",
+      "file": "L6RHX7OEFZSJ2WWYTWMOWJUF74",
+      "size": 1397549,
+      "contents": [
+        "live_lane_tap_glow.png",
+        "live_combo_num_8_center.png",
+        "live_combo_num_0.png",
+        "live_judge_fast.png",
+        "live_judge_great.png",
+        "live_combo_num_1_center.png",
+        "gauge_normal.png",
+        "live_judge_miss.png",
+        "live_combo_num_1.png",
+        "score_title.png",
+        "live_combo_num_2_center.png",
+        "live_judge_perfect.png",
+        "life_title.png",
+        "live_combo_num_3.png",
+        "score_gauge_frame_effect.png",
+        "live_combo_num_9_center.png",
+        "life_gauge_frame_gameover.png",
+        "live_combo_num_5.png",
+        "live_lane_beam.png",
+        "live_combo_num_9.png",
+        "live_judge_good.png",
+        "live_pausecount_3.png",
+        "live_pausecount_1.png",
+        "live_lane_base.png",
+        "live_pausecount_2.png",
+        "score_gauge_bar_d.png",
+        "score_gauge_bar_a.png",
+        "live_combo_num_6.png",
+        "temp_combo_skill.png",
+        "skill_frame.png",
+        "score_gauge_frame.png",
+        "live_pausecount_dotcircle.png",
+        "live_combo_num_4.png",
+        "live_combo_num_8.png",
+        "score_gauge_bar_b.png",
+        "live_combo_ceneter.png",
+        "live_judge_reverse.png",
+        "score_gauge_bar_s.png",
+        "ico_uihide.png",
+        "live_combo_num_2.png",
+        "live_pausecount_gauge.png",
+        "live_combo_num_3_center.png",
+        "btn_pause.png",
+        "gauge_caution.png",
+        "live_pause.png",
+        "live_lane_tap.png",
+        "live_combo_num_0_center.png",
+        "live_combo_num_4_center.png",
+        "score_gauge_bar_ss.png",
+        "live_combo_num_5_center.png",
+        "live_combo_num_7_center.png",
+        "live_judge_slow.png",
+        "live_combo.png",
+        "life_gauge_frame_normal.png",
+        "live_combo_num_7.png",
+        "live_autoplay.png",
+        "score_gauge_bar_c.png",
+        "live_combo_num_6_center.png",
+        "gauge_over.png"
+      ],
+      "content_addresses": [
+        "live_lane_tap_glow",
+        "live_combo_num_8_center",
+        "live_combo_num_0",
+        "live_judge_fast",
+        "live_judge_great",
+        "live_combo_num_1_center",
+        "gauge_normal",
+        "live_judge_miss",
+        "live_combo_num_1",
+        "score_title",
+        "live_combo_num_2_center",
+        "live_judge_perfect",
+        "life_title",
+        "live_combo_num_3",
+        "score_gauge_frame_effect",
+        "live_combo_num_9_center",
+        "life_gauge_frame_gameover",
+        "live_combo_num_5",
+        "live_lane_beam",
+        "live_combo_num_9",
+        "live_judge_good",
+        "live_pausecount_3",
+        "live_pausecount_1",
+        "live_lane_base",
+        "live_pausecount_2",
+        "score_gauge_bar_d",
+        "score_gauge_bar_a",
+        "live_combo_num_6",
+        "temp_combo_skill",
+        "skill_frame",
+        "score_gauge_frame",
+        "live_pausecount_dotcircle",
+        "live_combo_num_4",
+        "live_combo_num_8",
+        "score_gauge_bar_b",
+        "live_combo_ceneter",
+        "live_judge_reverse",
+        "score_gauge_bar_s",
+        "ico_uihide",
+        "live_combo_num_2",
+        "live_pausecount_gauge",
+        "live_combo_num_3_center",
+        "btn_pause",
+        "gauge_caution",
+        "live_pause",
+        "live_lane_tap",
+        "live_combo_num_0_center",
+        "live_combo_num_4_center",
+        "score_gauge_bar_ss",
+        "live_combo_num_5_center",
+        "live_combo_num_7_center",
+        "live_judge_slow",
+        "live_combo",
+        "life_gauge_frame_normal",
+        "live_combo_num_7",
+        "live_autoplay",
+        "score_gauge_bar_c",
+        "live_combo_num_6_center",
+        "gauge_over"
+      ]
+    },
+    {
+      "name": "xywfyyq/notes.spriteatlas",
+      "file": "UVLTYI6VPAORJJKFN7QZSIJE5E",
+      "size": 1689907,
+      "contents": [
+        "note_glow_1.png",
+        "note_flick_right.png",
+        "note_special_2_deco.png",
+        "note_special_2.png",
+        "note_hold_start_2_deco.png",
+        "note_regular_5.png",
+        "note_special_1.png",
+        "note_special_3.png",
+        "note_flick_2.png",
+        "note_flick_right_5.png",
+        "note_flick_arrow_left_4.png",
+        "note_hold_joint_line_4.png",
+        "note_flick_arrow_right_2.png",
+        "note_special.png",
+        "note_hold_line_1.png",
+        "note_line.png",
+        "note_flick_right_3.png",
+        "note_hold_joint_line_2.png",
+        "note_regular_3.png",
+        "note_flick_5.png",
+        "note_flick_arrow_right_1.png",
+        "note_flick_3.png",
+        "note_glow_4.png",
+        "note_hold_joint_line_1.png",
+        "note_hold_end.png",
+        "note_regular_2_deco.png",
+        "note_flick_arrow.png",
+        "note_flick_1.png",
+        "note_regular_2.png",
+        "note_flick_right_4.png",
+        "note_hold_start_5.png",
+        "note_flick_right_1.png",
+        "note_hold_start_4.png",
+        "note_hold_joint_icon.png",
+        "note_glow_5.png",
+        "note_special_4.png",
+        "note_regular.png",
+        "note_regular_1.png",
+        "note_flick_2_deco.png",
+        "note_hold_start_3.png",
+        "note_flick_arrow_1.png",
+        "note_glow_3.png",
+        "note_hold_line_2.png",
+        "note_glow_2.png",
+        "note_hold_start.png",
+        "note_flick_arrow_right_4.png",
+        "note_flick.png",
+        "note_hold_line_4.png",
+        "note_flick_arrow_left_2.png",
+        "note_hold_joint_icon_2.png",
+        "note_hold_start_1.png",
+        "note_hold_start_2.png",
+        "note_hold_line.png",
+        "note_regular_4.png",
+        "note_hold_joint_icon_1.png",
+        "note_hold_start_1_2.png",
+        "note_hold_joint_line.png",
+        "note_special_5.png",
+        "note_hold_joint_icon_4.png",
+        "note_flick_4.png",
+        "note_flick_arrow_right.png"
+      ],
+      "content_addresses": [
+        "note_glow_1",
+        "note_flick_right",
+        "note_special_2_deco",
+        "note_special_2",
+        "note_hold_start_2_deco",
+        "note_regular_5",
+        "note_special_1",
+        "note_special_3",
+        "note_flick_2",
+        "note_flick_right_5",
+        "note_flick_arrow_left_4",
+        "note_hold_joint_line_4",
+        "note_flick_arrow_right_2",
+        "note_special",
+        "note_hold_line_1",
+        "note_line",
+        "note_flick_right_3",
+        "note_hold_joint_line_2",
+        "note_regular_3",
+        "note_flick_5",
+        "note_flick_arrow_right_1",
+        "note_flick_3",
+        "note_glow_4",
+        "note_hold_joint_line_1",
+        "note_hold_end",
+        "note_regular_2_deco",
+        "note_flick_arrow",
+        "note_flick_1",
+        "note_regular_2",
+        "note_flick_right_4",
+        "note_hold_start_5",
+        "note_flick_right_1",
+        "note_hold_start_4",
+        "note_hold_joint_icon",
+        "note_glow_5",
+        "note_special_4",
+        "note_regular",
+        "note_regular_1",
+        "note_flick_2_deco",
+        "note_hold_start_3",
+        "note_flick_arrow_1",
+        "note_glow_3",
+        "note_hold_line_2",
+        "note_glow_2",
+        "note_hold_start",
+        "note_flick_arrow_right_4",
+        "note_flick",
+        "note_hold_line_4",
+        "note_flick_arrow_left_2",
+        "note_hold_joint_icon_2",
+        "note_hold_start_1",
+        "note_hold_start_2",
+        "note_hold_line",
+        "note_regular_4",
+        "note_hold_joint_icon_1",
+        "note_hold_start_1_2",
+        "note_hold_joint_line",
+        "note_special_5",
+        "note_hold_joint_icon_4",
+        "note_flick_4",
+        "note_flick_arrow_right"
+      ]
+    },
+    {
+      "name": "pghqpga/staratlas.spriteatlas",
+      "file": "MP35YNWVRWMTKPAGY4AHWDDSTM",
+      "size": 17830,
+      "contents": [
+        "ico_dia.png",
+        "ico_dia_blank.png",
+        "ico_star_blank.png",
+        "ico_star.png"
+      ],
+      "content_addresses": [
+        "ico_dia",
+        "ico_dia_blank",
+        "ico_star_blank",
+        "ico_star"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "entry": {
+        "label": "4ewifua/music_type_ico_attribute_1",
+        "name": "4ewifua/music_type_ico_attribute_1.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 11952,
+        "checksum": 14346441869173620634,
+        "seed": 0,
+        "label_crc": 13357777303325203451,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "3PPCH5MKVVE5PMZIBD5NQ5H5PU",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/4ewifua/music_type_ico_attribute_1.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "4ewifua/music_type_ico_attribute_2",
+        "name": "4ewifua/music_type_ico_attribute_2.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 11002,
+        "checksum": 5538828691476354082,
+        "seed": 0,
+        "label_crc": 2341557579120798315,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "MKNFKEZPOCY5LERR3QV76KCMJ4",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/4ewifua/music_type_ico_attribute_2.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "4ewifua/music_type_ico_attribute_3",
+        "name": "4ewifua/music_type_ico_attribute_3.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 11689,
+        "checksum": 4304820755965243339,
+        "seed": 0,
+        "label_crc": 6301814330337559835,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "OV6A2WSZV7JKMP2NR2MKBP3DHQ",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/4ewifua/music_type_ico_attribute_3.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "4ewifua/music_type_ico_attribute_4",
+        "name": "4ewifua/music_type_ico_attribute_4.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 12116,
+        "checksum": 4336067198402425311,
+        "seed": 0,
+        "label_crc": 5815115719401684952,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/4ewifua/music_type_ico_attribute_4.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_71",
+        "name": "cl7ng5i/music_type_icon_71.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 9688,
+        "checksum": 14026462011884110886,
+        "seed": 0,
+        "label_crc": 16131192830318617658,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "BW52R3HLTMNXQ546SAP34IT7SE",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_71.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_gray_2",
+        "name": "cl7ng5i/music_type_icon_gray_2.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 8853,
+        "checksum": 12466634846421150515,
+        "seed": 0,
+        "label_crc": 10540147986653413587,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "6AJMK7N4DRQM4TOJEJN42G526Y",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_gray_2.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_gray_3",
+        "name": "cl7ng5i/music_type_icon_gray_3.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 9300,
+        "checksum": 14847482854652105773,
+        "seed": 0,
+        "label_crc": 16522660534045405091,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "T7KWPU3CXMBDMZDJE2OUZ7PGYE",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_gray_3.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_gray_4",
+        "name": "cl7ng5i/music_type_icon_gray_4.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 7051,
+        "checksum": 3638932389663043133,
+        "seed": 0,
+        "label_crc": 16324337427145741664,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "XQ2W4LO3AMG2VQRSWQ2HW2EU3I",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_gray_4.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_gray_5",
+        "name": "cl7ng5i/music_type_icon_gray_5.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 8954,
+        "checksum": 15925119525012459598,
+        "seed": 0,
+        "label_crc": 10773132501900605968,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "5OTWZ5YCUQ7F6EGFXMRPJ7MV5A",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_gray_5.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_gray_6",
+        "name": "cl7ng5i/music_type_icon_gray_6.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 8038,
+        "checksum": 12086909112192261670,
+        "seed": 0,
+        "label_crc": 909555014851562368,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "RCTD7SPAVSD3UGA7XHWBCFDUQQ",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_gray_6.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_gray_7",
+        "name": "cl7ng5i/music_type_icon_gray_7.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 9128,
+        "checksum": 17144012983263149499,
+        "seed": 0,
+        "label_crc": 8905037030174876912,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "62SLFW4NT5LRUZWDSWSHDP3RIA",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_gray_7.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_gray_8",
+        "name": "cl7ng5i/music_type_icon_gray_8.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 9498,
+        "checksum": 15062398643755265850,
+        "seed": 0,
+        "label_crc": 220843324014755334,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "HDG42OFY6AG7LBXBSF2OIZW36A",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_gray_8.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "cl7ng5i/music_type_icon_gray_9",
+        "name": "cl7ng5i/music_type_icon_gray_9.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 8837,
+        "checksum": 7836079122047356208,
+        "seed": 0,
+        "label_crc": 8366280035682259318,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "JWXBSJNF6IWHBW6FF5VNQ7AAWI",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/cl7ng5i/music_type_icon_gray_9.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_jacket_shinyrunway",
+        "name": "music_jacket_shinyrunway.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 206514,
+        "checksum": 14105220369392336329,
+        "seed": 0,
+        "label_crc": 5123594082625216126,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "XCVBYXF6TPLBP22N23BBYA7IYM",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_jacket_shinyrunway.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_1",
+        "name": "music_type_icon_1.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 10170,
+        "checksum": 14709296784896737145,
+        "seed": 0,
+        "label_crc": 13074225896956351706,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "YVXUWVESCTIZJGWZ424MX2QTXY",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_1.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_100",
+        "name": "music_type_icon_100.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 10345,
+        "checksum": 4569778502697605179,
+        "seed": 0,
+        "label_crc": 7138101301395690556,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "KGTOSCLRF5OOHCWDQ5WMHCPKI4",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_100.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_2",
+        "name": "music_type_icon_2.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 10434,
+        "checksum": 8801283301219794162,
+        "seed": 0,
+        "label_crc": 3201569742086006090,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "FKLEAFOHU3EYGKWSSSIATCF72Q",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_2.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_3",
+        "name": "music_type_icon_3.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 10320,
+        "checksum": 18238475989606898413,
+        "seed": 0,
+        "label_crc": 6585435006067149370,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "KGMHO7CDEYQUOM52FD4APOICPM",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_3.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_30",
+        "name": "music_type_icon_30.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 10341,
+        "checksum": 6681766966906542287,
+        "seed": 0,
+        "label_crc": 8568514589122006427,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "VTNN2N755QIRVB3HVK3UWU6WWE",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_30.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_4",
+        "name": "music_type_icon_4.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 8252,
+        "checksum": 3642162024866313963,
+        "seed": 0,
+        "label_crc": 6675408244942876921,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "BBO7WPA4R6L5YLFYIOXJRKQS5Q",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_4.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_5",
+        "name": "music_type_icon_5.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 9926,
+        "checksum": 2541514631426890797,
+        "seed": 0,
+        "label_crc": 3146249115464785801,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "FZHOZL7KB2AB4NWHWDQ6UQ3AHE",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_5.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_50",
+        "name": "music_type_icon_50.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 10713,
+        "checksum": 3589297410996553440,
+        "seed": 0,
+        "label_crc": 14643779753598095749,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "HH7JZ73R3YKHRPPAAFLHX4GXZQ",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_50.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_6",
+        "name": "music_type_icon_6.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 8996,
+        "checksum": 3662089675514561320,
+        "seed": 0,
+        "label_crc": 12877763307612499481,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "FTIOU4WVNSFPNHCOHE57Z5BE5U",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_6.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_7",
+        "name": "music_type_icon_7.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 10278,
+        "checksum": 17623810285158682398,
+        "seed": 0,
+        "label_crc": 14248661306980663657,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "27ISFRRXBZYHEHUOD6EQOA3N6I",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_7.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_8",
+        "name": "music_type_icon_8.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 10752,
+        "checksum": 4108933752971494065,
+        "seed": 0,
+        "label_crc": 13634918203393055647,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "GSPRYIOX42NYKPHNLD22Q45A5Q",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_8.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_9",
+        "name": "music_type_icon_9.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 9635,
+        "checksum": 954373131425373145,
+        "seed": 0,
+        "label_crc": 14569880735082280175,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "KZKCUZ4KV3VSPZG3ZN7VHSJJF4",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_9.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "music_type_icon_shinyrunway",
+        "name": "music_type_icon_shinyrunway.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 7695,
+        "checksum": 2814775145985228563,
+        "seed": 0,
+        "label_crc": 10229782655744065738,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "PHAJTGIEHRVTEA5JT6OHETHWUQ",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/music_type_icon_shinyrunway.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "pygjdwy/limitedvoiceseparate_jacket_bg",
+        "name": "pygjdwy/limitedvoiceseparate_jacket_bg.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 5465,
+        "checksum": 14251934457317159796,
+        "seed": 0,
+        "label_crc": 10280839090787040624,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "YOBFJUZDCCDHQ6KYJHC2LDY5ZI",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/pygjdwy/limitedvoiceseparate_jacket_bg.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "wmoezea/ico_bgmsetting",
+        "name": "wmoezea/ico_bgmsetting.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 6946,
+        "checksum": 6661539910454060258,
+        "seed": 0,
+        "label_crc": 3015842250022854656,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "7YPMDOYHGLQXQCAJB2ZXUYHCJI",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/wmoezea/ico_bgmsetting.png"
+      },
+      "reasons": [
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "zpjz5oa/eff_ui_jacket_distort",
+        "name": "zpjz5oa/eff_ui_jacket_distort.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 24157,
+        "checksum": 17008610307384650877,
+        "seed": 0,
+        "label_crc": 11838238908643426560,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "O2YHA4ROMTOQDMPD4BCNB5D46M",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/zpjz5oa/eff_ui_jacket_distort.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "zpjz5oa/eff_ui_jacket_glow",
+        "name": "zpjz5oa/eff_ui_jacket_glow.png",
+        "type": "png",
+        "resource_type": 1,
+        "size": 20533,
+        "checksum": 3278063043000285556,
+        "seed": 0,
+        "label_crc": 7003556912332119908,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "3GOSZ7DWSZB7XAOBUJKF2WLNZ4",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/zpjz5oa/eff_ui_jacket_glow.png"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "visual name candidate"
+      ]
+    },
+    {
+      "entry": {
+        "label": "4idokmq/livemusictypeandattributeview",
+        "name": "4idokmq/livemusictypeandattributeview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 4526,
+        "checksum": 1454747383699644090,
+        "seed": 0,
+        "label_crc": 12280901682348616999,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "OIARKDLMHRPV3YWA4WXZWEDDOI",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/4idokmq/livemusictypeandattributeview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "livemusicrewardpopupview",
+        "name": "livemusicrewardpopupview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 185575,
+        "checksum": 2238517567968744756,
+        "seed": 0,
+        "label_crc": 14067203641693650908,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+          "3mbw2ia/uiadditive.shader",
+          "6z2gsbi/mplusrounded1c-medium sdf outline l5.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf_blackoutline_m.mat",
+          "afhcnja/ico_rank_a.png",
+          "afhcnja/ico_rank_b.png",
+          "afhcnja/ico_rank_c.png",
+          "afhcnja/ico_rank_d.png",
+          "afhcnja/ico_rank_s.png",
+          "afhcnja/ico_rank_ss.png",
+          "cie234y/eff_ui_image_add_mat.mat",
+          "cmn_rect_r6.png",
+          "cmn_shd8px_horizontal.png",
+          "eff_ui_sparkle_01.png",
+          "eff_ui_sparkle_01_ab_mat.mat",
+          "iyxkgpy/base_rate_08.png",
+          "iyxkgpy/base_rate_10.png",
+          "iyxkgpy/base_rate_11.png",
+          "iyxkgpy/base_rate_12.png",
+          "jqf6iwa/btn_musicrandom.png",
+          "jqf6iwa/btn_musictopscroll.png",
+          "ki26xly/eff_ico_scorerank_ring.png",
+          "kktorva/ico_highscorerate_08.png",
+          "kktorva/ico_highscorerate_10.png",
+          "kktorva/ico_highscorerate_11.png",
+          "kktorva/ico_highscorerate_12.png",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium sdf.mat",
+          "mplusrounded1c-medium.ttf",
+          "musicselection.spriteatlas",
+          "pat_polygon_white_376.png",
+          "remote_monoscript.bundle",
+          "vhpumzq/ico_technicalrate_08.png",
+          "vhpumzq/ico_technicalrate_10.png",
+          "vhpumzq/ico_technicalrate_11.png",
+          "vhpumzq/ico_technicalrate_12.png",
+          "w2fq4zi/liveuiresourceconfig.asset",
+          "zpjz5oa/eff_ui_glowgrd_01.png"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "FRTP5YMH7DX7YKEPTKTUHQZ2CM",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/livemusicrewardpopupview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "livemusicselectionview",
+        "name": "livemusicselectionview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 290195,
+        "checksum": 14634020337675445774,
+        "seed": 0,
+        "label_crc": 8839433604403828894,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+          "3mbw2ia/uiadditive.shader",
+          "44zlhmq/ui_effect_default.shader",
+          "44zlhmq/ui_effect_default_add.shader",
+          "44zlhmq/ui_effect_imageuseeffect_add.shader",
+          "44zlhmq/ui_effect_screenspacedecal.shader",
+          "452rrua/btn_positive.png",
+          "452rrua/btn_special.png",
+          "452rrua/ico_clear_0.png",
+          "452rrua/ico_clear_1.png",
+          "452rrua/ico_clear_2.png",
+          "452rrua/ico_clear_3.png",
+          "452rrua/ico_clear_4.png",
+          "452rrua/ico_clear_5.png",
+          "4ewifua/music_type_ico_attribute_1.png",
+          "4ewifua/music_type_ico_attribute_2.png",
+          "4ewifua/music_type_ico_attribute_3.png",
+          "4ewifua/music_type_ico_attribute_4.png",
+          "53mdvli/dotindicator.prefab",
+          "5n57kui/technicalratecontent.controller",
+          "5n57kui/technicalratecontent_02_loop.anim",
+          "5n57kui/technicalratecontent_03_loop.anim",
+          "5n57kui/technicalratecontent_04_loop.anim",
+          "5n57kui/technicalratecontent_05_loop.anim",
+          "5n57kui/technicalratecontent_06_loop.anim",
+          "5n57kui/technicalratecontent_07_loop.anim",
+          "5n57kui/technicalratecontent_08_loop.anim",
+          "5n57kui/technicalratecontent_09_loop.anim",
+          "5n57kui/technicalratecontent_10_loop.anim",
+          "5n57kui/technicalratecontent_11_loop.anim",
+          "5n57kui/technicalratecontent_12_loop.anim",
+          "5n57kui/technicalratecontent_start.anim",
+          "6z2gsbi/mplusrounded1c-medium sdf glow white m.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf outline s.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf shadow l.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf shadow.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf_homeheaderoutline.mat",
+          "7ldpj6a/live_musicclearstatuslamp.controller",
+          "7ldpj6a/live_musicclearstatuslamp_ag_loop.anim",
+          "7ldpj6a/live_musicclearstatuslamp_ap_loop.anim",
+          "7ldpj6a/live_musicclearstatuslamp_as_loop.anim",
+          "7ldpj6a/live_musicclearstatuslamp_fc_loop.anim",
+          "7ldpj6a/live_musicclearstatuslamp_start.anim",
+          "a5dn3ny/liveeventbanner_a.controller",
+          "a5dn3ny/liveeventbanner_a_loop.anim",
+          "afhcnja/ico_rank_a.png",
+          "afhcnja/ico_rank_b.png",
+          "afhcnja/ico_rank_c.png",
+          "afhcnja/ico_rank_d.png",
+          "afhcnja/ico_rank_s.png",
+          "afhcnja/ico_rank_ss.png",
+          "bhbhfcy/eff_ui_highscorerate_mark_grd_01_mat.mat",
+          "bhbhfcy/eff_ui_technicalrate_mark_grd_01_mat.mat",
+          "bhbhfcy/eff_ui_technicalrate_mark_grd_02_mat.mat",
+          "btn_back.png",
+          "btn_menu.png",
+          "btn_question.png",
+          "cie234y/eff_ui_glowgrd_02_mat.mat",
+          "cie234y/eff_ui_glowgrd_03_ab_blpk_mat.mat",
+          "cie234y/eff_ui_image_add_mat.mat",
+          "cie234y/eff_ui_impact_circle_01_mat.mat",
+          "cie234y/eff_ui_liveeventbanner_a_glow_01_mat.mat",
+          "cie234y/eff_ui_ray_06_ratestar_mat.mat",
+          "cie234y/eff_ui_saturate_x2_mat.mat",
+          "cie234y/eff_ui_sparkle_03_ab_mat.mat",
+          "cie234y/eff_ui_sparkle_03_ad_mat.mat",
+          "cie234y/eff_ui_sparkle_06_ab_mat.mat",
+          "cie234y/eff_ui_tint_blacktowhite_mat.mat",
+          "cmn_headerbase_l.png",
+          "cnxckuy/lifebonustexticon.png",
+          "cnxckuy/livebonusgauge.png",
+          "cnxckuy/livebonusgauge_base.png",
+          "cnxckuy/livebonusgaugefull.png",
+          "eff_ui_chip_02.png",
+          "eff_ui_chip_02_ad_mat.mat",
+          "eff_ui_glow_02.png",
+          "eff_ui_glow_02_ad_mat.mat",
+          "eff_ui_sparkle_07.png",
+          "eff_ui_sparkle_07_ad_mat.mat",
+          "er7jzkq/eff_ui_grd_stripe_01.png",
+          "er7jzkq/eff_ui_highscorerate_glow_02.png",
+          "er7jzkq/eff_ui_highscorerate_l_01_mask.png",
+          "er7jzkq/eff_ui_highscorerate_l_07_mask.png",
+          "er7jzkq/eff_ui_highscorerate_l_08_mask.png",
+          "er7jzkq/eff_ui_highscorerate_l_09_mask.png",
+          "er7jzkq/eff_ui_highscorerate_l_10_mask.png",
+          "er7jzkq/eff_ui_highscorerate_l_11_mask.png",
+          "er7jzkq/eff_ui_highscorerate_l_12_mask.png",
+          "er7jzkq/eff_ui_highscorerate_mark_grd_01.png",
+          "er7jzkq/eff_ui_highscorerate_mark_grd_02.png",
+          "er7jzkq/eff_ui_highscorerate_mark_swan_01.png",
+          "er7jzkq/eff_ui_musicrateview_bg_dst_01.png",
+          "er7jzkq/eff_ui_musicrateview_bg_grd_01.png",
+          "er7jzkq/eff_ui_musicrateview_bg_mask_01.png",
+          "er7jzkq/eff_ui_rate_oval_01.png",
+          "er7jzkq/eff_ui_rate_plus_grd_01.png",
+          "er7jzkq/eff_ui_rate_plus_mask_01.png",
+          "er7jzkq/eff_ui_rate_ray_distort_01.png",
+          "er7jzkq/eff_ui_rate_sparkle_01.png",
+          "er7jzkq/eff_ui_rate_sparkle_02.png",
+          "er7jzkq/eff_ui_ratestar_glow_01.png",
+          "er7jzkq/eff_ui_technicalrate_glow_02.png",
+          "er7jzkq/eff_ui_technicalrate_l_01_mask.png",
+          "er7jzkq/eff_ui_technicalrate_l_06_mask.png",
+          "er7jzkq/eff_ui_technicalrate_l_07_mask.png",
+          "er7jzkq/eff_ui_technicalrate_l_08_mask.png",
+          "er7jzkq/eff_ui_technicalrate_l_09_mask.png",
+          "er7jzkq/eff_ui_technicalrate_l_10_mask.png",
+          "er7jzkq/eff_ui_technicalrate_l_11_mask.png",
+          "er7jzkq/eff_ui_technicalrate_l_12_mask.png",
+          "er7jzkq/eff_ui_technicalrate_mark_grd_01.png",
+          "er7jzkq/eff_ui_technicalrate_mark_grd_02.png",
+          "er7jzkq/eff_ui_technicalrate_mark_wing_01.png",
+          "ge72vzy/eff_live_bdg_ico_portrait.png",
+          "indicator_dot_off.png",
+          "indicator_dot_on.png",
+          "iyxkgpy/base_rate_08.png",
+          "iyxkgpy/base_rate_10.png",
+          "iyxkgpy/base_rate_11.png",
+          "iyxkgpy/base_rate_12.png",
+          "jqf6iwa/btn_musicrandom.png",
+          "jqf6iwa/btn_musictopscroll.png",
+          "kktorva/ico_highscorerate_08.png",
+          "kktorva/ico_highscorerate_10.png",
+          "kktorva/ico_highscorerate_11.png",
+          "kktorva/ico_highscorerate_12.png",
+          "lplipjq/bdg_lock_s.png",
+          "lplipjq/bdg_new_l.png",
+          "lplipjq/btn_plus.png",
+          "lplipjq/cmn_btnbase_normal_glass_shads.png",
+          "mdsnhxq/eff_ui_musicclearstatuslamp_01_mat.mat",
+          "mdsnhxq/eff_ui_musicclearstatuslamp_02_mat.mat",
+          "mdsnhxq/eff_ui_musicclearstatuslamp_03_mat.mat",
+          "mdsnhxq/eff_ui_musicclearstatuslamp_04_mat.mat",
+          "mdsnhxq/eff_ui_musicclearstatuslamp_05_mat.mat",
+          "mdsnhxq/eff_ui_musicrateview_bg_dst_01_mat.mat",
+          "mdsnhxq/eff_ui_musicrateview_bg_mask_01f_mat.mat",
+          "mdsnhxq/eff_ui_musicrateview_bg_mask_01h_mat.mat",
+          "mdsnhxq/eff_ui_musicrateview_ray_01_mat.mat",
+          "mdsnhxq/eff_ui_musicrateview_scrollstar_01_mat.mat",
+          "mdsnhxq/eff_ui_musicrateview_scrollstar_02_mat.mat",
+          "mplusrounded1c-medium sdf outline l.mat",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium.ttf",
+          "musicselection.spriteatlas",
+          "na75hxi/ico_switching.png",
+          "p6nsybq/eff_live_jacket_bg_mat.mat",
+          "pkjlu3y/ico_highscorerate_l_01.png",
+          "pkjlu3y/ico_highscorerate_l_02.png",
+          "pkjlu3y/ico_highscorerate_l_03.png",
+          "pkjlu3y/ico_highscorerate_l_04.png",
+          "pkjlu3y/ico_highscorerate_l_05.png",
+          "pkjlu3y/ico_highscorerate_l_06.png",
+          "pkjlu3y/ico_highscorerate_l_07.png",
+          "pkjlu3y/ico_highscorerate_l_08.png",
+          "pkjlu3y/ico_highscorerate_l_09.png",
+          "pkjlu3y/ico_highscorerate_l_10.png",
+          "pkjlu3y/ico_highscorerate_l_11.png",
+          "pkjlu3y/ico_highscorerate_l_12.png",
+          "pkjlu3y/ico_technicalrate_l_01.png",
+          "pkjlu3y/ico_technicalrate_l_02.png",
+          "pkjlu3y/ico_technicalrate_l_03.png",
+          "pkjlu3y/ico_technicalrate_l_04.png",
+          "pkjlu3y/ico_technicalrate_l_05.png",
+          "pkjlu3y/ico_technicalrate_l_06.png",
+          "pkjlu3y/ico_technicalrate_l_07.png",
+          "pkjlu3y/ico_technicalrate_l_08.png",
+          "pkjlu3y/ico_technicalrate_l_09.png",
+          "pkjlu3y/ico_technicalrate_l_10.png",
+          "pkjlu3y/ico_technicalrate_l_11.png",
+          "pkjlu3y/ico_technicalrate_l_12.png",
+          "remote_monoscript.bundle",
+          "transparent.png",
+          "ui_effect_imageuseeffect.shader",
+          "vhpumzq/ico_technicalrate_08.png",
+          "vhpumzq/ico_technicalrate_10.png",
+          "vhpumzq/ico_technicalrate_11.png",
+          "vhpumzq/ico_technicalrate_12.png",
+          "w2fq4zi/liveuiresourceconfig.asset",
+          "wges4ty/highscorerateicon.asset",
+          "wges4ty/highscorerateiconl.asset",
+          "wges4ty/highscorerateiconlmask.asset",
+          "wges4ty/musicrateheader.asset",
+          "wges4ty/technicalrateicon.asset",
+          "wges4ty/technicalrateiconl.asset",
+          "wges4ty/technicalrateiconlmask.asset",
+          "wqm5psy/highscoreratecontent.controller",
+          "wqm5psy/highscoreratecontent_02_loop.anim",
+          "wqm5psy/highscoreratecontent_03_loop.anim",
+          "wqm5psy/highscoreratecontent_04_loop.anim",
+          "wqm5psy/highscoreratecontent_05_loop.anim",
+          "wqm5psy/highscoreratecontent_06_loop.anim",
+          "wqm5psy/highscoreratecontent_07_loop.anim",
+          "wqm5psy/highscoreratecontent_08_loop.anim",
+          "wqm5psy/highscoreratecontent_09_loop.anim",
+          "wqm5psy/highscoreratecontent_10_loop.anim",
+          "wqm5psy/highscoreratecontent_11_loop.anim",
+          "wqm5psy/highscoreratecontent_12_loop.anim",
+          "wqm5psy/highscoreratecontent_start.anim",
+          "zpjz5oa/eff_ui_glowgrd_02.png",
+          "zpjz5oa/eff_ui_glowgrd_03.png",
+          "zpjz5oa/eff_ui_glowgrd_04.png",
+          "zpjz5oa/eff_ui_grd_02.png",
+          "zpjz5oa/eff_ui_grd_07.png",
+          "zpjz5oa/eff_ui_grd_10.png",
+          "zpjz5oa/eff_ui_grd_15_05.png",
+          "zpjz5oa/eff_ui_grd_15_06.png",
+          "zpjz5oa/eff_ui_grd_15_07.png",
+          "zpjz5oa/eff_ui_grd_regimental_stripe_02.png",
+          "zpjz5oa/eff_ui_liveevent_banner_a_mask.png",
+          "zpjz5oa/eff_ui_liveeventlogo_glow_01.png",
+          "zpjz5oa/eff_ui_musicclearstatuslamp_mask_01.png",
+          "zpjz5oa/eff_ui_musicclearstatuslamp_mask_02.png",
+          "zpjz5oa/eff_ui_musicclearstatuslamp_ring_01.png",
+          "zpjz5oa/eff_ui_musicclearstatuslamp_sparkle_01.png",
+          "zpjz5oa/eff_ui_pat_caustic_03rgba.png",
+          "zpjz5oa/eff_ui_ray_06.png",
+          "zpjz5oa/eff_ui_scrollstar_01.png",
+          "zpjz5oa/eff_ui_sparkle_03.png",
+          "zpjz5oa/eff_ui_sparkle_06.png",
+          "zpjz5oa/eff_ui_square_alpha_75.png"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "T7S3VE7CWLA4JTASV2LGS2PJ54",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/livemusicselectionview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "musicaddtofavoritepopupview",
+        "name": "musicaddtofavoritepopupview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 16101,
+        "checksum": 7520652106157139210,
+        "seed": 0,
+        "label_crc": 11654760574081091328,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+          "btn_placeholder_normal.png",
+          "checkbtn_bg.png",
+          "checkbtn_onmark.png",
+          "emojiprohibitor.asset",
+          "inputfilterdatabase.asset",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium sdf.mat",
+          "mplusrounded1c-medium.ttf",
+          "pic_input.png",
+          "remote_monoscript.bundle"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "P2PP32JOVOFOFIOQH5XAAPTUXQ",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/musicaddtofavoritepopupview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "musicinfooverlayview",
+        "name": "musicinfooverlayview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 40393,
+        "checksum": 15500033486434832330,
+        "seed": 0,
+        "label_crc": 13144180999585071933,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+          "3mbw2ia/uiadditive.shader",
+          "44zlhmq/ui_effect_default_add.shader",
+          "44zlhmq/ui_effect_imageuseeffect_add.shader",
+          "4gg5uhq/eff_ui_jacket_glow_mat.mat",
+          "4gg5uhq/eff_ui_musicinfooverlay_playing_mat.mat",
+          "afhcnja/frame_breakdown.png",
+          "btn_back.png",
+          "btn_menu.png",
+          "btn_question.png",
+          "cie234y/eff_ui_image_add_donottouch_mat.mat",
+          "cie234y/eff_ui_reflect_01_mat.mat",
+          "cmn_btnbase_normalsub_glass_shads.png",
+          "cmn_btnbase_purchase.png",
+          "cmn_headerbase_l.png",
+          "cmn_rect_r2.png",
+          "cmn_rect_r8.png",
+          "cmn_rect_scrollbar.png",
+          "cmn_scrolllistbase_round.png",
+          "cmn_shd8px_horizontal.png",
+          "dsa6xsa/eff_ui_musicinfooverlay_musicplaybtnarrow.png",
+          "dsa6xsa/eff_ui_musicinfooverlay_musicplaybtnpause.png",
+          "dsa6xsa/eff_ui_musicinfooverlay_musicplaybtnring.png",
+          "dsa6xsa/eff_ui_musicinfooverlay_musicplaybtnringglow.png",
+          "dsa6xsa/eff_ui_musicinfooverlay_spectrumbarcore.png",
+          "dsa6xsa/eff_ui_musicinfooverlay_spectrumbarglow.png",
+          "ernehpi/sound_bar.png",
+          "lplipjq/cmn_rectfilloblique.png",
+          "mplusrounded1c-medium sdf outline m.mat",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium sdf.mat",
+          "mplusrounded1c-medium.ttf",
+          "pat_polygon_white_376.png",
+          "remote_monoscript.bundle",
+          "s7oknwq/live_musicinfooverlayview.controller",
+          "s7oknwq/live_musicinfooverlayview_credits_to_lyrics.anim",
+          "s7oknwq/live_musicinfooverlayview_jacket.controller",
+          "s7oknwq/live_musicinfooverlayview_jacket_loop.anim",
+          "s7oknwq/live_musicinfooverlayview_jacket_on.anim",
+          "s7oknwq/live_musicinfooverlayview_lyrics_to_credits.anim",
+          "s7oknwq/live_musicinfooverlayview_on.anim",
+          "s7oknwq/live_musicinfooverlayview_player.controller",
+          "s7oknwq/live_musicinfooverlayview_player_loop.anim",
+          "s7oknwq/live_musicinfooverlayview_player_on.anim",
+          "zpjz5oa/eff_ui_grd_15_05.png",
+          "zpjz5oa/eff_ui_grd_linear_01_clamp.png",
+          "zpjz5oa/eff_ui_jacket_distort.png",
+          "zpjz5oa/eff_ui_jacket_glow.png"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "LIBZIBWACOIFOD5YN6YVJRBORQ",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/musicinfooverlayview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "musicmasterdifficultyunlockedpopupview",
+        "name": "musicmasterdifficultyunlockedpopupview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 5533,
+        "checksum": 4567998124742549885,
+        "seed": 0,
+        "label_crc": 10341092720030512604,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium sdf.mat",
+          "mplusrounded1c-medium.ttf",
+          "remote_monoscript.bundle"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "74V4NZWRQIVHTUUHSCFC54NLIE",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/musicmasterdifficultyunlockedpopupview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "musicrankingoverlayview",
+        "name": "musicrankingoverlayview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 235560,
+        "checksum": 13673893925892152807,
+        "seed": 0,
+        "label_crc": 41260666919788880,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+          "2rtpena/btn_achievementiconselect.png",
+          "3mbw2ia/uiadditive.shader",
+          "44fygbq/cmn_label_da.png",
+          "44fygbq/cmn_label_me.png",
+          "44fygbq/cmn_label_vi.png",
+          "44fygbq/cmn_label_vo.png",
+          "44zlhmq/ui_effect_default.shader",
+          "44zlhmq/ui_effect_imageuseeffect_add.shader",
+          "44zlhmq/ui_effect_screenspacedecal.shader",
+          "44zlhmq/ui_effect_screenspacedecal_add.shader",
+          "4ewifua/ico_attribute_2.png",
+          "4ewifua/ico_attribute_3.png",
+          "4ewifua/ico_attribute_4.png",
+          "4ewifua/music_type_ico_attribute_1.png",
+          "4ewifua/music_type_ico_attribute_2.png",
+          "4ewifua/music_type_ico_attribute_3.png",
+          "4ewifua/music_type_ico_attribute_4.png",
+          "5pye5wq/base_total_sq.png",
+          "5pye5wq/shade_charaicon_sq.png",
+          "6izdyuy/eff_ui_pfidoliconsquare_01.png",
+          "6izdyuy/eff_ui_pfidoliconsquare_02.png",
+          "6izdyuy/eff_ui_pfidoliconsquare_03.png",
+          "6izdyuy/eff_ui_pfidoliconsquare_04.png",
+          "6izdyuy/eff_ui_pfidoliconsquare_star_04.png",
+          "6izdyuy/eff_ui_pfidoliconsquare_star_05.png",
+          "6z2gsbi/mplusrounded1c-medium sdf outline l3.5.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf shadow chricon.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf shadow l.mat",
+          "7ldpj6a/eff_ui_transit_canvasgroupalpha.controller",
+          "7ldpj6a/eff_ui_transit_canvasgroupalpha_on.anim",
+          "7ldpj6a/live_musicrankingoverlayview_categorylist.controller",
+          "7ldpj6a/live_musicrankingoverlayview_categorylist_on.anim",
+          "7ldpj6a/live_musicrankingoverlayview_tab.controller",
+          "7ldpj6a/live_musicrankingoverlayview_tab_on.anim",
+          "7ldpj6a/live_musicscorerankingcell_rank_effect.controller",
+          "7ldpj6a/live_musicscorerankingcell_rank_effect_loop.anim",
+          "bjm7etq/supportcharachange_bdg_supportchara_da.png",
+          "bjm7etq/supportcharachange_bdg_supportchara_me.png",
+          "bjm7etq/supportcharachange_bdg_supportchara_vi.png",
+          "bjm7etq/supportcharachange_bdg_supportchara_vo.png",
+          "btn_back.png",
+          "btn_menu.png",
+          "btn_question.png",
+          "charaiconframeatlas_sq_1.spriteatlas",
+          "charaiconframeatlas_sq_5.spriteatlas",
+          "cie234y/eff_ui_categorylistview_mat.mat",
+          "cie234y/eff_ui_image_add_mat.mat",
+          "cie234y/eff_ui_pfidoliconsquare_star_05_bg_mat.mat",
+          "cie234y/eff_ui_pfidoliconsquare_star_05_fr_mat.mat",
+          "cie234y/eff_ui_ranking_rank_1_bg_mat.mat",
+          "cie234y/eff_ui_ranking_rank_1_mark_mat.mat",
+          "cie234y/eff_ui_ranking_rank_1_pat_mat.mat",
+          "cie234y/eff_ui_scrollstar_04_mat.mat",
+          "cie234y/eff_ui_scrollstar_05_mat.mat",
+          "cie234y/eff_ui_sparkle_01_ad_mat.mat",
+          "cie234y/eff_ui_tint_blacktowhite_mat.mat",
+          "cmn_btnbase_normal.png",
+          "cmn_btntab_off.png",
+          "cmn_btntab_on.png",
+          "cmn_headerbase_l.png",
+          "cmn_pubase.png",
+          "cmn_rect_r2.png",
+          "cmn_rect_r4.png",
+          "cmn_rect_r6.png",
+          "cmn_rect_scrollbar.png",
+          "cmn_selectedcursor_s.png",
+          "cmn_shd8px_horizontal.png",
+          "d5jcdmi/cmn_pfidoliconsquare_l_base.controller",
+          "d5jcdmi/cmn_pfidoliconsquare_l_base_preparation.anim",
+          "d5jcdmi/cmn_pfidoliconsquare_l_base_star02_loop.anim",
+          "d5jcdmi/cmn_pfidoliconsquare_l_base_star03_loop.anim",
+          "d5jcdmi/cmn_pfidoliconsquare_l_base_star04_loop.anim",
+          "d5jcdmi/cmn_pfidoliconsquare_l_base_star05_loop.anim",
+          "eff_ui_sparkle_01.png",
+          "eff_ui_sparkle_01_ab_mat.mat",
+          "evkkbuq/eff_ui_ico_dia_01.png",
+          "evkkbuq/eff_ui_ico_dia_02.png",
+          "evkkbuq/eff_ui_scharaiconsquare_ssr_glow_01.png",
+          "evkkbuq/eff_ui_scharaiconsquare_ssr_mask_01.png",
+          "ico_favorite_1.png",
+          "iyxkgpy/base_rate_08.png",
+          "iyxkgpy/base_rate_10.png",
+          "iyxkgpy/base_rate_11.png",
+          "iyxkgpy/base_rate_12.png",
+          "jqf6iwa/btn_musicrandom.png",
+          "jqf6iwa/btn_musictopscroll.png",
+          "kktorva/ico_highscorerate_08.png",
+          "kktorva/ico_highscorerate_10.png",
+          "kktorva/ico_highscorerate_11.png",
+          "kktorva/ico_highscorerate_12.png",
+          "kxjkbfy/shade_supportchara.png",
+          "lplipjq/bdg_lock_s.png",
+          "lplipjq/cmn_otl2px_r10.png",
+          "lplipjq/cmn_otl2px_r12.png",
+          "lplipjq/cmn_rect_r10.png",
+          "lplipjq/cmn_rect_r6_multi.png",
+          "lplipjq/cmn_rect_r6_multi_half.png",
+          "m56pqlq/base_total_rct.png",
+          "mplusrounded1c-medium sdf outline l.mat",
+          "mplusrounded1c-medium sdf outline m.mat",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium sdf.mat",
+          "mplusrounded1c-medium.ttf",
+          "musicselection.spriteatlas",
+          "na75hxi/btn_add.png",
+          "na75hxi/unitconfirmation_base_supportcharablank.png",
+          "pghqpga/staratlas.spriteatlas",
+          "remote_monoscript.bundle",
+          "transparent.png",
+          "ux6tsda/base_limittime.png",
+          "ux6tsda/header_unithighscore.png",
+          "ux6tsda/ico_musicrank_1.png",
+          "ux6tsda/ico_musicrank_2.png",
+          "ux6tsda/ico_musicrank_3.png",
+          "ux6tsda/ico_musicrank_4.png",
+          "ux6tsda/list_gradation.png",
+          "ux6tsda/tab_rankingbanner_3.png",
+          "ux6tsda/tab_rankingbanner_4.png",
+          "vhpumzq/ico_technicalrate_08.png",
+          "vhpumzq/ico_technicalrate_10.png",
+          "vhpumzq/ico_technicalrate_11.png",
+          "vhpumzq/ico_technicalrate_12.png",
+          "vylb32q/cmn_selectedcursor_s.controller",
+          "vylb32q/cmn_selectedcursor_s_loop.anim",
+          "xt2bj7a/cmn_btn_normal.png",
+          "za2l2ma/cmn_scharaicondiamonds.controller",
+          "za2l2ma/cmn_scharaicondiamonds_loop.anim",
+          "za2l2ma/cmn_scharaiconrect.controller",
+          "za2l2ma/cmn_scharaiconrect_preparation.anim",
+          "za2l2ma/cmn_scharaiconrect_ssr_loop.anim",
+          "zpjz5oa/eff_ui_glowgrd_01.png",
+          "zpjz5oa/eff_ui_glowgrd_03_rpeat.png",
+          "zpjz5oa/eff_ui_grd_02.png",
+          "zpjz5oa/eff_ui_grd_07.png",
+          "zpjz5oa/eff_ui_grd_17_h.png",
+          "zpjz5oa/eff_ui_grd_regimental_stripe_01.png",
+          "zpjz5oa/eff_ui_ranking_bayleaves_01.png",
+          "zpjz5oa/eff_ui_ranking_crown_01.png",
+          "zpjz5oa/eff_ui_ranking_header_01.png",
+          "zpjz5oa/eff_ui_ray_02.png",
+          "zpjz5oa/eff_ui_ray_03.png",
+          "zpjz5oa/eff_ui_ring_01.png",
+          "zpjz5oa/eff_ui_scrollstar_04.png"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "6MP25GKKA7ZDCCIMAGZEWC6EAA",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/musicrankingoverlayview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "musicrateoverlayview",
+        "name": "musicrateoverlayview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 760906,
+        "checksum": 10703826136768085902,
+        "seed": 0,
+        "label_crc": 11220421815833238194,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+          "2ohkrjy/ico_highscorerate_off.png",
+          "2ohkrjy/ico_highscorerate_on.png",
+          "2ohkrjy/ico_ratestar.png",
+          "2ohkrjy/ico_technicalrate_off.png",
+          "2ohkrjy/ico_technicalrate_on.png",
+          "3mbw2ia/uiadditive.shader",
+          "44zlhmq/ui_effect_default.shader",
+          "44zlhmq/ui_effect_default_add.shader",
+          "44zlhmq/ui_effect_imageuseeffect_add.shader",
+          "44zlhmq/ui_effect_screenspacedecal_add.shader",
+          "452rrua/bdg_lv_easy.png",
+          "452rrua/bdg_lv_expert.png",
+          "452rrua/bdg_lv_hard.png",
+          "452rrua/bdg_lv_master.png",
+          "452rrua/bdg_lv_normal.png",
+          "4ewifua/music_type_ico_attribute_1.png",
+          "4ewifua/music_type_ico_attribute_2.png",
+          "4ewifua/music_type_ico_attribute_3.png",
+          "4ewifua/music_type_ico_attribute_4.png",
+          "5n57kui/technicalrateiconview.controller",
+          "5n57kui/technicalrateiconview_02_loop.anim",
+          "5n57kui/technicalrateiconview_03_loop.anim",
+          "5n57kui/technicalrateiconview_04_loop.anim",
+          "5n57kui/technicalrateiconview_05_loop.anim",
+          "5n57kui/technicalrateiconview_06_loop.anim",
+          "5n57kui/technicalrateiconview_07_loop.anim",
+          "5n57kui/technicalrateiconview_08_loop.anim",
+          "5n57kui/technicalrateiconview_09_loop.anim",
+          "5n57kui/technicalrateiconview_10_loop.anim",
+          "5n57kui/technicalrateiconview_11_loop.anim",
+          "5n57kui/technicalrateiconview_12_loop.anim",
+          "5n57kui/technicalrateiconview_start.anim",
+          "6z2gsbi/mplusrounded1c-medium sdf glow white m.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf shadow m x4y4.mat",
+          "6z2gsbi/mplusrounded1c-medium sdf_blackoutline_m.mat",
+          "bhbhfcy/eff_ui_highscorerate_glowgrd_04_mat.mat",
+          "bhbhfcy/eff_ui_highscorerate_mark_grd_01_mat.mat",
+          "bhbhfcy/eff_ui_highscorerate_scrollstar_01_mat.mat",
+          "bhbhfcy/eff_ui_highscorerate_scrollstar_02_mat.mat",
+          "bhbhfcy/eff_ui_liverate_outsidepattern_01_mat.mat",
+          "bhbhfcy/eff_ui_technicalrate_mark_grd_01_mat.mat",
+          "bhbhfcy/eff_ui_technicalrate_mark_grd_02_mat.mat",
+          "bhbhfcy/eff_ui_technicalrate_ray_01_mat.mat",
+          "bhbhfcy/eff_ui_technicalrate_ray_02_mat.mat",
+          "btn_back.png",
+          "btn_menu.png",
+          "btn_question.png",
+          "ci5paby/ico_technicalrate_01.png",
+          "ci5paby/ico_technicalrate_02.png",
+          "ci5paby/ico_technicalrate_03.png",
+          "ci5paby/ico_technicalrate_04.png",
+          "ci5paby/ico_technicalrate_05.png",
+          "ci5paby/ico_technicalrate_06.png",
+          "ci5paby/ico_technicalrate_07.png",
+          "ci5paby/ico_technicalrate_08.png",
+          "ci5paby/ico_technicalrate_09.png",
+          "ci5paby/ico_technicalrate_10.png",
+          "ci5paby/ico_technicalrate_11.png",
+          "ci5paby/ico_technicalrate_12.png",
+          "cie234y/eff_ui_glowgrd_03_ab_blpk_mat.mat",
+          "cie234y/eff_ui_liverate_scrollstar_01_mat.mat",
+          "cie234y/eff_ui_liverate_scrollstar_02_mat.mat",
+          "cie234y/eff_ui_ray_06_ratestar_mat.mat",
+          "cie234y/eff_ui_saturate_x2_mat.mat",
+          "cie234y/eff_ui_sparkle_06_ab_mat.mat",
+          "cie234y/eff_ui_sparkle_06_ad_mat.mat",
+          "cie234y/eff_ui_tint_blacktowhite_mat.mat",
+          "cmn_btnbase_normal.png",
+          "cmn_btntab_off.png",
+          "cmn_btntab_on.png",
+          "cmn_headerbase_l.png",
+          "cmn_pubase.png",
+          "cmn_rect_r2.png",
+          "cmn_rect_r4.png",
+          "cmn_rect_r6.png",
+          "cmn_rect_scrollbar.png",
+          "cmn_scrolllistbase_round.png",
+          "cmn_shd8px_horizontal.png",
+          "cmn_vtabbg.png",
+          "cmn_vtabbtn_glass_on.png",
+          "er7jzkq/eff_ui_grd_stripe_01.png",
+          "er7jzkq/eff_ui_highscorerate_glow_01.png",
+          "er7jzkq/eff_ui_highscorerate_mark_grd_01.png",
+          "er7jzkq/eff_ui_highscorerate_mark_grd_02.png",
+          "er7jzkq/eff_ui_highscorerate_mark_swan_01.png",
+          "er7jzkq/eff_ui_highscorerate_mask_01.png",
+          "er7jzkq/eff_ui_highscorerate_mask_02.png",
+          "er7jzkq/eff_ui_highscorerate_mask_03.png",
+          "er7jzkq/eff_ui_highscorerate_mask_05.png",
+          "er7jzkq/eff_ui_pat_dia_01.png",
+          "er7jzkq/eff_ui_rate_oval_01.png",
+          "er7jzkq/eff_ui_rate_plus_grd_01.png",
+          "er7jzkq/eff_ui_rate_plus_mask_01.png",
+          "er7jzkq/eff_ui_rate_ray_distort_01.png",
+          "er7jzkq/eff_ui_rate_ray_mask_01.png",
+          "er7jzkq/eff_ui_rate_sparkle_01.png",
+          "er7jzkq/eff_ui_rate_sparkle_02.png",
+          "er7jzkq/eff_ui_ratestar_glow_01.png",
+          "er7jzkq/eff_ui_technicalrate_glow_01.png",
+          "er7jzkq/eff_ui_technicalrate_mark_grd_01.png",
+          "er7jzkq/eff_ui_technicalrate_mark_grd_02.png",
+          "er7jzkq/eff_ui_technicalrate_mark_wing_01.png",
+          "er7jzkq/eff_ui_technicalrate_mask_01.png",
+          "er7jzkq/eff_ui_technicalrate_mask_02.png",
+          "er7jzkq/eff_ui_technicalrate_mask_05.png",
+          "lplipjq/bdg_num.png",
+          "lplipjq/cmn_btnbase_r10_normal.png",
+          "lplipjq/cmn_rect_r24.png",
+          "mplusrounded1c-medium sdf outline l.mat",
+          "mplusrounded1c-medium sdf outline m.mat",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium sdf.mat",
+          "mplusrounded1c-medium.ttf",
+          "pat_polygon_white_376.png",
+          "remote_monoscript.bundle",
+          "transparent.png",
+          "ui_effect_imageuseeffect.shader",
+          "wd3fg4y/ico_highscorerate_01.png",
+          "wd3fg4y/ico_highscorerate_02.png",
+          "wd3fg4y/ico_highscorerate_03.png",
+          "wd3fg4y/ico_highscorerate_04.png",
+          "wd3fg4y/ico_highscorerate_05.png",
+          "wd3fg4y/ico_highscorerate_06.png",
+          "wd3fg4y/ico_highscorerate_07.png",
+          "wd3fg4y/ico_highscorerate_08.png",
+          "wd3fg4y/ico_highscorerate_09.png",
+          "wd3fg4y/ico_highscorerate_10.png",
+          "wd3fg4y/ico_highscorerate_11.png",
+          "wd3fg4y/ico_highscorerate_12.png",
+          "wges4ty/highscorerateframe.asset",
+          "wges4ty/musicratebase.asset",
+          "wges4ty/technicalrateframe.asset",
+          "wqm5psy/highscorerateiconview.controller",
+          "wqm5psy/highscorerateiconview_02_loop.anim",
+          "wqm5psy/highscorerateiconview_03_loop.anim",
+          "wqm5psy/highscorerateiconview_04_loop.anim",
+          "wqm5psy/highscorerateiconview_05_loop.anim",
+          "wqm5psy/highscorerateiconview_06_loop.anim",
+          "wqm5psy/highscorerateiconview_07_loop.anim",
+          "wqm5psy/highscorerateiconview_08_loop.anim",
+          "wqm5psy/highscorerateiconview_09_loop.anim",
+          "wqm5psy/highscorerateiconview_10_loop.anim",
+          "wqm5psy/highscorerateiconview_11_loop.anim",
+          "wqm5psy/highscorerateiconview_12_loop.anim",
+          "wqm5psy/highscorerateiconview_start.anim",
+          "wrdgixq/base_rate_01.png",
+          "wrdgixq/base_rate_02.png",
+          "wrdgixq/base_rate_03.png",
+          "wrdgixq/base_rate_04.png",
+          "wrdgixq/base_rate_05.png",
+          "wrdgixq/base_rate_06.png",
+          "wrdgixq/base_rate_07.png",
+          "wrdgixq/base_rate_08.png",
+          "wrdgixq/base_rate_09.png",
+          "wrdgixq/base_rate_10.png",
+          "wrdgixq/base_rate_11.png",
+          "wrdgixq/base_rate_12.png",
+          "wrdgixq/deco_rate.png",
+          "zpjz5oa/eff_ui_cloud_02.png",
+          "zpjz5oa/eff_ui_glowgrd_03.png",
+          "zpjz5oa/eff_ui_glowgrd_04.png",
+          "zpjz5oa/eff_ui_grd_02.png",
+          "zpjz5oa/eff_ui_grd_07.png",
+          "zpjz5oa/eff_ui_grd_10.png",
+          "zpjz5oa/eff_ui_grd_linear_01_clamp.png",
+          "zpjz5oa/eff_ui_pat_caustic_03rgba.png",
+          "zpjz5oa/eff_ui_ray_04.png",
+          "zpjz5oa/eff_ui_ray_06.png",
+          "zpjz5oa/eff_ui_scrollstar_01.png",
+          "zpjz5oa/eff_ui_sparkle_06.png"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "Z32CIE6TSO66RW7SEJIMA7OH2A",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/musicrateoverlayview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "musicselectiongridpopupview",
+        "name": "musicselectiongridpopupview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 10420,
+        "checksum": 9116660422367181975,
+        "seed": 0,
+        "label_crc": 7482638797842014528,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "cmn_rect_r2.png",
+          "cmn_rect_scrollbar.png",
+          "cmn_selectedcursor_s.png",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium.ttf",
+          "remote_monoscript.bundle",
+          "vylb32q/cmn_selectedcursor_s.controller",
+          "vylb32q/cmn_selectedcursor_s_loop.anim"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "NGPNKOT7TJ5S6GLEZS5BBAMXPA",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/musicselectiongridpopupview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "nsdo5ca/livemusicdifficultyselector",
+        "name": "nsdo5ca/livemusicdifficultyselector.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 5402,
+        "checksum": 6526997977843163280,
+        "seed": 0,
+        "label_crc": 14244225938513178956,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "G2T2HWZZY2W3PDNMJGENYAG654",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/nsdo5ca/livemusicdifficultyselector.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "nsdo5ca/musicbasicinfoview",
+        "name": "nsdo5ca/musicbasicinfoview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 8519,
+        "checksum": 568115361535548992,
+        "seed": 0,
+        "label_crc": 13368170921923649254,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "IEPS4HAOX7PHJJ7AFM344UD454",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/nsdo5ca/musicbasicinfoview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "nsdo5ca/musicclearstatuslamp",
+        "name": "nsdo5ca/musicclearstatuslamp.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 6126,
+        "checksum": 1909081206448739031,
+        "seed": 0,
+        "label_crc": 7454551440343987774,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "HCOUSMVNX7YW4DUE6RRXZRJB34",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/nsdo5ca/musicclearstatuslamp.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "oqniwsi/livesettingpopupsoundtab",
+        "name": "oqniwsi/livesettingpopupsoundtab.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 52991,
+        "checksum": 17394368419328711985,
+        "seed": 0,
+        "label_crc": 3755895752729150233,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "KRTCDWUDZXS7HIGSYHXGI4757Y",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/oqniwsi/livesettingpopupsoundtab.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "runwaybgmsettingpopupview",
+        "name": "runwaybgmsettingpopupview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 18311,
+        "checksum": 8070188574812435809,
+        "seed": 0,
+        "label_crc": 6926665820785855808,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "24oqiqq/tmp_sdf.shader",
+          "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+          "cl7ng5i/music_type_icon_gray_2.png",
+          "cl7ng5i/music_type_icon_gray_3.png",
+          "cl7ng5i/music_type_icon_gray_4.png",
+          "cl7ng5i/music_type_icon_gray_5.png",
+          "cl7ng5i/music_type_icon_gray_6.png",
+          "cl7ng5i/music_type_icon_gray_7.png",
+          "cl7ng5i/music_type_icon_gray_8.png",
+          "cl7ng5i/music_type_icon_gray_9.png",
+          "cmn_btntab_off.png",
+          "cmn_btntab_on.png",
+          "cmn_frame_listitem.png",
+          "cmn_rect_r2.png",
+          "cmn_rect_r6.png",
+          "cmn_rect_scrollbar.png",
+          "cmn_selectedcursor_s.png",
+          "cmn_shd8px_horizontal.png",
+          "mplusrounded1c-medium sdf outline m.mat",
+          "mplusrounded1c-medium sdf.asset",
+          "mplusrounded1c-medium.ttf",
+          "music_type_icon_2.png",
+          "music_type_icon_3.png",
+          "music_type_icon_4.png",
+          "music_type_icon_5.png",
+          "music_type_icon_6.png",
+          "music_type_icon_7.png",
+          "music_type_icon_8.png",
+          "music_type_icon_9.png",
+          "pat_polygon_white_376.png",
+          "remote_monoscript.bundle"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "Q6PN7QTEIIOKPXNHBC7IUMUX6M",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/runwaybgmsettingpopupview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "soundview",
+        "name": "soundview.prefab",
+        "type": "prefab",
+        "resource_type": 1,
+        "size": 1986,
+        "checksum": 13645443569394364821,
+        "seed": 0,
+        "label_crc": 7644299482884402596,
+        "contents": [],
+        "content_addresses": [],
+        "dependencies": [
+          "remote_monoscript.bundle"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "B4GTC2BHHBGZTI7KKCETNDO3ZU",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/soundview.prefab"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "baseatlas",
+        "name": "baseatlas.spriteatlas",
+        "type": "spriteatlas",
+        "resource_type": 1,
+        "size": 8235,
+        "checksum": 3099179645653742590,
+        "seed": 0,
+        "label_crc": 8788586044616865689,
+        "contents": [
+          "base_staging.png",
+          "base_updetail.png"
+        ],
+        "content_addresses": [
+          "base_staging",
+          "base_updetail"
+        ],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "FCWUF7JDT624JZPIXJ4C52EP2E",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/baseatlas.spriteatlas"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "charaiconframeatlas_sq_1",
+        "name": "charaiconframeatlas_sq_1.spriteatlas",
+        "type": "spriteatlas",
+        "resource_type": 1,
+        "size": 57092,
+        "checksum": 6712327992903947769,
+        "seed": 0,
+        "label_crc": 7768772597440970811,
+        "contents": [
+          "base_sq_1.png",
+          "line_sq_1.png"
+        ],
+        "content_addresses": [
+          "base_sq_1",
+          "line_sq_1"
+        ],
+        "dependencies": [],
+        "groups": [
+          "default",
+          "tutorial"
+        ],
+        "file": "A33QS25MR4OBIBRCNFL7FZTBHA",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/charaiconframeatlas_sq_1.spriteatlas"
+      },
+      "reasons": [
+        "direct UI dependency"
+      ]
+    },
+    {
+      "entry": {
+        "label": "charaiconframeatlas_sq_5",
+        "name": "charaiconframeatlas_sq_5.spriteatlas",
+        "type": "spriteatlas",
+        "resource_type": 1,
+        "size": 118570,
+        "checksum": 9181198325463983737,
+        "seed": 0,
+        "label_crc": 10785417472110541775,
+        "contents": [
+          "base_sq_5.png",
+          "line_sq_5.png"
+        ],
+        "content_addresses": [
+          "base_sq_5",
+          "line_sq_5"
+        ],
+        "dependencies": [],
+        "groups": [
+          "default",
+          "tutorial"
+        ],
+        "file": "RHSSCENFJ5TQ2SKE77ZWBY2LSY",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/charaiconframeatlas_sq_5.spriteatlas"
+      },
+      "reasons": [
+        "direct UI dependency"
+      ]
+    },
+    {
+      "entry": {
+        "label": "musicselection",
+        "name": "musicselection.spriteatlas",
+        "type": "spriteatlas",
+        "resource_type": 1,
+        "size": 5275885,
+        "checksum": 8320188530791859927,
+        "seed": 0,
+        "label_crc": 12759033277791757716,
+        "contents": [
+          "btn_musicinfo.png",
+          "btn_sub.png",
+          "ico_favorite.png",
+          "img_equalizer_purple.png",
+          "ico_highscorerate_03.png",
+          "tab_unit_select.png",
+          "ico_reward.png",
+          "base_rate_07.png",
+          "btn_lv_easy_select.png",
+          "ico_technicalrate_06.png",
+          "base_rate_09.png",
+          "tab_unit_base.png",
+          "ico_technicalrate_02.png",
+          "base_rate_05.png",
+          "base_cdjacket.png",
+          "btn_lv_easy.png",
+          "ico_highscorerate_09.png",
+          "ico_mv.png",
+          "btn_lv_expert_select.png",
+          "base_rate_02.png",
+          "btn_favorite_off.png",
+          "img_noimage_inframe.png",
+          "ico_highscorerate_01.png",
+          "btn_lv_expert.png",
+          "ico_technicalrate_04.png",
+          "ico_technicalrate_05.png",
+          "btn_lv_hard_select.png",
+          "ico_highscorerate_02.png",
+          "btn_musiclist.png",
+          "base_unit_general.png",
+          "ico_highscorerate_05.png",
+          "ico_rank_b.png",
+          "ico_highscorerate_06.png",
+          "btn_lv_master.png",
+          "btn_rate_tech_switching.png",
+          "ico_technicalrate_03.png",
+          "ico_ranking.png",
+          "base_lv.png",
+          "ico_rank_ss.png",
+          "ico_rank_c.png",
+          "ico_rank_a.png",
+          "base_rate_04.png",
+          "ico_technicalrate_09.png",
+          "btn_favorite_on.png",
+          "btn_musicsearch_on.png",
+          "btn_lv_normal_select.png",
+          "img_equalizer_pink.png",
+          "ico_technicalrate_01.png",
+          "base_unit_all.png",
+          "base_rate_01.png",
+          "img_noimage_base.png",
+          "bdg_vorcal.png",
+          "btn_lv_normal.png",
+          "btn_musiclist_select.png",
+          "btn_lv_hard.png",
+          "ico_highscorerate_04.png",
+          "base_rate_06.png",
+          "btn_lv_master_select.png",
+          "btn_rate_high_switching.png",
+          "base_rate_03.png",
+          "btn_musicsearch_off.png",
+          "ico_highscorerate_07.png",
+          "ico_ratestar.png",
+          "ico_technicalrate_07.png",
+          "ico_rank_s.png",
+          "ico_rank_d.png",
+          "btn_musicswitching.png",
+          "deco_cdjacketunderline.png",
+          "img_equalizer_blue.png"
+        ],
+        "content_addresses": [
+          "btn_musicinfo",
+          "btn_sub",
+          "ico_favorite",
+          "img_equalizer_purple",
+          "ico_highscorerate_03",
+          "tab_unit_select",
+          "ico_reward",
+          "base_rate_07",
+          "btn_lv_easy_select",
+          "ico_technicalrate_06",
+          "base_rate_09",
+          "tab_unit_base",
+          "ico_technicalrate_02",
+          "base_rate_05",
+          "base_cdjacket",
+          "btn_lv_easy",
+          "ico_highscorerate_09",
+          "ico_mv",
+          "btn_lv_expert_select",
+          "base_rate_02",
+          "btn_favorite_off",
+          "img_noimage_inframe",
+          "ico_highscorerate_01",
+          "btn_lv_expert",
+          "ico_technicalrate_04",
+          "ico_technicalrate_05",
+          "btn_lv_hard_select",
+          "ico_highscorerate_02",
+          "btn_musiclist",
+          "base_unit_general",
+          "ico_highscorerate_05",
+          "ico_rank_b",
+          "ico_highscorerate_06",
+          "btn_lv_master",
+          "btn_rate_tech_switching",
+          "ico_technicalrate_03",
+          "ico_ranking",
+          "base_lv",
+          "ico_rank_ss",
+          "ico_rank_c",
+          "ico_rank_a",
+          "base_rate_04",
+          "ico_technicalrate_09",
+          "btn_favorite_on",
+          "btn_musicsearch_on",
+          "btn_lv_normal_select",
+          "img_equalizer_pink",
+          "ico_technicalrate_01",
+          "base_unit_all",
+          "base_rate_01",
+          "img_noimage_base",
+          "bdg_vorcal",
+          "btn_lv_normal",
+          "btn_musiclist_select",
+          "btn_lv_hard",
+          "ico_highscorerate_04",
+          "base_rate_06",
+          "btn_lv_master_select",
+          "btn_rate_high_switching",
+          "base_rate_03",
+          "btn_musicsearch_off",
+          "ico_highscorerate_07",
+          "ico_ratestar",
+          "ico_technicalrate_07",
+          "ico_rank_s",
+          "ico_rank_d",
+          "btn_musicswitching",
+          "deco_cdjacketunderline",
+          "img_equalizer_blue"
+        ],
+        "dependencies": [
+          "iyxkgpy/base_rate_08.png",
+          "iyxkgpy/base_rate_10.png",
+          "iyxkgpy/base_rate_11.png",
+          "iyxkgpy/base_rate_12.png",
+          "jqf6iwa/btn_musicrandom.png",
+          "jqf6iwa/btn_musictopscroll.png",
+          "kktorva/ico_highscorerate_08.png",
+          "kktorva/ico_highscorerate_10.png",
+          "kktorva/ico_highscorerate_11.png",
+          "kktorva/ico_highscorerate_12.png",
+          "musicselection.spriteatlas",
+          "vhpumzq/ico_technicalrate_08.png",
+          "vhpumzq/ico_technicalrate_10.png",
+          "vhpumzq/ico_technicalrate_11.png",
+          "vhpumzq/ico_technicalrate_12.png"
+        ],
+        "groups": [
+          "default"
+        ],
+        "file": "6W3ZADFMMMGJAHUWXJV723KTV4",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/musicselection.spriteatlas"
+      },
+      "reasons": [
+        "direct UI dependency",
+        "UI root / atlas"
+      ]
+    },
+    {
+      "entry": {
+        "label": "pghqpga/staratlas",
+        "name": "pghqpga/staratlas.spriteatlas",
+        "type": "spriteatlas",
+        "resource_type": 1,
+        "size": 17830,
+        "checksum": 10364449980487116104,
+        "seed": 0,
+        "label_crc": 4411459672875976607,
+        "contents": [
+          "ico_dia.png",
+          "ico_dia_blank.png",
+          "ico_star_blank.png",
+          "ico_star.png"
+        ],
+        "content_addresses": [
+          "ico_dia",
+          "ico_dia_blank",
+          "ico_star_blank",
+          "ico_star"
+        ],
+        "dependencies": [],
+        "groups": [
+          "default"
+        ],
+        "file": "MP35YNWVRWMTKPAGY4AHWDDSTM",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/pghqpga/staratlas.spriteatlas"
+      },
+      "reasons": [
+        "direct UI dependency"
+      ]
+    },
+    {
+      "entry": {
+        "label": "xywfyyq/ui",
+        "name": "xywfyyq/ui.spriteatlas",
+        "type": "spriteatlas",
+        "resource_type": 1,
+        "size": 1397549,
+        "checksum": 11286815491893974975,
+        "seed": 0,
+        "label_crc": 2749189027966104814,
+        "contents": [
+          "live_lane_tap_glow.png",
+          "live_combo_num_8_center.png",
+          "live_combo_num_0.png",
+          "live_judge_fast.png",
+          "live_judge_great.png",
+          "live_combo_num_1_center.png",
+          "gauge_normal.png",
+          "live_judge_miss.png",
+          "live_combo_num_1.png",
+          "score_title.png",
+          "live_combo_num_2_center.png",
+          "live_judge_perfect.png",
+          "life_title.png",
+          "live_combo_num_3.png",
+          "score_gauge_frame_effect.png",
+          "live_combo_num_9_center.png",
+          "life_gauge_frame_gameover.png",
+          "live_combo_num_5.png",
+          "live_lane_beam.png",
+          "live_combo_num_9.png",
+          "live_judge_good.png",
+          "live_pausecount_3.png",
+          "live_pausecount_1.png",
+          "live_lane_base.png",
+          "live_pausecount_2.png",
+          "score_gauge_bar_d.png",
+          "score_gauge_bar_a.png",
+          "live_combo_num_6.png",
+          "temp_combo_skill.png",
+          "skill_frame.png",
+          "score_gauge_frame.png",
+          "live_pausecount_dotcircle.png",
+          "live_combo_num_4.png",
+          "live_combo_num_8.png",
+          "score_gauge_bar_b.png",
+          "live_combo_ceneter.png",
+          "live_judge_reverse.png",
+          "score_gauge_bar_s.png",
+          "ico_uihide.png",
+          "live_combo_num_2.png",
+          "live_pausecount_gauge.png",
+          "live_combo_num_3_center.png",
+          "btn_pause.png",
+          "gauge_caution.png",
+          "live_pause.png",
+          "live_lane_tap.png",
+          "live_combo_num_0_center.png",
+          "live_combo_num_4_center.png",
+          "score_gauge_bar_ss.png",
+          "live_combo_num_5_center.png",
+          "live_combo_num_7_center.png",
+          "live_judge_slow.png",
+          "live_combo.png",
+          "life_gauge_frame_normal.png",
+          "live_combo_num_7.png",
+          "live_autoplay.png",
+          "score_gauge_bar_c.png",
+          "live_combo_num_6_center.png",
+          "gauge_over.png"
+        ],
+        "content_addresses": [
+          "live_lane_tap_glow",
+          "live_combo_num_8_center",
+          "live_combo_num_0",
+          "live_judge_fast",
+          "live_judge_great",
+          "live_combo_num_1_center",
+          "gauge_normal",
+          "live_judge_miss",
+          "live_combo_num_1",
+          "score_title",
+          "live_combo_num_2_center",
+          "live_judge_perfect",
+          "life_title",
+          "live_combo_num_3",
+          "score_gauge_frame_effect",
+          "live_combo_num_9_center",
+          "life_gauge_frame_gameover",
+          "live_combo_num_5",
+          "live_lane_beam",
+          "live_combo_num_9",
+          "live_judge_good",
+          "live_pausecount_3",
+          "live_pausecount_1",
+          "live_lane_base",
+          "live_pausecount_2",
+          "score_gauge_bar_d",
+          "score_gauge_bar_a",
+          "live_combo_num_6",
+          "temp_combo_skill",
+          "skill_frame",
+          "score_gauge_frame",
+          "live_pausecount_dotcircle",
+          "live_combo_num_4",
+          "live_combo_num_8",
+          "score_gauge_bar_b",
+          "live_combo_ceneter",
+          "live_judge_reverse",
+          "score_gauge_bar_s",
+          "ico_uihide",
+          "live_combo_num_2",
+          "live_pausecount_gauge",
+          "live_combo_num_3_center",
+          "btn_pause",
+          "gauge_caution",
+          "live_pause",
+          "live_lane_tap",
+          "live_combo_num_0_center",
+          "live_combo_num_4_center",
+          "score_gauge_bar_ss",
+          "live_combo_num_5_center",
+          "live_combo_num_7_center",
+          "live_judge_slow",
+          "live_combo",
+          "life_gauge_frame_normal",
+          "live_combo_num_7",
+          "live_autoplay",
+          "score_gauge_bar_c",
+          "live_combo_num_6_center",
+          "gauge_over"
+        ],
+        "dependencies": [],
+        "groups": [
+          "default",
+          "tutorial"
+        ],
+        "file": "L6RHX7OEFZSJ2WWYTWMOWJUF74",
+        "catalog": "root/assetbundles",
+        "id": "root/assetbundles/xywfyyq/ui.spriteatlas"
+      },
+      "reasons": [
+        "UI root / atlas"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "musicinfooverlayview.prefab",
+      "target": "zpjz5oa/eff_ui_jacket_distort.png",
+      "target_file": "O2YHA4ROMTOQDMPD4BCNB5D46M"
+    },
+    {
+      "source": "musicinfooverlayview.prefab",
+      "target": "zpjz5oa/eff_ui_jacket_glow.png",
+      "target_file": "3GOSZ7DWSZB7XAOBUJKF2WLNZ4"
+    },
+    {
+      "source": "musicrankingoverlayview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_1.png",
+      "target_file": "3PPCH5MKVVE5PMZIBD5NQ5H5PU"
+    },
+    {
+      "source": "musicrankingoverlayview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_2.png",
+      "target_file": "MKNFKEZPOCY5LERR3QV76KCMJ4"
+    },
+    {
+      "source": "musicrankingoverlayview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_3.png",
+      "target_file": "OV6A2WSZV7JKMP2NR2MKBP3DHQ"
+    },
+    {
+      "source": "musicrankingoverlayview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_4.png",
+      "target_file": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA"
+    },
+    {
+      "source": "musicrankingoverlayview.prefab",
+      "target": "charaiconframeatlas_sq_1.spriteatlas",
+      "target_file": "A33QS25MR4OBIBRCNFL7FZTBHA"
+    },
+    {
+      "source": "musicrankingoverlayview.prefab",
+      "target": "charaiconframeatlas_sq_5.spriteatlas",
+      "target_file": "RHSSCENFJ5TQ2SKE77ZWBY2LSY"
+    },
+    {
+      "source": "musicrankingoverlayview.prefab",
+      "target": "musicselection.spriteatlas",
+      "target_file": "6W3ZADFMMMGJAHUWXJV723KTV4"
+    },
+    {
+      "source": "musicrankingoverlayview.prefab",
+      "target": "pghqpga/staratlas.spriteatlas",
+      "target_file": "MP35YNWVRWMTKPAGY4AHWDDSTM"
+    },
+    {
+      "source": "musicselection.spriteatlas",
+      "target": "musicselection.spriteatlas",
+      "target_file": "6W3ZADFMMMGJAHUWXJV723KTV4"
+    },
+    {
+      "source": "livemusicrewardpopupview.prefab",
+      "target": "musicselection.spriteatlas",
+      "target_file": "6W3ZADFMMMGJAHUWXJV723KTV4"
+    },
+    {
+      "source": "musicrateoverlayview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_1.png",
+      "target_file": "3PPCH5MKVVE5PMZIBD5NQ5H5PU"
+    },
+    {
+      "source": "musicrateoverlayview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_2.png",
+      "target_file": "MKNFKEZPOCY5LERR3QV76KCMJ4"
+    },
+    {
+      "source": "musicrateoverlayview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_3.png",
+      "target_file": "OV6A2WSZV7JKMP2NR2MKBP3DHQ"
+    },
+    {
+      "source": "musicrateoverlayview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_4.png",
+      "target_file": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "cl7ng5i/music_type_icon_gray_2.png",
+      "target_file": "6AJMK7N4DRQM4TOJEJN42G526Y"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "cl7ng5i/music_type_icon_gray_3.png",
+      "target_file": "T7KWPU3CXMBDMZDJE2OUZ7PGYE"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "cl7ng5i/music_type_icon_gray_4.png",
+      "target_file": "XQ2W4LO3AMG2VQRSWQ2HW2EU3I"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "cl7ng5i/music_type_icon_gray_5.png",
+      "target_file": "5OTWZ5YCUQ7F6EGFXMRPJ7MV5A"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "cl7ng5i/music_type_icon_gray_6.png",
+      "target_file": "RCTD7SPAVSD3UGA7XHWBCFDUQQ"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "cl7ng5i/music_type_icon_gray_7.png",
+      "target_file": "62SLFW4NT5LRUZWDSWSHDP3RIA"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "cl7ng5i/music_type_icon_gray_8.png",
+      "target_file": "HDG42OFY6AG7LBXBSF2OIZW36A"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "cl7ng5i/music_type_icon_gray_9.png",
+      "target_file": "JWXBSJNF6IWHBW6FF5VNQ7AAWI"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "music_type_icon_2.png",
+      "target_file": "FKLEAFOHU3EYGKWSSSIATCF72Q"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "music_type_icon_3.png",
+      "target_file": "KGMHO7CDEYQUOM52FD4APOICPM"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "music_type_icon_4.png",
+      "target_file": "BBO7WPA4R6L5YLFYIOXJRKQS5Q"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "music_type_icon_5.png",
+      "target_file": "FZHOZL7KB2AB4NWHWDQ6UQ3AHE"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "music_type_icon_6.png",
+      "target_file": "FTIOU4WVNSFPNHCOHE57Z5BE5U"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "music_type_icon_7.png",
+      "target_file": "27ISFRRXBZYHEHUOD6EQOA3N6I"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "music_type_icon_8.png",
+      "target_file": "GSPRYIOX42NYKPHNLD22Q45A5Q"
+    },
+    {
+      "source": "runwaybgmsettingpopupview.prefab",
+      "target": "music_type_icon_9.png",
+      "target_file": "KZKCUZ4KV3VSPZG3ZN7VHSJJF4"
+    },
+    {
+      "source": "livemusicselectionview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_1.png",
+      "target_file": "3PPCH5MKVVE5PMZIBD5NQ5H5PU"
+    },
+    {
+      "source": "livemusicselectionview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_2.png",
+      "target_file": "MKNFKEZPOCY5LERR3QV76KCMJ4"
+    },
+    {
+      "source": "livemusicselectionview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_3.png",
+      "target_file": "OV6A2WSZV7JKMP2NR2MKBP3DHQ"
+    },
+    {
+      "source": "livemusicselectionview.prefab",
+      "target": "4ewifua/music_type_ico_attribute_4.png",
+      "target_file": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA"
+    },
+    {
+      "source": "livemusicselectionview.prefab",
+      "target": "musicselection.spriteatlas",
+      "target_file": "6W3ZADFMMMGJAHUWXJV723KTV4"
+    }
+  ],
+  "unresolved_dependencies": [],
+  "summary": {
+    "ui_roots": 18,
+    "candidates": 52,
+    "bytes": 9035283,
+    "types": {
+      "png": 31,
+      "prefab": 15,
+      "spriteatlas": 6
+    },
+    "dependency_edges": 37,
+    "unresolved": 0
+  },
+  "research_only": true,
+  "auto_apply": false,
+  "records": [
+    {
+      "name": "4ewifua/music_type_ico_attribute_1.png",
+      "file": "3PPCH5MKVVE5PMZIBD5NQ5H5PU",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "4ewifua/music_type_ico_attribute_2.png",
+      "file": "MKNFKEZPOCY5LERR3QV76KCMJ4",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "4ewifua/music_type_ico_attribute_3.png",
+      "file": "OV6A2WSZV7JKMP2NR2MKBP3DHQ",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "4ewifua/music_type_ico_attribute_4.png",
+      "file": "5LTY2I2RUQ3HP3RZ4XZVS4J2EA",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_71.png",
+      "file": "BW52R3HLTMNXQ546SAP34IT7SE",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "5e6a65e80e211106ba75fa88e12d18453994f02c548b1e5c7188f92eabad8d93",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21652,
+        "nodes": [
+          {
+            "name": "CAB-b9ca31d81a002cdc2bf02b9f37d04e29",
+            "offset": 0,
+            "size": 11652,
+            "flags": 4,
+            "sha256": "100013db37fe0467929afe15d3ea8651ae27166adf11053ac2766dbe67e1bdb4",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-b9ca31d81a002cdc2bf02b9f37d04e29.resS",
+            "offset": 11652,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "22d2913992d20f39bdd8f02d16497d31ff6700840cc7518440f8d10510d3f24a",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_gray_2.png",
+      "file": "6AJMK7N4DRQM4TOJEJN42G526Y",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "259dc68f1516ef86b23d9e224030666225286c70dc673946c233f3ddf23b5b8f",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21744,
+        "nodes": [
+          {
+            "name": "CAB-3bc6c66e37dbf94f07568576b78d7bf5",
+            "offset": 0,
+            "size": 11744,
+            "flags": 4,
+            "sha256": "105d3f0fc3f51e795e4b252a3f552f24709b9c1bb7f99dc2c9f07063418ab5d3",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-3bc6c66e37dbf94f07568576b78d7bf5.resS",
+            "offset": 11744,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "702a422aaea404eeea735d1d02b7e96d31c0186539f68933b8f7aaa31f07f5e5",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_gray_3.png",
+      "file": "T7KWPU3CXMBDMZDJE2OUZ7PGYE",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "8ddc77c7ea5a6162d9f324003bfde903db545dd6afcde14f8f11b48e5d23bb5b",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21716,
+        "nodes": [
+          {
+            "name": "CAB-ad2c907c67158f5b825d4c092fe912d4",
+            "offset": 0,
+            "size": 11716,
+            "flags": 4,
+            "sha256": "4f956b4af18932c1d3f2fc228fc2184b6cc63eb48a864cab7fd8e39c75c67c23",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-ad2c907c67158f5b825d4c092fe912d4.resS",
+            "offset": 11716,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "6870615ca33d5d61df7486e3a09aa5a5497be66c5046f1e0a2767cede220c1dc",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_gray_4.png",
+      "file": "XQ2W4LO3AMG2VQRSWQ2HW2EU3I",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "f3987c0161b350d9f73fdedbeece61529dfc0e41c45b0a1df9802be5d38ded51",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21672,
+        "nodes": [
+          {
+            "name": "CAB-d448b4e3f6defabd31755cda3ed3cad6",
+            "offset": 0,
+            "size": 11672,
+            "flags": 4,
+            "sha256": "c34ca2ba8e924ac01c981ed5cc6c8059614f12334e4d7810e7117cf005d1d27c",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-d448b4e3f6defabd31755cda3ed3cad6.resS",
+            "offset": 11672,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "0b2b88b4c8e6b6225731284f31fb06b759d35e27df602eba81173522257f4c21",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_gray_5.png",
+      "file": "5OTWZ5YCUQ7F6EGFXMRPJ7MV5A",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "2d6963d9f159fbf93a03d23b54eb19d8036109f2903a42ba0b394cd58f29b571",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21672,
+        "nodes": [
+          {
+            "name": "CAB-65a14b9a656247477008bf12c803d71d",
+            "offset": 0,
+            "size": 11672,
+            "flags": 4,
+            "sha256": "3c3d94816a10e766479ee9e5e03c9287e1e2cd253af1a4bdfa40d8ebd1b6d0ad",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-65a14b9a656247477008bf12c803d71d.resS",
+            "offset": 11672,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "90f3bf4ba71c7a368222d1dc721fa447cf0a133607089ca7c969a6d2f379831d",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_gray_6.png",
+      "file": "RCTD7SPAVSD3UGA7XHWBCFDUQQ",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "ba90b061119d39cb9ce4828eafe33a2b022507c7d28eceb338ab271dd441e5d6",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21716,
+        "nodes": [
+          {
+            "name": "CAB-d0f20cc7e417c4600e61364e68c1b80b",
+            "offset": 0,
+            "size": 11716,
+            "flags": 4,
+            "sha256": "8dfe810c051ad6ff5339c8d18e1e281afbaa4ba2889df89d25bbbbd9fe03b03c",
+            "string_clues": [
+              {
+                "offset": 7743,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 7761,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-d0f20cc7e417c4600e61364e68c1b80b.resS",
+            "offset": 11716,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "2405f3b0061388f018e08332df40fd63a3d3300622ffa957847e9030af28f08a",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_gray_7.png",
+      "file": "62SLFW4NT5LRUZWDSWSHDP3RIA",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "d0d4059c0a184a46cce94b288d89751ef9d0bc083a9d0632d50ea51ebaaa1206",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21716,
+        "nodes": [
+          {
+            "name": "CAB-9e40ede1cdb40fedecb1340dc5784788",
+            "offset": 0,
+            "size": 11716,
+            "flags": 4,
+            "sha256": "644d1fef71b13c26c1eca80fb9a3146e284fe57e75162a8ce3e4067d366db518",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-9e40ede1cdb40fedecb1340dc5784788.resS",
+            "offset": 11716,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "b209c0c66971d2af655a76715683ecc6ef02f4b520a7ad95a1289e5b5e59a705",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_gray_8.png",
+      "file": "HDG42OFY6AG7LBXBSF2OIZW36A",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "d3fa7a7cd7908cb122e09cf614a2a17cc9577888c3224ce816bb94fad32fbc66",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21684,
+        "nodes": [
+          {
+            "name": "CAB-cf6ea73b560037b426095653fbc3e1ef",
+            "offset": 0,
+            "size": 11684,
+            "flags": 4,
+            "sha256": "78e3e5af4dd6a25110c28ce9a730457108014c8ee1d360abd25bffc8d08020df",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-cf6ea73b560037b426095653fbc3e1ef.resS",
+            "offset": 11684,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "917bb39f06b1031ddfa7bd90afce0b5c6e63532bf5eaffef3d455f3b84c08e37",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "cl7ng5i/music_type_icon_gray_9.png",
+      "file": "JWXBSJNF6IWHBW6FF5VNQ7AAWI",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "aa500af6314504b2edef56c71c9626dd45c2b6ca2ceb7f836ac0f7431c005e0a",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21744,
+        "nodes": [
+          {
+            "name": "CAB-590d40565607dc6470c3d7c2e2e8f3e4",
+            "offset": 0,
+            "size": 11744,
+            "flags": 4,
+            "sha256": "4be88b98895051ba146f39a553ef1179ac8e9acbbe2cde1570d9ea3e1df4c676",
+            "string_clues": [
+              {
+                "offset": 7928,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 7946,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-590d40565607dc6470c3d7c2e2e8f3e4.resS",
+            "offset": 11744,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "8584792fbc9a0d6fd54807e9dc99ebf72408ec40870011234cd4559d529402f1",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_jacket_shinyrunway.png",
+      "file": "XCVBYXF6TPLBP22N23BBYA7IYM",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "2c40fdd1911e18330df580b7c02c56d62312d7284f400abee8e2ccf95c50e158",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 5,
+        "expanded_bytes": 529940,
+        "nodes": [
+          {
+            "name": "CAB-d72a327dcf5c926c1baf727485e42dc8",
+            "offset": 0,
+            "size": 11540,
+            "flags": 4,
+            "sha256": "1548c5114b70295cadfb618ecd04f22675e193a6ca3c01c2f36181ab311ac985",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              },
+              {
+                "offset": 10628,
+                "text": "music_jacket_ShinyRunway"
+              },
+              {
+                "offset": 11076,
+                "text": "music_jacket_ShinyRunway"
+              },
+              {
+                "offset": 11300,
+                "text": "music_jacket_shinyrunway.png"
+              },
+              {
+                "offset": 11364,
+                "text": "music_jacket_shinyrunway.png"
+              },
+              {
+                "offset": 11416,
+                "text": "music_jacket_shinyrunway.png"
+              },
+              {
+                "offset": 11492,
+                "text": "music_jacket_shinyrunway.png"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-d72a327dcf5c926c1baf727485e42dc8.resS",
+            "offset": 11540,
+            "size": 518400,
+            "flags": 0,
+            "sha256": "fd1a9dd0c6840c9138230f334288591687e6d2674cd2bde63c669be7aabdd7fc",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_1.png",
+      "file": "YVXUWVESCTIZJGWZ424MX2QTXY",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "e3e79671b0a1a5f20b031f8c81973f1da73d698e01a2e3a81fcb0db35e2e4185",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21660,
+        "nodes": [
+          {
+            "name": "CAB-ba564534bfd0873faf279e4232bff17f",
+            "offset": 0,
+            "size": 11660,
+            "flags": 4,
+            "sha256": "52ba1c680ebba8d565dbca1f592f23f901562d83bd6f3f94a2fdd1e630a9a940",
+            "string_clues": [
+              {
+                "offset": 7928,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 7946,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-ba564534bfd0873faf279e4232bff17f.resS",
+            "offset": 11660,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "69f7243e5370dd007d3346f2061431f3adf19c01e723b8a450bf14a5cc75c288",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_100.png",
+      "file": "KGTOSCLRF5OOHCWDQ5WMHCPKI4",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "04dc1acba480a91c2dd403fa49cc5db29f74ebb4872fbb14c5f5a5c2af97ba91",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21620,
+        "nodes": [
+          {
+            "name": "CAB-a82abd0545db4b1e220d53c64dcb425d",
+            "offset": 0,
+            "size": 11620,
+            "flags": 4,
+            "sha256": "17ca7ea366dd0d95c36ef0f2c5db1a1f086c0e6925cba63febfa4ccc192df94b",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-a82abd0545db4b1e220d53c64dcb425d.resS",
+            "offset": 11620,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "ef67a604b646d930f4403e0ace8b52e281f9b029a22659194935c8552423418c",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_2.png",
+      "file": "FKLEAFOHU3EYGKWSSSIATCF72Q",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "9251bf3df6b6700dcccb2c8326f8d03f03220fbae88bca91ffa7a15e710aa4c0",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21692,
+        "nodes": [
+          {
+            "name": "CAB-949942fe6b3081ccad570768a62191d9",
+            "offset": 0,
+            "size": 11692,
+            "flags": 4,
+            "sha256": "889921b08bf9f3dbb5802af1f0eb4a7c0286571413dd5c1c6f0aabd02fea671d",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-949942fe6b3081ccad570768a62191d9.resS",
+            "offset": 11692,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "a30d26b198b0c28338fb0f0c3309b29d4c07e9fb894f8b36ec406a62b7e0cb6b",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_3.png",
+      "file": "KGMHO7CDEYQUOM52FD4APOICPM",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "fe0562bdcbf3e023db4a9f7169e1cab165e4dd97aba8e4e0cc21882384e5a876",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21664,
+        "nodes": [
+          {
+            "name": "CAB-91e95b8d84e535a2a37d74d17db49758",
+            "offset": 0,
+            "size": 11664,
+            "flags": 4,
+            "sha256": "63e90a2dd3537e68b0514a8771ecbf6d33351fb66b5e9cb2b5e1c63594ac72f6",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-91e95b8d84e535a2a37d74d17db49758.resS",
+            "offset": 11664,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "97b7788c7c25d43402fa2d0bf222f06034846201cde4de8cf57da79155289694",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_30.png",
+      "file": "VTNN2N755QIRVB3HVK3UWU6WWE",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "9d25cf7f9406be8015c7613c8ef26537a02e0071fb00b116c4e70f4678cb6e3e",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21632,
+        "nodes": [
+          {
+            "name": "CAB-1d064cd0e2e6d42123105f96ac2418f5",
+            "offset": 0,
+            "size": 11632,
+            "flags": 4,
+            "sha256": "e692cf7ff0ab9cf785c22a70ce0790dd9daec040b62612b2c86e83df5a81379f",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-1d064cd0e2e6d42123105f96ac2418f5.resS",
+            "offset": 11632,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "ef67a604b646d930f4403e0ace8b52e281f9b029a22659194935c8552423418c",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_4.png",
+      "file": "BBO7WPA4R6L5YLFYIOXJRKQS5Q",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "85bdb9361febda784b0fb0c84f27a287dfb0621b7124c09b1fb6a951e2587e35",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21620,
+        "nodes": [
+          {
+            "name": "CAB-d7b9ff069550bbf80d732fccd7b22481",
+            "offset": 0,
+            "size": 11620,
+            "flags": 4,
+            "sha256": "115fd8fe2a17260b5b1f02594245855f281e6e4401ef609ab5268c93df0dc55d",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-d7b9ff069550bbf80d732fccd7b22481.resS",
+            "offset": 11620,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "b506a4f92d5a91ad65eb6224d474be4fa762a66ecd9a810983f78702c35ff05b",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_5.png",
+      "file": "FZHOZL7KB2AB4NWHWDQ6UQ3AHE",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "6ccd2b99bfe5f63d640d3f541775d8f71343e62198ca01750c958e7c270d2ef4",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21620,
+        "nodes": [
+          {
+            "name": "CAB-211c8f8eba0158ce59bc19013434e591",
+            "offset": 0,
+            "size": 11620,
+            "flags": 4,
+            "sha256": "dc88a21aaad4ebb0b2f5d5c50950eb66cd68ecaed79498455ec4353a3e358013",
+            "string_clues": [
+              {
+                "offset": 9876,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 9894,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-211c8f8eba0158ce59bc19013434e591.resS",
+            "offset": 11620,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "297f82774f5a02ec6d24839c3c807ed207eb11ebf34ae326d30762b29e37aa21",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_50.png",
+      "file": "HH7JZ73R3YKHRPPAAFLHX4GXZQ",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "0cea4dd7d9f8d674f1671baa65b26f3c90ae76ee73b43610b3d492a1de83b157",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21564,
+        "nodes": [
+          {
+            "name": "CAB-f3d4c411279306fe59f1418f3e8d1f32",
+            "offset": 0,
+            "size": 11564,
+            "flags": 4,
+            "sha256": "1dc0cb62cd2ee57c9c7d6f13a77656e91d5de60d7dfc878ce03fd948f75e3009",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-f3d4c411279306fe59f1418f3e8d1f32.resS",
+            "offset": 11564,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "36d5b4a5477adad39b74bb6678ef2a0fedebbd0f70715c71b019ac59ab9284b1",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_6.png",
+      "file": "FTIOU4WVNSFPNHCOHE57Z5BE5U",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "f416a49971689e62e2321c4f3e2e580dd5eaaae8204c6daec03c115777e0b1c7",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21660,
+        "nodes": [
+          {
+            "name": "CAB-e64288f633578d5173ada1b98152590d",
+            "offset": 0,
+            "size": 11660,
+            "flags": 4,
+            "sha256": "36c9b7621f2e7e08b6d4d4f245fe07185faaade92f0cd7ae33c7ca3c06a63f81",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-e64288f633578d5173ada1b98152590d.resS",
+            "offset": 11660,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "30e5c221fe33f192dd1c0a5d3fa5fa6e8bbd8136303e376496b8e131b0fe4e2a",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_7.png",
+      "file": "27ISFRRXBZYHEHUOD6EQOA3N6I",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "711620ed91ee2453da30003e23b24171bebff738d623f614715c1254627ac8f0",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21660,
+        "nodes": [
+          {
+            "name": "CAB-f02c7fcbf0c67fe6a70dd6ed1ddc6628",
+            "offset": 0,
+            "size": 11660,
+            "flags": 4,
+            "sha256": "c3a74e2ccf85ce7dd5daa374b295caeff9d4342b9ce7381f0d034faf8de97a04",
+            "string_clues": [
+              {
+                "offset": 7928,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 7946,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-f02c7fcbf0c67fe6a70dd6ed1ddc6628.resS",
+            "offset": 11660,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "0c5fa34b356bfa4c9cfcc306d31e51df3fa7151723d6044becc734b4cc5a3b30",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_8.png",
+      "file": "GSPRYIOX42NYKPHNLD22Q45A5Q",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "b73cfff13de8002dd664ad7492e1fcf05c3c306f2bd4cdeb2352225dc5f1d12d",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21628,
+        "nodes": [
+          {
+            "name": "CAB-63aa09176367dc7faac1ad689aac8b85",
+            "offset": 0,
+            "size": 11628,
+            "flags": 4,
+            "sha256": "363ad6dddcf4487bc5969ffcb2d5fce5c8ceb4df4be30190bbf251670dea113e",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-63aa09176367dc7faac1ad689aac8b85.resS",
+            "offset": 11628,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "33623e91f082b25b3a2f86b3728a05eb87dc1735c038cc3f1af45fe84ea9c4f2",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_9.png",
+      "file": "KZKCUZ4KV3VSPZG3ZN7VHSJJF4",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "888e31e05c838adbeedb0328220dff1df2d5c16997b665c41b7258b73957867c",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21692,
+        "nodes": [
+          {
+            "name": "CAB-56930d1720fd387742f8254d33d7fdd4",
+            "offset": 0,
+            "size": 11692,
+            "flags": 4,
+            "sha256": "fb80c5343c0a33bddc918e30fd3364089400230b19c18350d25486e1adad038f",
+            "string_clues": [
+              {
+                "offset": 7928,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 7946,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-56930d1720fd387742f8254d33d7fdd4.resS",
+            "offset": 11692,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "7484e1688ab501ca0e5ebd6e0a4ec1753205fbbafe340dc07c81748ad7d2e13f",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "music_type_icon_shinyrunway.png",
+      "file": "PHAJTGIEHRVTEA5JT6OHETHWUQ",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "89780e7afd68682ce82a8d16e7be064a81768104959af5eb2af7a4f703acc6a2",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 21684,
+        "nodes": [
+          {
+            "name": "CAB-af7b4e7d6d092355afb62944e2a8bd69",
+            "offset": 0,
+            "size": 11684,
+            "flags": 4,
+            "sha256": "41a463e2867c6b7c12e4a2060aad6f34873dd7e5307d8b3b101a1a7e6b27b318",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-af7b4e7d6d092355afb62944e2a8bd69.resS",
+            "offset": 11684,
+            "size": 10000,
+            "flags": 0,
+            "sha256": "d3de5ee604723577be4e6dfd774c8dee16a994114996dc12ee96d46f8781d64d",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "pygjdwy/limitedvoiceseparate_jacket_bg.png",
+      "file": "YOBFJUZDCCDHQ6KYJHC2LDY5ZI",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "wmoezea/ico_bgmsetting.png",
+      "file": "7YPMDOYHGLQXQCAJB2ZXUYHCJI",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "66546c8753a8765844d382c4150af7c6b10cfbd691bcbd9ef2c89cfc8c9b0d4a",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 18020,
+        "nodes": [
+          {
+            "name": "CAB-677762947dc88a43e70f7e0291f238a6",
+            "offset": 0,
+            "size": 11620,
+            "flags": 4,
+            "sha256": "8cbea2f47f6e20496c5595ec1f972c1b16a12bd276336d160c5d158161f88fc8",
+            "string_clues": [
+              {
+                "offset": 5795,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 5813,
+                "text": "m_SpriteAtlas"
+              },
+              {
+                "offset": 10628,
+                "text": "ico_BGMsetting"
+              },
+              {
+                "offset": 11156,
+                "text": "ico_BGMsetting"
+              },
+              {
+                "offset": 11380,
+                "text": "wmoezea/ico_bgmsetting.png"
+              },
+              {
+                "offset": 11444,
+                "text": "wmoezea/ico_bgmsetting.png"
+              },
+              {
+                "offset": 11496,
+                "text": "wmoezea/ico_bgmsetting.png"
+              },
+              {
+                "offset": 11572,
+                "text": "wmoezea/ico_bgmsetting.png"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-677762947dc88a43e70f7e0291f238a6.resS",
+            "offset": 11620,
+            "size": 6400,
+            "flags": 0,
+            "sha256": "0b13c5875db68c80410a4b6594f45846e9097d08a38bb77e040970e775eea403",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "zpjz5oa/eff_ui_jacket_distort.png",
+      "file": "O2YHA4ROMTOQDMPD4BCNB5D46M",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "zpjz5oa/eff_ui_jacket_glow.png",
+      "file": "3GOSZ7DWSZB7XAOBUJKF2WLNZ4",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "4idokmq/livemusictypeandattributeview.prefab",
+      "file": "OIARKDLMHRPV3YWA4WXZWEDDOI",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "livemusicrewardpopupview.prefab",
+      "file": "FRTP5YMH7DX7YKEPTKTUHQZ2CM",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "livemusicselectionview.prefab",
+      "file": "T7S3VE7CWLA4JTASV2LGS2PJ54",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "musicaddtofavoritepopupview.prefab",
+      "file": "P2PP32JOVOFOFIOQH5XAAPTUXQ",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "musicinfooverlayview.prefab",
+      "file": "LIBZIBWACOIFOD5YN6YVJRBORQ",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "musicmasterdifficultyunlockedpopupview.prefab",
+      "file": "74V4NZWRQIVHTUUHSCFC54NLIE",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "musicrankingoverlayview.prefab",
+      "file": "6MP25GKKA7ZDCCIMAGZEWC6EAA",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "musicrateoverlayview.prefab",
+      "file": "Z32CIE6TSO66RW7SEJIMA7OH2A",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "musicselectiongridpopupview.prefab",
+      "file": "NGPNKOT7TJ5S6GLEZS5BBAMXPA",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "nsdo5ca/livemusicdifficultyselector.prefab",
+      "file": "G2T2HWZZY2W3PDNMJGENYAG654",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "nsdo5ca/musicbasicinfoview.prefab",
+      "file": "IEPS4HAOX7PHJJ7AFM344UD454",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "nsdo5ca/musicclearstatuslamp.prefab",
+      "file": "HCOUSMVNX7YW4DUE6RRXZRJB34",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "oqniwsi/livesettingpopupsoundtab.prefab",
+      "file": "KRTCDWUDZXS7HIGSYHXGI4757Y",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "runwaybgmsettingpopupview.prefab",
+      "file": "Q6PN7QTEIIOKPXNHBC7IUMUX6M",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "2cb74f73a91c615ab0c5524b03fd793c4c42a03f403b8fb4bbd5a5e9be097f9e",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 1,
+        "expanded_bytes": 74116,
+        "nodes": [
+          {
+            "name": "CAB-0a28894779bab59f27493a31c146217d",
+            "offset": 0,
+            "size": 74116,
+            "flags": 4,
+            "sha256": "2574ffd227b1d85f63f1383aa169f6ba879f96cde9b088a15cd292c7f91330e7",
+            "string_clues": [
+              {
+                "offset": 21191,
+                "text": "PPtr<$RunwayBgmListView>"
+              },
+              {
+                "offset": 24434,
+                "text": "PPtr<$RawImage>"
+              },
+              {
+                "offset": 24450,
+                "text": "jacketIcon"
+              },
+              {
+                "offset": 24461,
+                "text": "songTypeIcon"
+              },
+              {
+                "offset": 24499,
+                "text": "songName"
+              },
+              {
+                "offset": 46792,
+                "text": "RunwayBgmCell"
+              },
+              {
+                "offset": 52480,
+                "text": "JacketIcon"
+              },
+              {
+                "offset": 55348,
+                "text": "runwaybgmsettingpopupview.prefabC"
+              },
+              {
+                "offset": 59268,
+                "text": "runwaybgmsettingpopupview.prefab"
+              },
+              {
+                "offset": 59348,
+                "text": "runwaybgmsettingpopupview.prefab"
+              },
+              {
+                "offset": 62468,
+                "text": "RunwayBgmSettingPopupView"
+              }
+            ],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "soundview.prefab",
+      "file": "B4GTC2BHHBGZTI7KKCETNDO3ZU",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "baseatlas.spriteatlas",
+      "file": "FCWUF7JDT624JZPIXJ4C52EP2E",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "charaiconframeatlas_sq_1.spriteatlas",
+      "file": "A33QS25MR4OBIBRCNFL7FZTBHA",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "charaiconframeatlas_sq_5.spriteatlas",
+      "file": "RHSSCENFJ5TQ2SKE77ZWBY2LSY",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "musicselection.spriteatlas",
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "status": "inspected",
+      "auto_apply": false,
+      "errors": [],
+      "source": "historical_decoded_bundle_key_size_only_not_current_raw_verified",
+      "payload_sha256": "c68e288d77e2415b6c02265b166186ff20bf39525e7feb32759c17dc16e201e1",
+      "inspection": {
+        "format": 8,
+        "engine": "6000.1.16f1",
+        "flags": 579,
+        "blocks": 104,
+        "expanded_bytes": 13570316,
+        "nodes": [
+          {
+            "name": "CAB-b6fc4d4171e708976252b0fcdbd0bea1",
+            "offset": 0,
+            "size": 113212,
+            "flags": 4,
+            "sha256": "b8d61cc05b12eefa0d29bb0a9da3c4c553163dd0e00861c059d8eed7a29f8c27",
+            "string_clues": [
+              {
+                "offset": 7743,
+                "text": "PPtr<SpriteAtlas>"
+              },
+              {
+                "offset": 7761,
+                "text": "m_SpriteAtlas"
+              },
+              {
+                "offset": 10656,
+                "text": "SpriteAtlas"
+              },
+              {
+                "offset": 10777,
+                "text": "SpriteAtlasData"
+              },
+              {
+                "offset": 18424,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 19220,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 19772,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 20364,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 20964,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 22016,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 22572,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 23120,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 23796,
+                "text": "deco_cdJacketUnderline"
+              },
+              {
+                "offset": 23912,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 24436,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 24996,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 26492,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 28180,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 28740,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 29412,
+                "text": "sactx-1-1024x1024-BC7-MusicSelection-ab282d15"
+              },
+              {
+                "offset": 30224,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 30688,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 31044,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 32932,
+                "text": "img_noImage_base"
+              },
+              {
+                "offset": 33136,
+                "text": "MusicSelection_Deco_MvLine"
+              },
+              {
+                "offset": 33260,
+                "text": "img_noImage_inFrame"
+              },
+              {
+                "offset": 33448,
+                "text": "base_cdJacket"
+              },
+              {
+                "offset": 33804,
+                "text": "MusicSelection_bdg_LimitedTime"
+              },
+              {
+                "offset": 33880,
+                "text": "deco_cdJacketUnderline"
+              },
+              {
+                "offset": 43200,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 43348,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 44384,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 44868,
+                "text": "MusicSelection_Deco_MvLine"
+              },
+              {
+                "offset": 44988,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 45348,
+                "text": "base_cdJacket"
+              },
+              {
+                "offset": 45680,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 46244,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 47084,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 47672,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 48228,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 48964,
+                "text": "MusicSelection_bdg_LimitedTime"
+              },
+              {
+                "offset": 49088,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 49644,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 50156,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 51388,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 52852,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 53412,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 54192,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 54772,
+                "text": "img_noImage_inFrame"
+              },
+              {
+                "offset": 54884,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 55796,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 56324,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 57168,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 57948,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 58516,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 59308,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 59852,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 61204,
+                "text": "musicselection.spriteatlas"
+              },
+              {
+                "offset": 65792,
+                "text": "base_cdjacket.png"
+              },
+              {
+                "offset": 65836,
+                "text": "base_cdjacket.png"
+              },
+              {
+                "offset": 68776,
+                "text": "deco_cdjacketunderline.png"
+              },
+              {
+                "offset": 68828,
+                "text": "deco_cdjacketunderline.png"
+              },
+              {
+                "offset": 71576,
+                "text": "img_noimage_base.png"
+              },
+              {
+                "offset": 71620,
+                "text": "img_noimage_base.png"
+              },
+              {
+                "offset": 71664,
+                "text": "img_noimage_inframe.png"
+              },
+              {
+                "offset": 71712,
+                "text": "img_noimage_inframe.png"
+              },
+              {
+                "offset": 71760,
+                "text": "musicselection.spriteatlas"
+              },
+              {
+                "offset": 72012,
+                "text": "musicselection.spriteatlas"
+              },
+              {
+                "offset": 72728,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 73220,
+                "text": "deco_cdJacketUnderline"
+              },
+              {
+                "offset": 73444,
+                "text": "sactx-0-2048x2048-BC7-MusicSelection-ab282d15"
+              },
+              {
+                "offset": 74924,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 75888,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 77300,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 77820,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 78700,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 79628,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 81092,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 81556,
+                "text": "img_noImage_inFrame"
+              },
+              {
+                "offset": 81892,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 82644,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 83436,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 84740,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 85260,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 86724,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 87744,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 88644,
+                "text": "img_noImage_base"
+              },
+              {
+                "offset": 88752,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 89208,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 89956,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 93288,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 93860,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 94428,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 95172,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 95732,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 96300,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 97876,
+                "text": "img_noImage_base"
+              },
+              {
+                "offset": 98868,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 99332,
+                "text": "base_cdJacket"
+              },
+              {
+                "offset": 99440,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 100500,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 101556,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 102112,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 105668,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 106220,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 108572,
+                "text": "MusicSelection"
+              },
+              {
+                "offset": 110036,
+                "text": "MusicSelection"
+              }
+            ],
+            "clues_capped": false
+          },
+          {
+            "name": "CAB-b6fc4d4171e708976252b0fcdbd0bea1.resS",
+            "offset": 113212,
+            "size": 13457104,
+            "flags": 0,
+            "sha256": "d5fdf2de1406c2e45255f5da371596a679b2fa46d7f470778c935f4fea5987ea",
+            "string_clues": [],
+            "clues_capped": false
+          }
+        ],
+        "scope": "UnityFS nodes and printable byte strings only; not object references or runtime bindings"
+      }
+    },
+    {
+      "name": "pghqpga/staratlas.spriteatlas",
+      "file": "MP35YNWVRWMTKPAGY4AHWDDSTM",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    },
+    {
+      "name": "xywfyyq/ui.spriteatlas",
+      "file": "L6RHX7OEFZSJ2WWYTWMOWJUF74",
+      "status": "missing",
+      "auto_apply": false,
+      "errors": []
+    }
+  ],
+  "observations": {
+    "missing": 26,
+    "inspected": 26
+  },
+  "confirmed_ordinary_bgm_covers": 0,
+  "historical_comparison": {
+    "old_resource_version": "20006550@aJT1TA1sM/Fo2jV52cTYMHM=",
+    "current_resource_version": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+    "metadata_fields": [
+      "name",
+      "file",
+      "type",
+      "resource_type",
+      "size",
+      "checksum",
+      "seed",
+      "label_crc"
+    ],
+    "matching_entries": 26,
+    "note": "旧解包文件未验证当前原始文件SHA-256，不能替代运行时证据"
+  }
+}

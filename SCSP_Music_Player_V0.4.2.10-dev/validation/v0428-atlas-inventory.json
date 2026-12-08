@@ -1,0 +1,289 @@
+{
+  "scope": "index metadata only; names do not establish absence, UI behavior or actual image pixels",
+  "index_sha256": "788b75236734765c5b029eb926a9fc7a81477df908016558eb98104028d0cded",
+  "resource_version": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+  "atlas_count": 21,
+  "listed_members": 427,
+  "listed_addresses": 427,
+  "atlases": [
+    {
+      "name": "musicselection.spriteatlas",
+      "file": "6W3ZADFMMMGJAHUWXJV723KTV4",
+      "contents": 69,
+      "addresses": 69,
+      "member_hits": [
+        "base_cdjacket.png",
+        "img_noimage_inframe.png",
+        "img_noimage_base.png",
+        "deco_cdjacketunderline.png"
+      ],
+      "address_hits": [
+        "base_cdjacket",
+        "img_noimage_inframe",
+        "img_noimage_base",
+        "deco_cdjacketunderline"
+      ]
+    },
+    {
+      "name": "buffdebufficonatlas.spriteatlas",
+      "file": "URW2TWNWYPYP7H6G6KEDIVS644",
+      "contents": 181,
+      "addresses": 181,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_rct_0.spriteatlas",
+      "file": "CLTJVBF6QTMRWOC2OO2PMB3X7I",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_rct_1.spriteatlas",
+      "file": "KG4EOPZJFW3GCCD2VTS425KQNE",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_rct_2.spriteatlas",
+      "file": "4JBQ5TI5NG6333RXPZOEZIIMIQ",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_rct_3.spriteatlas",
+      "file": "CHUB6AMSPRHP5I6RHY6SXJJI4U",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_rct_4.spriteatlas",
+      "file": "23KNQPUIKGFR3CHGJ5NJIFPMAM",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_rct_5.spriteatlas",
+      "file": "HWUFEJ3WX2QHQ2M6WVCURLJ7LQ",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_sq_0.spriteatlas",
+      "file": "E447JXLT4K3TJKT7J2L2PBAWCA",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_sq_1.spriteatlas",
+      "file": "A33QS25MR4OBIBRCNFL7FZTBHA",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_sq_2.spriteatlas",
+      "file": "P4PRCXLJLGXVKDJG6H7RBJKU5M",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_sq_3.spriteatlas",
+      "file": "YKKIY5533SW72GPTVOLPPXX54Q",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_sq_4.spriteatlas",
+      "file": "27K5KKYFRSBUBUVKY4LQ5EAJMY",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "charaiconframeatlas_sq_5.spriteatlas",
+      "file": "RHSSCENFJ5TQ2SKE77ZWBY2LSY",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "awekeningatlas.spriteatlas",
+      "file": "TRAXJZMMNY3QUOJCJE6LLSJOBU",
+      "contents": 6,
+      "addresses": 6,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "baseatlas.spriteatlas",
+      "file": "FCWUF7JDT624JZPIXJ4C52EP2E",
+      "contents": 2,
+      "addresses": 2,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "mastertraningatlas.spriteatlas",
+      "file": "3KUIOOEKDC5HCS42NAPY5DAE6Q",
+      "contents": 14,
+      "addresses": 14,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "traningatlas.spriteatlas",
+      "file": "R367RWSX2M43UODYDEHIKDUBKU",
+      "contents": 7,
+      "addresses": 7,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "xywfyyq/ui.spriteatlas",
+      "file": "L6RHX7OEFZSJ2WWYTWMOWJUF74",
+      "contents": 59,
+      "addresses": 59,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "xywfyyq/notes.spriteatlas",
+      "file": "UVLTYI6VPAORJJKFN7QZSIJE5E",
+      "contents": 61,
+      "addresses": 61,
+      "member_hits": [],
+      "address_hits": []
+    },
+    {
+      "name": "pghqpga/staratlas.spriteatlas",
+      "file": "MP35YNWVRWMTKPAGY4AHWDDSTM",
+      "contents": 4,
+      "addresses": 4,
+      "member_hits": [],
+      "address_hits": []
+    }
+  ],
+  "prefab_name_candidates": [
+    {
+      "name": "runwaybgmsettingpopupview.prefab",
+      "file": "Q6PN7QTEIIOKPXNHBC7IUMUX6M",
+      "size": 18311,
+      "dependencies": [
+        "24oqiqq/tmp_sdf.shader",
+        "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+        "cl7ng5i/music_type_icon_gray_2.png",
+        "cl7ng5i/music_type_icon_gray_3.png",
+        "cl7ng5i/music_type_icon_gray_4.png",
+        "cl7ng5i/music_type_icon_gray_5.png",
+        "cl7ng5i/music_type_icon_gray_6.png",
+        "cl7ng5i/music_type_icon_gray_7.png",
+        "cl7ng5i/music_type_icon_gray_8.png",
+        "cl7ng5i/music_type_icon_gray_9.png",
+        "cmn_btntab_off.png",
+        "cmn_btntab_on.png",
+        "cmn_frame_listitem.png",
+        "cmn_rect_r2.png",
+        "cmn_rect_r6.png",
+        "cmn_rect_scrollbar.png",
+        "cmn_selectedcursor_s.png",
+        "cmn_shd8px_horizontal.png",
+        "mplusrounded1c-medium sdf outline m.mat",
+        "mplusrounded1c-medium sdf.asset",
+        "mplusrounded1c-medium.ttf",
+        "music_type_icon_2.png",
+        "music_type_icon_3.png",
+        "music_type_icon_4.png",
+        "music_type_icon_5.png",
+        "music_type_icon_6.png",
+        "music_type_icon_7.png",
+        "music_type_icon_8.png",
+        "music_type_icon_9.png",
+        "pat_polygon_white_376.png",
+        "remote_monoscript.bundle"
+      ]
+    }
+  ],
+  "runway_direct_dependencies": [
+    "24oqiqq/tmp_sdf.shader",
+    "24oqiqq/tmp_sdf-mobile colorfromtexcoord.shader",
+    "cl7ng5i/music_type_icon_gray_2.png",
+    "cl7ng5i/music_type_icon_gray_3.png",
+    "cl7ng5i/music_type_icon_gray_4.png",
+    "cl7ng5i/music_type_icon_gray_5.png",
+    "cl7ng5i/music_type_icon_gray_6.png",
+    "cl7ng5i/music_type_icon_gray_7.png",
+    "cl7ng5i/music_type_icon_gray_8.png",
+    "cl7ng5i/music_type_icon_gray_9.png",
+    "cmn_btntab_off.png",
+    "cmn_btntab_on.png",
+    "cmn_frame_listitem.png",
+    "cmn_rect_r2.png",
+    "cmn_rect_r6.png",
+    "cmn_rect_scrollbar.png",
+    "cmn_selectedcursor_s.png",
+    "cmn_shd8px_horizontal.png",
+    "mplusrounded1c-medium sdf outline m.mat",
+    "mplusrounded1c-medium sdf.asset",
+    "mplusrounded1c-medium.ttf",
+    "music_type_icon_2.png",
+    "music_type_icon_3.png",
+    "music_type_icon_4.png",
+    "music_type_icon_5.png",
+    "music_type_icon_6.png",
+    "music_type_icon_7.png",
+    "music_type_icon_8.png",
+    "music_type_icon_9.png",
+    "pat_polygon_white_376.png",
+    "remote_monoscript.bundle"
+  ],
+  "runway_direct_png_dependencies": [
+    "cl7ng5i/music_type_icon_gray_2.png",
+    "cl7ng5i/music_type_icon_gray_3.png",
+    "cl7ng5i/music_type_icon_gray_4.png",
+    "cl7ng5i/music_type_icon_gray_5.png",
+    "cl7ng5i/music_type_icon_gray_6.png",
+    "cl7ng5i/music_type_icon_gray_7.png",
+    "cl7ng5i/music_type_icon_gray_8.png",
+    "cl7ng5i/music_type_icon_gray_9.png",
+    "cmn_btntab_off.png",
+    "cmn_btntab_on.png",
+    "cmn_frame_listitem.png",
+    "cmn_rect_r2.png",
+    "cmn_rect_r6.png",
+    "cmn_rect_scrollbar.png",
+    "cmn_selectedcursor_s.png",
+    "cmn_shd8px_horizontal.png",
+    "music_type_icon_2.png",
+    "music_type_icon_3.png",
+    "music_type_icon_4.png",
+    "music_type_icon_5.png",
+    "music_type_icon_6.png",
+    "music_type_icon_7.png",
+    "music_type_icon_8.png",
+    "music_type_icon_9.png",
+    "pat_polygon_white_376.png"
+  ],
+  "ordinary_bgm_original_cover_confirmed": 0
+}

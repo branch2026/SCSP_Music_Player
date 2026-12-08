@@ -1,0 +1,21 @@
+...............F............................................................................
+======================================================================
+FAIL: test_literal_boundary_and_utf16 (test_bgm_relation_research.RelationTests.test_literal_boundary_and_utf16)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/scsp27/SCSP_Music_Player_V0.4.2.6.1-dev/engine/test_bgm_relation_research.py", line 26, in test_literal_boundary_and_utf16
+    self.assertEqual(sorted(h['encoding'] for h in hits),['ascii','utf-16-le'])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: ['ascii'] != ['ascii', 'utf-16-le']
+
+Second list contains 1 additional elements.
+First extra element 1:
+'utf-16-le'
+
+- ['ascii']
++ ['ascii', 'utf-16-le']
+
+----------------------------------------------------------------------
+Ran 92 tests in 11.852s
+
+FAILED (failures=1)

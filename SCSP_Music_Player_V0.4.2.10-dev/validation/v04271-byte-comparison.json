@@ -1,0 +1,41 @@
+{
+  "changed": [
+    "CURRENT_VERSION_zh-CN.md",
+    "DEVELOPMENT_HISTORY_zh-CN.md",
+    "README_简体中文.md",
+    "SOURCE_NOTES.md",
+    "VALIDATION.md",
+    "src/MainForm.cs",
+    "src/SCSPMusicPlayer.csproj",
+    "tests/test_v04241_contract.py"
+  ],
+  "removed": [],
+  "unchanged": 108,
+  "unchanged_vgmstream": 13,
+  "added": [
+    "BGM_Scenario_Research.bat",
+    "engine/bgm_scenario_gui.py",
+    "engine/bgm_scenario_research.py",
+    "engine/test_bgm_scenario_research.py",
+    "validation/bgm-scenario-20006600/bgm_mapping.json",
+    "validation/bgm-scenario-20006600/bgm_paths.csv",
+    "validation/bgm-scenario-20006600/scenario_analysis.json",
+    "validation/bgm-scenario-20006600/研究摘要.md",
+    "validation/bgm-scenario-first-attempt/bgm_mapping.json",
+    "validation/bgm-scenario-first-attempt/bgm_paths.csv",
+    "validation/bgm-scenario-first-attempt/scenario_analysis.json",
+    "validation/bgm-scenario-first-attempt/研究摘要.md",
+    "validation/check_real_scenario.py",
+    "validation/real-index-result-v04271.json",
+    "validation/v04271-first-samples.log",
+    "validation/v04271-first-static.log",
+    "validation/v04271-gui.log",
+    "validation/v04271-input-sha256.json",
+    "validation/v04271-python.log",
+    "validation/v04271-real-index.log",
+    "validation/v04271-real-samples.log",
+    "validation/v04271-replay.log",
+    "validation/v04271-static.log"
+  ],
+  "history_prefix_preserved": true
+}

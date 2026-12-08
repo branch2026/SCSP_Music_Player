@@ -1,0 +1,3 @@
+{"atlas_count": 21, "listed_members": 427, "listed_addresses": 427, "ordinary_bgm_original_cover_confirmed": 0}
+prefab name candidates: ['runwaybgmsettingpopupview.prefab']
+atlas hits: [('musicselection.spriteatlas', ['base_cdjacket.png', 'img_noimage_inframe.png', 'img_noimage_base.png', 'deco_cdjacketunderline.png'])]

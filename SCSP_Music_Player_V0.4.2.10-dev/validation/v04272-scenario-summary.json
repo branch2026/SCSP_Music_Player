@@ -1,0 +1,18 @@
+{
+  "selected": 606,
+  "counts": {
+    "chapter_parsed": 171,
+    "text_parsed": 170,
+    "deps_parsed": 99,
+    "decoded_unparsed_kind": 99,
+    "missing": 67
+  },
+  "decoded": 539,
+  "chapter_commands": 28484,
+  "audio_paths": 203,
+  "text_records": 5553,
+  "bgm_paths": 40,
+  "unique_track_paths": 36,
+  "dependency_bank_hits": 173,
+  "new_confirmed_ordinary_covers": 0
+}

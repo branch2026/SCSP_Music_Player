@@ -1,0 +1,18 @@
+.....................F........
+======================================================================
+FAIL: test_hotfix_version (test_v04241_contract.BuildFix.test_hotfix_version)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/scsp271/SCSP_Music_Player_V0.4.2.7-dev/tests/test_v04241_contract.py", line 17, in test_hotfix_version
+    self.assertEqual(e.find('.//InformationalVersion').text, '0.4.2.7-dev')
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '0.4.2.7.1-dev' != '0.4.2.7-dev'
+- 0.4.2.7.1-dev
+?        --
++ 0.4.2.7-dev
+
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.143s
+
+FAILED (failures=1)

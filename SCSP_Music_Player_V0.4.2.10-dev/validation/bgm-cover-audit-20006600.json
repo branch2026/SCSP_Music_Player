@@ -1,0 +1,143 @@
+{
+  "game_version": "2.20.0",
+  "resource_version": "20006600@cvylmmLAvxVozqD8Vb6jQWo=",
+  "index_entries": 195513,
+  "historical_banks": 71,
+  "historical_tracks": 237,
+  "old_candidate_count": 28,
+  "bank_name_image_hits": [],
+  "bank_or_track_image_hits": [],
+  "rejected_numeric_collisions": [
+    {
+      "entry_id": "root/assetbundles/music_jacket_100.png",
+      "field": "name",
+      "value": "music_jacket_100.png",
+      "matched": "100",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_101.png",
+      "field": "name",
+      "value": "music_jacket_101.png",
+      "matched": "101",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_102.png",
+      "field": "name",
+      "value": "music_jacket_102.png",
+      "matched": "102",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_105.png",
+      "field": "name",
+      "value": "music_jacket_105.png",
+      "matched": "105",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_107.png",
+      "field": "name",
+      "value": "music_jacket_107.png",
+      "matched": "107",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_108.png",
+      "field": "name",
+      "value": "music_jacket_108.png",
+      "matched": "108",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_119.png",
+      "field": "name",
+      "value": "music_jacket_119.png",
+      "matched": "119",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_123.png",
+      "field": "name",
+      "value": "music_jacket_123.png",
+      "matched": "123",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_124.png",
+      "field": "name",
+      "value": "music_jacket_124.png",
+      "matched": "124",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_127.png",
+      "field": "name",
+      "value": "music_jacket_127.png",
+      "matched": "127",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_128.png",
+      "field": "name",
+      "value": "music_jacket_128.png",
+      "matched": "128",
+      "reason": "numeric track label is not a song ID relation"
+    },
+    {
+      "entry_id": "root/assetbundles/music_jacket_131.png",
+      "field": "name",
+      "value": "music_jacket_131.png",
+      "matched": "131",
+      "reason": "numeric track label is not a song ID relation"
+    }
+  ],
+  "ui_image_candidates": [
+    {
+      "id": "root/assetbundles/music_jacket_shinyrunway.png",
+      "name": "music_jacket_shinyrunway.png",
+      "file": "XCVBYXF6TPLBP22N23BBYA7IYM",
+      "size": 206514
+    }
+  ],
+  "master_exact_hits": {
+    "RunwayBgms": [
+      {
+        "field": "CueSheet",
+        "value": "bgm_ShinyRunway2025",
+        "offset": 2808948,
+        "id": 1
+      }
+    ]
+  },
+  "master_exact_fields": [
+    [
+      "RunwayBgms",
+      "CueSheet"
+    ]
+  ],
+  "title_background_context": [],
+  "localize_bgm_tables": {
+    "mlLiveSetting_SoundBGM": 1,
+    "mlRunway_BgmName": 93,
+    "mlRunway_BgmSettingPopup": 1
+  },
+  "runway_records": 93,
+  "master_runway_identity_matches": 93,
+  "theme_master_rows": [
+    {
+      "Id": 1,
+      "MstRunwayStageId": 899,
+      "MstSongId": 0,
+      "CueSheet": "bgm_ShinyRunway2025",
+      "Order": 1,
+      "IsDefault": 1
+    }
+  ],
+  "theme_cover_candidate": "music_jacket_shinyrunway.png",
+  "theme_cover_file": "XCVBYXF6TPLBP22N23BBYA7IYM",
+  "conclusion": "Only same-version index/mapping evidence; title backgrounds, UI icons and name hits are not verified covers. No ordinary BGM cover assignment.",
+  "scope": "offline metadata only; no new game bundle or audio decoded",
+  "index_sha256": "788b75236734765c5b029eb926a9fc7a81477df908016558eb98104028d0cded"
+}

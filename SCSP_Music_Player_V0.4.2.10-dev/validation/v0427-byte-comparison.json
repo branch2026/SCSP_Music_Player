@@ -1,0 +1,53 @@
+{
+  "baseline": "SCSP_Music_Player_V0.4.2.6.1-dev.zip",
+  "baseline_sha256": "bf82ee7e8d69cbec446a04a8aeb8f976c9a62d23b757bba54fe9d7197f300ce4",
+  "unchanged_critical": [
+    "src/PublicBgmCover.cs",
+    "src/NativeCovers.cs",
+    "src/Audio.cs",
+    "src/DownloadForm.cs",
+    "src/Library.cs",
+    "src/IndexEngine.cs",
+    "src/SongGrid.cs",
+    "src/SongGridLayout.cs",
+    "src/SmoothScroll.cs",
+    "src/PlaybackEndPolicy.cs",
+    "src/PlayerSettings.cs",
+    "engine/music_index.py",
+    "engine/music_extensions.py",
+    "engine/download_transport.py",
+    "engine/target_download.py",
+    "engine/scsp_download.py",
+    "engine/decode_bank.py",
+    "engine/bgm_observations.json",
+    "Build_and_Start.bat",
+    "Start.bat"
+  ],
+  "decoder_files_unchanged": [
+    "tools/vgmstream/COPYING",
+    "tools/vgmstream/README.md",
+    "tools/vgmstream/USAGE.md",
+    "tools/vgmstream/avcodec-vgmstream-63.dll",
+    "tools/vgmstream/avformat-vgmstream-63.dll",
+    "tools/vgmstream/avutil-vgmstream-61.dll",
+    "tools/vgmstream/libcelt-0061.dll",
+    "tools/vgmstream/libcelt-0110.dll",
+    "tools/vgmstream/libmpg123-0.dll",
+    "tools/vgmstream/libspeex-1.dll",
+    "tools/vgmstream/libvorbis.dll",
+    "tools/vgmstream/swresample-vgmstream-7.dll",
+    "tools/vgmstream/vgmstream-cli.exe"
+  ],
+  "mainform_change": "window title only",
+  "scope": "byte comparison before documentation updates",
+  "changed_before_docs": [
+    ".gitignore",
+    "engine/bgm_enhanced_gui.py",
+    "engine/bgm_research_gui.py",
+    "src/MainForm.cs",
+    "src/SCSPMusicPlayer.csproj",
+    "tests/test_v038_contract.py",
+    "tests/test_v04241_contract.py"
+  ],
+  "removed": []
+}
