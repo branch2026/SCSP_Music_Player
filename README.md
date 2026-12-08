@@ -36,7 +36,7 @@ SCSP Music Player 是一款面向《アイドルマスター シャイニーカ�
 | 运行环境 | .NET 9 Desktop Runtime x64（当前为框架依赖发布方式） |
 | Python | Python 3，确保 CMD 中可以执行 `python --version`；已有 Python 3.14 环境的测试记录 |
 | 游戏资源 | SCSP DMM版已下载的本地游戏数据，或通过定向下载获取的独立资源目录 |
-| 资源索引 |可使用 [SCSP Resource Indexer](https://github.com/branch2026/SCSP_Resource_Indexer) 获取资源索引 JSON，或使用 [SCSP-Resource-Downloader](https://github.com/patchouliwxy/SCSP-Resource-Downloader) 内置的 `official-current-index.json` |
+| 资源索引 |可使用 [SCSP Resource Indexer](https://github.com/branch2026/SCSP_Resource_Indexer) 获取资源索引 `scsp-index.json` ，或使用 [SCSP-Resource-Downloader](https://github.com/patchouliwxy/SCSP-Resource-Downloader) 内置的 `official-current-index.json` |
 | 歌曲名称表 | 与索引版本一致的 `song-names.json`（用于显示官方曲名），可使用 [SCSP Master Data Extractor](https://github.com/branch2026/SCSP_Master_Data_Extractor) 获取，或使用 [SCSP-Resource-Downloader](https://github.com/patchouliwxy/SCSP-Resource-Downloader) 内置的 `song-names.json` |
 | 音频解码器 | 已内置 [vgmstream r2168 Windows x64](https://github.com/vgmstream/vgmstream/releases/tag/r2168) 及其配套文件 |
 
@@ -54,7 +54,7 @@ SCSP Music Player 是一款面向《アイドルマスター シャイニーカ�
 
 ```text
 资源数据目录/
-├── official-current-index.json
+├── scsp-index.json
 └── song-names.json
 ```
 
@@ -84,7 +84,7 @@ app\SCSPMusicPlayer.exe
 
 1. 确认「资源目录」指向包含 `D` 子目录的游戏数据目录，或点击「独立资源目录…」选择已下载资源的根目录。两者可合并读取，也可仅使用独立资源目录。
 2. 勾选「提取封面」。
-3. 点击「导入资源索引」，选择 [SCSP Resource Indexer](https://github.com/branch2026/SCSP_Resource_Indexer) 获取的资源索引 JSON，或使用 [SCSP-Resource-Downloader](https://github.com/patchouliwxy/SCSP-Resource-Downloader) 内置的 `official-current-index.json`
+3. 点击「导入资源索引」，选择 [SCSP Resource Indexer](https://github.com/branch2026/SCSP_Resource_Indexer) 获取的资源索引 `scsp-index.json` ，或使用 [SCSP-Resource-Downloader](https://github.com/patchouliwxy/SCSP-Resource-Downloader) 内置的 `official-current-index.json`
 4. 程序会优先使用已设置的歌曲名称表，未设置有效路径时尝试读取索引同目录的 `song-names.json`，也可通过「歌曲名称表…」手动选择，匹配本地音频与封面资源。
 5. 程序优先使用内置解码器。启动时内置 `vgmstream-cli.exe` 缺失才显示「解码器…」按钮，可手动选择解码器。
 6. 导入完成后，选择歌曲并播放。
