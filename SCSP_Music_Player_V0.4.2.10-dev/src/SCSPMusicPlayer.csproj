@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>SCSPMusicPlayer</AssemblyName>
+    <Version>0.4.2.10</Version>
+    <InformationalVersion>0.4.2.10-dev</InformationalVersion>
+  </PropertyGroup>
+  <ItemGroup><PackageReference Include="NAudio" Version="2.2.1" /><PackageReference Include="AssetsTools.NET" Version="3.0.5" /><PackageReference Include="AssetsTools.NET.Texture" Version="3.0.2" /></ItemGroup>
+  <ItemGroup><None Include="..\engine\bgm_observations.json" Link="engine\bgm_observations.json" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup><None Include="..\engine\*.py" Link="engine\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
+  <ItemGroup><None Include="..\tools\vgmstream\*" Link="tools\vgmstream\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" /></ItemGroup>
+</Project>

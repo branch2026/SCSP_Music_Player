@@ -1,0 +1,3567 @@
+{
+  "schema": 1,
+  "game_version": "2.20.0",
+  "resource_version": "20006550@aJT1TA1sM/Fo2jV52cTYMHM=",
+  "source": "User-provided BGM_research.json; historical vgmstream metadata, not runtime verification",
+  "banks": [
+    {
+      "code": "bgm_adv",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv.acb",
+          "name": "bgm_adv.acb",
+          "type": "acb",
+          "file": "ETW2PDWXJOI6ISAPNJVC5DWSUU",
+          "size": 152352,
+          "checksum": 10799102381942648163,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 4268550023919104248
+        },
+        {
+          "id": "root/raw/bgm_adv.awb",
+          "name": "bgm_adv.awb",
+          "type": "awb",
+          "file": "3MGDLWFSIC25L7IEA4GOJEV5BU",
+          "size": 33262010,
+          "checksum": 6755753699506090781,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 16509118935413401074
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv.acb",
+          "subsong": 1,
+          "name": "bgm_babelc_end",
+          "sample_rate": 48000,
+          "samples": 416092,
+          "total": 1
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 1,
+          "name": "bgm_adv_feel_breathe",
+          "sample_rate": 48000,
+          "samples": 4612895,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 2,
+          "name": "bgm_adv_feel_comical",
+          "sample_rate": 48000,
+          "samples": 1426286,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 3,
+          "name": "bgm_adv_feel_concentration",
+          "sample_rate": 48000,
+          "samples": 3274105,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 4,
+          "name": "bgm_adv_feel_distress",
+          "sample_rate": 48000,
+          "samples": 2317607,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 5,
+          "name": "bgm_adv_feel_funny",
+          "sample_rate": 48000,
+          "samples": 2562207,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 6,
+          "name": "bgm_adv_feel_joke",
+          "sample_rate": 48000,
+          "samples": 2454545,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 7,
+          "name": "bgm_adv_feel_relief; bgm_adv_feel_relief_alternate",
+          "sample_rate": 48000,
+          "samples": 5158369,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 8,
+          "name": "bgm_adv_feel_serious",
+          "sample_rate": 48000,
+          "samples": 2764800,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 9,
+          "name": "bgm_adv_feel_thinking",
+          "sample_rate": 48000,
+          "samples": 3072000,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 10,
+          "name": "bgm_adv_feel_twilight",
+          "sample_rate": 48000,
+          "samples": 4001684,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 11,
+          "name": "bgm_adv_feel_serious_very",
+          "sample_rate": 48000,
+          "samples": 2804870,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 12,
+          "name": "bgm_adv_feel_worry",
+          "sample_rate": 48000,
+          "samples": 3796360,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 13,
+          "name": "bgm_adv_place_city_day",
+          "sample_rate": 48000,
+          "samples": 4716850,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 14,
+          "name": "bgm_adv_place_lessonroom_day",
+          "sample_rate": 48000,
+          "samples": 6422190,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 15,
+          "name": "bgm_adv_place_office_day",
+          "sample_rate": 48000,
+          "samples": 4266667,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 16,
+          "name": "bgm_adv_place_office_night",
+          "sample_rate": 48000,
+          "samples": 4096000,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 17,
+          "name": "bgm_adv_place_park_day",
+          "sample_rate": 48000,
+          "samples": 4742847,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 18,
+          "name": "bgm_adv_place_park_night",
+          "sample_rate": 48000,
+          "samples": 5184000,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 19,
+          "name": "bgm_adv_place_stage_cyberpunk",
+          "sample_rate": 48000,
+          "samples": 1056000,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 20,
+          "name": "bgm_adv_place_stage_cyberpunk_StageReverb",
+          "sample_rate": 48000,
+          "samples": 1056000,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 21,
+          "name": "bgm_adv_place_stage_dance",
+          "sample_rate": 48000,
+          "samples": 1843200,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 22,
+          "name": "bgm_adv_place_stage_dance_StageReverb",
+          "sample_rate": 48000,
+          "samples": 1843200,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 23,
+          "name": "bgm_adv_place_urban_day",
+          "sample_rate": 48000,
+          "samples": 3637895,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 24,
+          "name": "bgm_adv_usual_active",
+          "sample_rate": 48000,
+          "samples": 5269091,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 25,
+          "name": "bgm_adv_usual_calm",
+          "sample_rate": 48000,
+          "samples": 3806609,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 26,
+          "name": "bgm_adv_usual_light",
+          "sample_rate": 48000,
+          "samples": 3689412,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 27,
+          "name": "bgm_adv_usual_mild",
+          "sample_rate": 48000,
+          "samples": 3903761,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 28,
+          "name": "bgm_adv_specific_gothic_outro",
+          "sample_rate": 48000,
+          "samples": 696000,
+          "total": 29
+        },
+        {
+          "source": "bgm_adv.awb",
+          "subsong": 29,
+          "name": "bgm_adv_place_audition",
+          "sample_rate": 48000,
+          "samples": 5266286,
+          "total": 29
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_2024",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_2024.acb",
+          "name": "bgm_adv_2024.acb",
+          "type": "acb",
+          "file": "K2ZEEQZKHRHXFOM37WESW5T4DY",
+          "size": 9664,
+          "checksum": 12623072543584811946,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 7314337552525148507
+        },
+        {
+          "id": "root/raw/bgm_adv_2024.awb",
+          "name": "bgm_adv_2024.awb",
+          "type": "awb",
+          "file": "IZNYL2K7SAFT76OHAKHM5VLJCE",
+          "size": 36210319,
+          "checksum": 4519551615173014498,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 13520224798463792209
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 1,
+          "name": "bgm_adv_musicbox_HnoKoe_fast",
+          "sample_rate": 48000,
+          "samples": 6123895,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 2,
+          "name": "bgm_adv_musicbox_HnoKoe_mid",
+          "sample_rate": 48000,
+          "samples": 6590477,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 3,
+          "name": "bgm_adv_musicbox_HnoKoe_slow",
+          "sample_rate": 48000,
+          "samples": 7134022,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 4,
+          "name": "bgm_adv_neutral_EmoBallad",
+          "sample_rate": 48000,
+          "samples": 9156144,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 5,
+          "name": "bgm_adv_neutral_analog",
+          "sample_rate": 48000,
+          "samples": 4404992,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 6,
+          "name": "bgm_adv_neutral_analog_alt",
+          "sample_rate": 48000,
+          "samples": 4404992,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 7,
+          "name": "bgm_adv_neutral_botanical",
+          "sample_rate": 48000,
+          "samples": 9359976,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 8,
+          "name": "bgm_adv_neutral_climax",
+          "sample_rate": 48000,
+          "samples": 13438976,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 9,
+          "name": "bgm_adv_neutral_climax_AddIntro",
+          "sample_rate": 48000,
+          "samples": 14936857,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 10,
+          "name": "bgm_adv_neutral_epiano",
+          "sample_rate": 48000,
+          "samples": 6319194,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 11,
+          "name": "bgm_adv_neutral_epiano_NoDrum",
+          "sample_rate": 48000,
+          "samples": 6486400,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 12,
+          "name": "bgm_adv_neutral_epiano_alt",
+          "sample_rate": 48000,
+          "samples": 6319194,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 13,
+          "name": "bgm_adv_neutral_thirst",
+          "sample_rate": 48000,
+          "samples": 4201026,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 14,
+          "name": "bgm_adv_neutral_warm",
+          "sample_rate": 48000,
+          "samples": 5348864,
+          "total": 15
+        },
+        {
+          "source": "bgm_adv_2024.awb",
+          "subsong": 15,
+          "name": "bgm_adv_stream_casual",
+          "sample_rate": 48000,
+          "samples": 4430495,
+          "total": 15
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_2025",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_2025.acb",
+          "name": "bgm_adv_2025.acb",
+          "type": "acb",
+          "file": "MGH3AZQHUDINUGNHUQ2PHKW4XQ",
+          "size": 8704,
+          "checksum": 7859393753837856957,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 1336398971478552107
+        },
+        {
+          "id": "root/raw/bgm_adv_2025.awb",
+          "name": "bgm_adv_2025.awb",
+          "type": "awb",
+          "file": "7VUE5M6OA7CZYEILSNBJAHLWOE",
+          "size": 18796765,
+          "checksum": 5994520326538566052,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 14747903785284041505
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 1,
+          "name": "bgm_adv_neutral_circle",
+          "sample_rate": 48000,
+          "samples": 5760000,
+          "total": 9
+        },
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 2,
+          "name": "bgm_adv_neutral_daily",
+          "sample_rate": 48000,
+          "samples": 9102223,
+          "total": 9
+        },
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 3,
+          "name": "bgm_adv_neutral_easyplay",
+          "sample_rate": 48000,
+          "samples": 6520576,
+          "total": 9
+        },
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 4,
+          "name": "bgm_adv_neutral_memory",
+          "sample_rate": 48000,
+          "samples": 2887560,
+          "total": 9
+        },
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 5,
+          "name": "bgm_adv_neutral_relax",
+          "sample_rate": 48000,
+          "samples": 4286512,
+          "total": 9
+        },
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 6,
+          "name": "bgm_adv_neutral_routine",
+          "sample_rate": 48000,
+          "samples": 9102223,
+          "total": 9
+        },
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 7,
+          "name": "bgm_adv_neutral_spring",
+          "sample_rate": 48000,
+          "samples": 6702546,
+          "total": 9
+        },
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 8,
+          "name": "bgm_adv_neutral_stillness",
+          "sample_rate": 48000,
+          "samples": 6912000,
+          "total": 9
+        },
+        {
+          "source": "bgm_adv_2025.awb",
+          "subsong": 9,
+          "name": "bgm_adv_neutral_togather",
+          "sample_rate": 48000,
+          "samples": 5120000,
+          "total": 9
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_202509",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_202509.acb",
+          "name": "bgm_adv_202509.acb",
+          "type": "acb",
+          "file": "7ONDNOYWVJBVSNIOUEWECMRIGY",
+          "size": 7584,
+          "checksum": 8531349531241539032,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 7381019867145956305
+        },
+        {
+          "id": "root/raw/bgm_adv_202509.awb",
+          "name": "bgm_adv_202509.awb",
+          "type": "awb",
+          "file": "DLTZNPZ3Y3SGMAMG2JZV5L3FKA",
+          "size": 2233446,
+          "checksum": 7048961654734862814,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 13280664381475438299
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_202509.awb",
+          "subsong": 1,
+          "name": "bgm_adv_neutral_spring_volume_up",
+          "sample_rate": 48000,
+          "samples": 6702546,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_202510",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_202510.acb",
+          "name": "bgm_adv_202510.acb",
+          "type": "acb",
+          "file": "THM5E32LCGKSRCIL7BRXXLNCX4",
+          "size": 7744,
+          "checksum": 8896995859808071951,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11110080242277108960
+        },
+        {
+          "id": "root/raw/bgm_adv_202510.awb",
+          "name": "bgm_adv_202510.awb",
+          "type": "awb",
+          "file": "NIZPOIFUMZMF7ZIKK4GRP4QFI4",
+          "size": 2554611,
+          "checksum": 7051924968772351389,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 4903906039919811050
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_202510.awb",
+          "subsong": 1,
+          "name": "bgm_adv_bossa_cafe",
+          "sample_rate": 48000,
+          "samples": 5141888,
+          "total": 2
+        },
+        {
+          "source": "bgm_adv_202510.awb",
+          "subsong": 2,
+          "name": "bgm_adv_chill_radio",
+          "sample_rate": 48000,
+          "samples": 2522368,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_202512",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_202512.acb",
+          "name": "bgm_adv_202512.acb",
+          "type": "acb",
+          "file": "O5WIHJBRSSL4CEOF2U735BUUBU",
+          "size": 7584,
+          "checksum": 16149504133533864651,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 8375074679152873984
+        },
+        {
+          "id": "root/raw/bgm_adv_202512.awb",
+          "name": "bgm_adv_202512.awb",
+          "type": "awb",
+          "file": "5QH6SUN7FX6R3UBS5AAQJQ4L54",
+          "size": 1919897,
+          "checksum": 3594990300293316527,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 12257388192366708490
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_202512.awb",
+          "subsong": 1,
+          "name": "bgm_adv_neutral_circle_volume_up",
+          "sample_rate": 48000,
+          "samples": 5760000,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_202601",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_202601.acb",
+          "name": "bgm_adv_202601.acb",
+          "type": "acb",
+          "file": "YVS4EHVJQYZMJBTDL6HBFUZUNQ",
+          "size": 7872,
+          "checksum": 10341466070926024628,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 1407814965572417635
+        },
+        {
+          "id": "root/raw/bgm_adv_202601.awb",
+          "name": "bgm_adv_202601.awb",
+          "type": "awb",
+          "file": "KB2ODPLQ5RUHJV2ZKSX5L2XWJY",
+          "size": 2730124,
+          "checksum": 17267066690471954220,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 14819468214513134953
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_202601.awb",
+          "subsong": 1,
+          "name": "bgm_adv_oldies_3",
+          "sample_rate": 48000,
+          "samples": 2427632,
+          "total": 3
+        },
+        {
+          "source": "bgm_adv_202601.awb",
+          "subsong": 2,
+          "name": "bgm_adv_oldies_ama",
+          "sample_rate": 48000,
+          "samples": 2710589,
+          "total": 3
+        },
+        {
+          "source": "bgm_adv_202601.awb",
+          "subsong": 3,
+          "name": "bgm_adv_oldies_pro",
+          "sample_rate": 48000,
+          "samples": 3043019,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_202601_2",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_202601_2.acb",
+          "name": "bgm_adv_202601_2.acb",
+          "type": "acb",
+          "file": "6LW4YCOVFPCITC3AUDQQMTZS3I",
+          "size": 7584,
+          "checksum": 6167866040426024518,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 185802135665019664
+        },
+        {
+          "id": "root/raw/bgm_adv_202601_2.awb",
+          "name": "bgm_adv_202601_2.awb",
+          "type": "awb",
+          "file": "YQPKCNQ46SGX7V62WSEDFPN2IU",
+          "size": 2173692,
+          "checksum": 18396889797844020862,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 15903575451352817178
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_202601_2.awb",
+          "subsong": 1,
+          "name": "bgm_adv_neutral_easyplay_volume_up",
+          "sample_rate": 48000,
+          "samples": 6520576,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_202603",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_202603.acb",
+          "name": "bgm_adv_202603.acb",
+          "type": "acb",
+          "file": "65ZEM6ERWTE5LRWVLO6D5L7SOY",
+          "size": 7744,
+          "checksum": 1502071146580155720,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 18274834681187395203
+        },
+        {
+          "id": "root/raw/bgm_adv_202603.awb",
+          "name": "bgm_adv_202603.awb",
+          "type": "awb",
+          "file": "WGZBVCTIK4WANGWOB5YP4YA4JU",
+          "size": 1782554,
+          "checksum": 1077300601340732142,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 2575358336349942665
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_202603.awb",
+          "subsong": 1,
+          "name": "bgm_adv_neutral_warm_volume_up",
+          "sample_rate": 48000,
+          "samples": 5348535,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s01_01020000_06",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s01_01020000_06.acb",
+          "name": "bgm_adv_s01_01020000_06.acb",
+          "type": "acb",
+          "file": "55QKB3G7PMGV4IYTC2YL4DTNPM",
+          "size": 1971104,
+          "checksum": 4788415583043963636,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 2332207735892495578
+        },
+        {
+          "id": "root/raw/bgm_adv_s01_01020000_06.awb",
+          "name": "bgm_adv_s01_01020000_06.awb",
+          "type": "awb",
+          "file": "UA35CIXE3VYSVH2AWIHY4TTCDA",
+          "size": 1853028,
+          "checksum": 17946806180070728084,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 18337928732785318352
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s01_01020000_06.acb",
+          "subsong": 1,
+          "name": "011_Wcango_adv",
+          "sample_rate": 48000,
+          "samples": 5896320,
+          "total": 1
+        },
+        {
+          "source": "bgm_adv_s01_01020000_06.awb",
+          "subsong": 1,
+          "name": null,
+          "sample_rate": 48000,
+          "samples": 5557248,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s01_05020000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s01_05020000.acb",
+          "name": "bgm_adv_s01_05020000.acb",
+          "type": "acb",
+          "file": "XFZUW3IXPYVDDO6TCQPMXQL5NQ",
+          "size": 491616,
+          "checksum": 1668203044815945438,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 1604714614372818650
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s01_05020000.acb",
+          "subsong": 1,
+          "name": "bgm_adv_HideAt_lessonroom_1",
+          "sample_rate": 48000,
+          "samples": 899589,
+          "total": 2
+        },
+        {
+          "source": "bgm_adv_s01_05020000.acb",
+          "subsong": 2,
+          "name": "bgm_adv_HideAt_lessonroom_2",
+          "sample_rate": 48000,
+          "samples": 554155,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s01_07010000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s01_07010000.acb",
+          "name": "bgm_adv_s01_07010000.acb",
+          "type": "acb",
+          "file": "VKWNUIQC6B3DCMCCSXPTY55TGY",
+          "size": 8352,
+          "checksum": 4078480782311353053,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 16875892304367024315
+        },
+        {
+          "id": "root/raw/bgm_adv_s01_07010000.awb",
+          "name": "bgm_adv_s01_07010000.awb",
+          "type": "awb",
+          "file": "L2PE6EGY6VARDU5JLFU6RTK2O4",
+          "size": 5525045,
+          "checksum": 15718825718035905211,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 3752612505866218929
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s01_07010000.awb",
+          "subsong": 1,
+          "name": "bgm_adv_sp_homesweet_duo",
+          "sample_rate": 48000,
+          "samples": 4644000,
+          "total": 4
+        },
+        {
+          "source": "bgm_adv_s01_07010000.awb",
+          "subsong": 2,
+          "name": "bgm_adv_sp_homesweet_solo",
+          "sample_rate": 48000,
+          "samples": 4320000,
+          "total": 4
+        },
+        {
+          "source": "bgm_adv_s01_07010000.awb",
+          "subsong": 3,
+          "name": "bgm_adv_sp_mendelssohn",
+          "sample_rate": 48000,
+          "samples": 6838530,
+          "total": 4
+        },
+        {
+          "source": "bgm_adv_s01_07010000.awb",
+          "subsong": 4,
+          "name": "bgm_adv_sp_idolsong_friendship",
+          "sample_rate": 48000,
+          "samples": 763264,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s01_08030000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s01_08030000.acb",
+          "name": "bgm_adv_s01_08030000.acb",
+          "type": "acb",
+          "file": "YVX7DP6YDB6U63WJVPRIL4ZX7Q",
+          "size": 2944320,
+          "checksum": 16489878599696894561,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 7164109905722962756
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s01_08030000.acb",
+          "subsong": 1,
+          "name": "bgm_MeiMei_inst",
+          "sample_rate": 48000,
+          "samples": 6730742,
+          "total": 2
+        },
+        {
+          "source": "bgm_adv_s01_08030000.acb",
+          "subsong": 2,
+          "name": "bgm_Aprior_billboard",
+          "sample_rate": 48000,
+          "samples": 2080611,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s02_02280000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s02_02280000.acb",
+          "name": "bgm_adv_s02_02280000.acb",
+          "type": "acb",
+          "file": "Z6Q3VBMT53JWASFW6QNTIBA6ZU",
+          "size": 1781280,
+          "checksum": 8337997173949121432,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 8882020888383141352
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s02_02280000.acb",
+          "subsong": 1,
+          "name": "bgm_adv_Aprior_lessonroom",
+          "sample_rate": 48000,
+          "samples": 5325765,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s10_30900400",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s10_30900400.acb",
+          "name": "bgm_adv_s10_30900400.acb",
+          "type": "acb",
+          "file": "G52OWSHGAGQJA2UVMENTGKZOSM",
+          "size": 1181088,
+          "checksum": 18042236657678239410,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11311240413352616788
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s10_30900400.acb",
+          "subsong": 1,
+          "name": "bgm_sentai_tv",
+          "sample_rate": 48000,
+          "samples": 3527355,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s20_31100600",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s20_31100600.acb",
+          "name": "bgm_adv_s20_31100600.acb",
+          "type": "acb",
+          "file": "25D4GAY7OF4T4LMALCQDM4GX6I",
+          "size": 7584,
+          "checksum": 10640085560898923147,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 7308524003895102292
+        },
+        {
+          "id": "root/raw/bgm_adv_s20_31100600.awb",
+          "name": "bgm_adv_s20_31100600.awb",
+          "type": "awb",
+          "file": "RDOY2TJ27XBL2EGWLNOK3ZHOVI",
+          "size": 646229,
+          "checksum": 16315271997252442376,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 13496677070826511966
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s20_31100600.awb",
+          "subsong": 1,
+          "name": "bgm_adv_band_fes_loop",
+          "sample_rate": 48000,
+          "samples": 1933427,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s20_32000500",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s20_32000500.acb",
+          "name": "bgm_adv_s20_32000500.acb",
+          "type": "acb",
+          "file": "KIHEL6UZAI4TFPQWXXLABZT2Q4",
+          "size": 2287392,
+          "checksum": 1098341270711011052,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 13541233846233182896
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s20_32000500.acb",
+          "subsong": 1,
+          "name": "bgm_Future_loop",
+          "sample_rate": 48000,
+          "samples": 6850688,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s41_14000000_01",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s41_14000000_01.acb",
+          "name": "bgm_adv_s41_14000000_01.acb",
+          "type": "acb",
+          "file": "5WJR23KHHUNQM7TUJP7P43PVFY",
+          "size": 7808,
+          "checksum": 16144953673118851803,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 5176466386648583630
+        },
+        {
+          "id": "root/raw/bgm_adv_s41_14000000_01.awb",
+          "name": "bgm_adv_s41_14000000_01.awb",
+          "type": "awb",
+          "file": "IIB6KCX33VWX266KWOSDWTQSSQ",
+          "size": 801384,
+          "checksum": 10197576261328312409,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11094128754990192836
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s41_14000000_01.awb",
+          "subsong": 1,
+          "name": "008_Alstro_bgm_live_tv",
+          "sample_rate": 48000,
+          "samples": 2400000,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01010200",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01010200.acb",
+          "name": "bgm_adv_s42_01010200.acb",
+          "type": "acb",
+          "file": "INTFCUFB3ZIVPVBASFKG2CFN7E",
+          "size": 1529376,
+          "checksum": 17629944955111348877,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 10117648682651226910
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01010200.acb",
+          "subsong": 1,
+          "name": "bgm_adv_Shower",
+          "sample_rate": 48000,
+          "samples": 4570939,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01020300",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01020300.acb",
+          "name": "bgm_adv_s42_01020300.acb",
+          "type": "acb",
+          "file": "4ZQV2GMHJJM6DN3EZEFFEPDAG4",
+          "size": 585280,
+          "checksum": 10398230942425668162,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 5024837454390190024
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01020300.acb",
+          "subsong": 1,
+          "name": "bgm_QueenP_outro",
+          "sample_rate": 48000,
+          "samples": 1737344,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01040200",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01040200.acb",
+          "name": "bgm_adv_s42_01040200.acb",
+          "type": "acb",
+          "file": "JR455C7QIJ7HF63DNHNSC2NXAM",
+          "size": 1931392,
+          "checksum": 1664696079879482683,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11406446907614626672
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01040200.acb",
+          "subsong": 1,
+          "name": "bgm_adv_Alstro_outro_tv",
+          "sample_rate": 48000,
+          "samples": 507377,
+          "total": 3
+        },
+        {
+          "source": "bgm_adv_s42_01040200.acb",
+          "subsong": 2,
+          "name": "bgm_adv_Mellow_smartphone_loop",
+          "sample_rate": 48000,
+          "samples": 4765307,
+          "total": 3
+        },
+        {
+          "source": "bgm_adv_s42_01040200.acb",
+          "subsong": 3,
+          "name": "bgm_adv_Mellow_outro_lessonroom",
+          "sample_rate": 48000,
+          "samples": 505315,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01050100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01050100.acb",
+          "name": "bgm_adv_s42_01050100.acb",
+          "type": "acb",
+          "file": "QMKUU5JGXXSGQVEY4KAKCU5YIM",
+          "size": 2068512,
+          "checksum": 3917053779171603632,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 10456026332536703553
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01050100.acb",
+          "subsong": 1,
+          "name": "bgm_adv_Linkss",
+          "sample_rate": 48000,
+          "samples": 6193976,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01050200",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01050200.acb",
+          "name": "bgm_adv_s42_01050200.acb",
+          "type": "acb",
+          "file": "MAOZ2NOHELZTUCA2C6BVLL6YFA",
+          "size": 483136,
+          "checksum": 16783315540476225529,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11222430139120613830
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01050200.acb",
+          "subsong": 1,
+          "name": "bgm_RealMS_outro",
+          "sample_rate": 48000,
+          "samples": 528000,
+          "total": 2
+        },
+        {
+          "source": "bgm_adv_s42_01050200.acb",
+          "subsong": 2,
+          "name": "bgm_Wanddc_intro_loop",
+          "sample_rate": 48000,
+          "samples": 898944,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01060300",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01060300.acb",
+          "name": "bgm_adv_s42_01060300.acb",
+          "type": "acb",
+          "file": "RO43ZF6SFH4IWQZGZSWTHRM2YE",
+          "size": 4074144,
+          "checksum": 18074399392613543069,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 5939333206872077584
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01060300.acb",
+          "subsong": 1,
+          "name": "adv_bgm_Itoshi",
+          "sample_rate": 48000,
+          "samples": 7367144,
+          "total": 2
+        },
+        {
+          "source": "bgm_adv_s42_01060300.acb",
+          "subsong": 2,
+          "name": "adv_bgm_Itubok_smartphone",
+          "sample_rate": 48000,
+          "samples": 4843939,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01070300",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01070300.acb",
+          "name": "bgm_adv_s42_01070300.acb",
+          "type": "acb",
+          "file": "XL7LZQJANU2HW46GEGKZHYE6ZM",
+          "size": 2464864,
+          "checksum": 15236180886869004106,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 6312080555447439270
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01070300.acb",
+          "subsong": 1,
+          "name": "bgm_Fading",
+          "sample_rate": 48000,
+          "samples": 7385052,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01080100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01080100.acb",
+          "name": "bgm_adv_s42_01080100.acb",
+          "type": "acb",
+          "file": "G5NURP3BCQYJMZ7R2CUIWLXH2E",
+          "size": 1180928,
+          "checksum": 11788714005432996123,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 12436574278226661279
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01080100.acb",
+          "subsong": 1,
+          "name": "bgm_adv_s42_HanaMK_outro_tvshow",
+          "sample_rate": 48000,
+          "samples": 698177,
+          "total": 4
+        },
+        {
+          "source": "bgm_adv_s42_01080100.acb",
+          "subsong": 2,
+          "name": "bgm_adv_s42_HanaMK_outro_monitor",
+          "sample_rate": 48000,
+          "samples": 598399,
+          "total": 4
+        },
+        {
+          "source": "bgm_adv_s42_01080100.acb",
+          "subsong": 3,
+          "name": "bgm_adv_s42_HanaMK_billboard",
+          "sample_rate": 48000,
+          "samples": 1874668,
+          "total": 4
+        },
+        {
+          "source": "bgm_adv_s42_01080100.acb",
+          "subsong": 4,
+          "name": "bgm_adv_s42_HanaMK_outro_recording",
+          "sample_rate": 48000,
+          "samples": 354355,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01080200",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01080200.acb",
+          "name": "bgm_adv_s42_01080200.acb",
+          "type": "acb",
+          "file": "EQV3UNL2T6JAPSU2XHEABO4VOQ",
+          "size": 248992,
+          "checksum": 12056134666867127056,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11975852233064791064
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01080200.acb",
+          "subsong": 1,
+          "name": "bgm_adv_HeadsT_intro",
+          "sample_rate": 48000,
+          "samples": 731566,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s42_01890100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s42_01890100.acb",
+          "name": "bgm_adv_s42_01890100.acb",
+          "type": "acb",
+          "file": "Q3HKGQQ7Y5LUJOD6EZMKMMFH4Q",
+          "size": 2622400,
+          "checksum": 16065201773757867677,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 15510982038492078115
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s42_01890100.acb",
+          "subsong": 1,
+          "name": "bgm_Clover_speaker",
+          "sample_rate": 48000,
+          "samples": 7858675,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s43_02010000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s43_02010000.acb",
+          "name": "bgm_adv_s43_02010000.acb",
+          "type": "acb",
+          "file": "WPQI3INGSMQEBDZLXUSAZQRQ5Q",
+          "size": 3351040,
+          "checksum": 12342978016537246607,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 4776524019635443807
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s43_02010000.acb",
+          "subsong": 1,
+          "name": "bgm_adv_s43_02010000_Ambeve_earphone",
+          "sample_rate": 48000,
+          "samples": 3783876,
+          "total": 3
+        },
+        {
+          "source": "bgm_adv_s43_02010000.acb",
+          "subsong": 2,
+          "name": "bgm_adv_s43_02010000_Ambeve_inst",
+          "sample_rate": 48000,
+          "samples": 3783876,
+          "total": 3
+        },
+        {
+          "source": "bgm_adv_s43_02010000.acb",
+          "subsong": 3,
+          "name": "bgm_adv_s43_02010000_joke_smartphone",
+          "sample_rate": 48000,
+          "samples": 2454545,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s43_02020000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s43_02020000.acb",
+          "name": "bgm_adv_s43_02020000.acb",
+          "type": "acb",
+          "file": "H72G55V636P46ZDJGKZOJALKMY",
+          "size": 1953024,
+          "checksum": 5988337271204678833,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 5501106270797223813
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s43_02020000.acb",
+          "subsong": 1,
+          "name": "bgm_ShineG_inst",
+          "sample_rate": 48000,
+          "samples": 5842549,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s43_03010000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s43_03010000.acb",
+          "name": "bgm_adv_s43_03010000.acb",
+          "type": "acb",
+          "file": "LOW5AYCCR4P4KH6NEL5KAKO62I",
+          "size": 4049728,
+          "checksum": 14291113017514636554,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11098520337858303947
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s43_03010000.acb",
+          "subsong": 1,
+          "name": "bgm_adv_CmonJU",
+          "sample_rate": 48000,
+          "samples": 5251700,
+          "total": 2
+        },
+        {
+          "source": "bgm_adv_s43_03010000.acb",
+          "subsong": 2,
+          "name": "bgm_adv_HnoKoe",
+          "sample_rate": 48000,
+          "samples": 6887207,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s43_03020000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s43_03020000.acb",
+          "name": "bgm_adv_s43_03020000.acb",
+          "type": "acb",
+          "file": "7LSUJO52OFXHUMRCLO6QHPCPPQ",
+          "size": 2411328,
+          "checksum": 16740572869928064953,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 10672292215894120465
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s43_03020000.acb",
+          "subsong": 1,
+          "name": "bgm_Border_inst",
+          "sample_rate": 48000,
+          "samples": 7224372,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s43_04010000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s43_04010000.acb",
+          "name": "bgm_adv_s43_04010000.acb",
+          "type": "acb",
+          "file": "66ME63UGZNGV3EKDCAR6U763OA",
+          "size": 3692832,
+          "checksum": 11851500303730989027,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 1585777302470464513
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s43_04010000.acb",
+          "subsong": 1,
+          "name": "bgm_adv_s43_Tubasa",
+          "sample_rate": 48000,
+          "samples": 5444064,
+          "total": 2
+        },
+        {
+          "source": "bgm_adv_s43_04010000.acb",
+          "subsong": 2,
+          "name": "bgm_adv_s43_STWing_butaisode",
+          "sample_rate": 48000,
+          "samples": 5620736,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_s44_01120100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_s44_01120100.acb",
+          "name": "bgm_adv_s44_01120100.acb",
+          "type": "acb",
+          "file": "7SPCE664LVLRXWGXI5MP5XFPVU",
+          "size": 7456,
+          "checksum": 18322320630456281762,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 9348636925024259921
+        },
+        {
+          "id": "root/raw/bgm_adv_s44_01120100.awb",
+          "name": "bgm_adv_s44_01120100.awb",
+          "type": "awb",
+          "file": "63ZIYWTP6KJR2RTSUE2PUVHSGA",
+          "size": 486053,
+          "checksum": 15664805317356594614,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 6889878865179089499
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_s44_01120100.awb",
+          "subsong": 1,
+          "name": "bgm_etenraku",
+          "sample_rate": 48000,
+          "samples": 1458228,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_adv_unit_theme",
+      "entries": [
+        {
+          "id": "root/raw/bgm_adv_unit_theme.acb",
+          "name": "bgm_adv_unit_theme.acb",
+          "type": "acb",
+          "file": "22GONSIQHBXGXZR5VREMLGQUSQ",
+          "size": 10400,
+          "checksum": 1654331526221448031,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 15412124250488608495
+        },
+        {
+          "id": "root/raw/bgm_adv_unit_theme.awb",
+          "name": "bgm_adv_unit_theme.awb",
+          "type": "awb",
+          "file": "2O32DOFLZYUTS6FRAN3WPQCUGI",
+          "size": 11837705,
+          "checksum": 17578936628547080577,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 847273538113881061
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_adv_unit_theme.awb",
+          "subsong": 1,
+          "name": "bgm_adv_unit_01_1; bgm_adv_unit_01_2; bgm_adv_unit_01_3",
+          "sample_rate": 48000,
+          "samples": 4125824,
+          "total": 8
+        },
+        {
+          "source": "bgm_adv_unit_theme.awb",
+          "subsong": 2,
+          "name": "bgm_adv_unit_02_1; bgm_adv_unit_02_2; bgm_adv_unit_02_3",
+          "sample_rate": 48000,
+          "samples": 4432208,
+          "total": 8
+        },
+        {
+          "source": "bgm_adv_unit_theme.awb",
+          "subsong": 3,
+          "name": "bgm_adv_unit_03_1; bgm_adv_unit_03_2; bgm_adv_unit_03_3",
+          "sample_rate": 48000,
+          "samples": 3394560,
+          "total": 8
+        },
+        {
+          "source": "bgm_adv_unit_theme.awb",
+          "subsong": 4,
+          "name": "bgm_adv_unit_04_1; bgm_adv_unit_04_2; bgm_adv_unit_04_3",
+          "sample_rate": 48000,
+          "samples": 3930496,
+          "total": 8
+        },
+        {
+          "source": "bgm_adv_unit_theme.awb",
+          "subsong": 5,
+          "name": "bgm_adv_unit_05_1; bgm_adv_unit_05_2; bgm_adv_unit_05_3",
+          "sample_rate": 48000,
+          "samples": 4776582,
+          "total": 8
+        },
+        {
+          "source": "bgm_adv_unit_theme.awb",
+          "subsong": 6,
+          "name": "bgm_adv_unit_06_1; bgm_adv_unit_06_2; bgm_adv_unit_06_3",
+          "sample_rate": 48000,
+          "samples": 4946087,
+          "total": 8
+        },
+        {
+          "source": "bgm_adv_unit_theme.awb",
+          "subsong": 7,
+          "name": "bgm_adv_unit_07_1; bgm_adv_unit_07_2; bgm_adv_unit_07_3",
+          "sample_rate": 48000,
+          "samples": 4480512,
+          "total": 8
+        },
+        {
+          "source": "bgm_adv_unit_theme.awb",
+          "subsong": 8,
+          "name": "bgm_adv_unit_08_1; bgm_adv_unit_08_2; bgm_adv_unit_08_3",
+          "sample_rate": 48000,
+          "samples": 5426688,
+          "total": 8
+        }
+      ]
+    },
+    {
+      "code": "bgm_april_2026",
+      "entries": [
+        {
+          "id": "root/raw/bgm_april_2026.acb",
+          "name": "bgm_april_2026.acb",
+          "type": "acb",
+          "file": "FTMNHAP4NFDRPKXLESDDWTKH3I",
+          "size": 7712,
+          "checksum": 16205147796777477458,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 5485920166155395378
+        },
+        {
+          "id": "root/raw/bgm_april_2026.awb",
+          "name": "bgm_april_2026.awb",
+          "type": "awb",
+          "file": "KY7FZ5GBWQZVLTYOG33TMZNTWY",
+          "size": 2269074,
+          "checksum": 809992264630696062,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 10520730616860472376
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_april_2026.awb",
+          "subsong": 1,
+          "name": "april_2026_top",
+          "sample_rate": 48000,
+          "samples": 6811095,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_birthday",
+      "entries": [
+        {
+          "id": "root/raw/bgm_birthday.acb",
+          "name": "bgm_birthday.acb",
+          "type": "acb",
+          "file": "QGXIML4JTZL4EQXFOX2SVWJTQU",
+          "size": 7808,
+          "checksum": 13447835406720937347,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 6277454136336490167
+        },
+        {
+          "id": "root/raw/bgm_birthday.awb",
+          "name": "bgm_birthday.awb",
+          "type": "awb",
+          "file": "LG3TQ7JVVYE6DNUR5U2KK5QXLY",
+          "size": 1037789,
+          "checksum": 3570462896260129869,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 9889127244322294717
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_birthday.awb",
+          "subsong": 1,
+          "name": "bgm_birthday_reward",
+          "sample_rate": 48000,
+          "samples": 3109693,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_enza",
+      "entries": [
+        {
+          "id": "root/raw/bgm_enza.acb",
+          "name": "bgm_enza.acb",
+          "type": "acb",
+          "file": "UWCTRHCYZIJFGAYJ7ZTZQ52HM4",
+          "size": 7955104,
+          "checksum": 2140706613208028659,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 9395529131789977686
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_enza.acb",
+          "subsong": 1,
+          "name": "0197",
+          "sample_rate": 44100,
+          "samples": 3386880,
+          "total": 6
+        },
+        {
+          "source": "bgm_enza.acb",
+          "subsong": 2,
+          "name": "0199",
+          "sample_rate": 48000,
+          "samples": 5239680,
+          "total": 6
+        },
+        {
+          "source": "bgm_enza.acb",
+          "subsong": 3,
+          "name": "0122",
+          "sample_rate": 48000,
+          "samples": 5215095,
+          "total": 6
+        },
+        {
+          "source": "bgm_enza.acb",
+          "subsong": 4,
+          "name": "1611_loop",
+          "sample_rate": 48000,
+          "samples": 555829,
+          "total": 6
+        },
+        {
+          "source": "bgm_enza.acb",
+          "subsong": 5,
+          "name": "4step2",
+          "sample_rate": 48000,
+          "samples": 3686400,
+          "total": 6
+        },
+        {
+          "source": "bgm_enza.acb",
+          "subsong": 6,
+          "name": "BGM075",
+          "sample_rate": 48000,
+          "samples": 5760000,
+          "total": 6
+        }
+      ]
+    },
+    {
+      "code": "bgm_enza_2",
+      "entries": [
+        {
+          "id": "root/raw/bgm_enza_2.acb",
+          "name": "bgm_enza_2.acb",
+          "type": "acb",
+          "file": "4YGTJTZDW6SHQQPRXORVXKPV2I",
+          "size": 7552,
+          "checksum": 5001554545572099205,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 179623372555513247
+        },
+        {
+          "id": "root/raw/bgm_enza_2.awb",
+          "name": "bgm_enza_2.awb",
+          "type": "awb",
+          "file": "GLAD2UXET4YKXWHK6DJXLDFR6Y",
+          "size": 2595210,
+          "checksum": 14314017183594979803,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 15879381206338648213
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_enza_2.awb",
+          "subsong": 1,
+          "name": "BGM1016",
+          "sample_rate": 48000,
+          "samples": 7787776,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_enza_3",
+      "entries": [
+        {
+          "id": "root/raw/bgm_enza_3.acb",
+          "name": "bgm_enza_3.acb",
+          "type": "acb",
+          "file": "YMITUEB7SKSWND6EPAXMY3N7BM",
+          "size": 7648,
+          "checksum": 15368982418513645510,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 8463475402548282095
+        },
+        {
+          "id": "root/raw/bgm_enza_3.awb",
+          "name": "bgm_enza_3.awb",
+          "type": "awb",
+          "file": "PVUZWXZUETXC2ZWZBGZ7Q7F4T4",
+          "size": 1920546,
+          "checksum": 7461122942692358094,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 12345648179356030949
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_enza_3.awb",
+          "subsong": 1,
+          "name": "BGM075_earphone",
+          "sample_rate": 48000,
+          "samples": 5760000,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_enza_4",
+      "entries": [
+        {
+          "id": "root/raw/bgm_enza_4.acb",
+          "name": "bgm_enza_4.acb",
+          "type": "acb",
+          "file": "KUUBSJX575C5BTSJ2LEECC6L3I",
+          "size": 7552,
+          "checksum": 3437717548972862380,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 8265148034973906988
+        },
+        {
+          "id": "root/raw/bgm_enza_4.awb",
+          "name": "bgm_enza_4.awb",
+          "type": "awb",
+          "file": "XQ6NSAFRENTMVWB7FEW3Y3UF2Q",
+          "size": 2300668,
+          "checksum": 10126908778458565748,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 12435414707898182950
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_enza_4.awb",
+          "subsong": 1,
+          "name": "107",
+          "sample_rate": 48000,
+          "samples": 6906815,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_enza_5",
+      "entries": [
+        {
+          "id": "root/raw/bgm_enza_5.acb",
+          "name": "bgm_enza_5.acb",
+          "type": "acb",
+          "file": "ZODRS2GHM5JCX6OEKD4KDXW6DU",
+          "size": 7680,
+          "checksum": 3799803303663689810,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 412603627128084316
+        },
+        {
+          "id": "root/raw/bgm_enza_5.awb",
+          "name": "bgm_enza_5.awb",
+          "type": "awb",
+          "file": "LHNTM6YWJXHF2KPFL3VMPTDBMU",
+          "size": 2579367,
+          "checksum": 16052774347371656193,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 15823713136190587478
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_enza_5.awb",
+          "subsong": 1,
+          "name": "128",
+          "sample_rate": 48000,
+          "samples": 7741083,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_enza_6",
+      "entries": [
+        {
+          "id": "root/raw/bgm_enza_6.acb",
+          "name": "bgm_enza_6.acb",
+          "type": "acb",
+          "file": "TACQGOZV4BSR23RFCR7O252S2E",
+          "size": 7968,
+          "checksum": 17010892362745058517,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11288102355400582860
+        },
+        {
+          "id": "root/raw/bgm_enza_6.awb",
+          "name": "bgm_enza_6.awb",
+          "type": "awb",
+          "file": "3YPV5W5WTCWOWZJA5AY42RKXCI",
+          "size": 3849278,
+          "checksum": 313607317963456501,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 4793983789560083398
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_enza_6.awb",
+          "subsong": 1,
+          "name": "090",
+          "sample_rate": 48000,
+          "samples": 2692562,
+          "total": 2
+        },
+        {
+          "source": "bgm_enza_6.awb",
+          "subsong": 2,
+          "name": "131; 131_volume_up",
+          "sample_rate": 48000,
+          "samples": 8852809,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_enza_8",
+      "entries": [
+        {
+          "id": "root/raw/bgm_enza_8.acb",
+          "name": "bgm_enza_8.acb",
+          "type": "acb",
+          "file": "HE4W3DO7NJTS262E27CMFTWHEM",
+          "size": 7680,
+          "checksum": 7001779564203362932,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 10603885764450947914
+        },
+        {
+          "id": "root/raw/bgm_enza_8.awb",
+          "name": "bgm_enza_8.awb",
+          "type": "awb",
+          "file": "UUMP56RLJYNERXECVGML2DWH7U",
+          "size": 916319,
+          "checksum": 3979794863308940580,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 5550777223310001728
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_enza_8.awb",
+          "subsong": 1,
+          "name": "090_looped",
+          "sample_rate": 48000,
+          "samples": 2744063,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_enza_9",
+      "entries": [
+        {
+          "id": "root/raw/bgm_enza_9.acb",
+          "name": "bgm_enza_9.acb",
+          "type": "acb",
+          "file": "Z2WGXYYDS2YBS3G4HT3JFL2OVY",
+          "size": 9952,
+          "checksum": 5506189893624717778,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 16438975794262932538
+        },
+        {
+          "id": "root/raw/bgm_enza_9.awb",
+          "name": "bgm_enza_9.awb",
+          "type": "awb",
+          "file": "ACYX2N7RN6KZ6C7KTZAZDD4IDM",
+          "size": 33263321,
+          "checksum": 8007620117179191374,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 4179968212426434864
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 1,
+          "name": "0052",
+          "sample_rate": 48000,
+          "samples": 3124414,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 2,
+          "name": "047",
+          "sample_rate": 48000,
+          "samples": 3770297,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 3,
+          "name": "062",
+          "sample_rate": 48000,
+          "samples": 3413214,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 4,
+          "name": "065",
+          "sample_rate": 48000,
+          "samples": 2671189,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 5,
+          "name": "076",
+          "sample_rate": 48000,
+          "samples": 5181873,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 6,
+          "name": "077",
+          "sample_rate": 48000,
+          "samples": 5865535,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 7,
+          "name": "083",
+          "sample_rate": 48000,
+          "samples": 5528920,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 8,
+          "name": "089",
+          "sample_rate": 48000,
+          "samples": 5182961,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 9,
+          "name": "091",
+          "sample_rate": 48000,
+          "samples": 4293254,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 10,
+          "name": "097",
+          "sample_rate": 48000,
+          "samples": 5296555,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 11,
+          "name": "099",
+          "sample_rate": 48000,
+          "samples": 2879898,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 12,
+          "name": "100",
+          "sample_rate": 48000,
+          "samples": 3750833,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 13,
+          "name": "101",
+          "sample_rate": 48000,
+          "samples": 4388671,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 14,
+          "name": "102",
+          "sample_rate": 48000,
+          "samples": 6143842,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 15,
+          "name": "105",
+          "sample_rate": 48000,
+          "samples": 7330847,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 16,
+          "name": "108",
+          "sample_rate": 48000,
+          "samples": 3225419,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 17,
+          "name": "119",
+          "sample_rate": 48000,
+          "samples": 9991851,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 18,
+          "name": "123",
+          "sample_rate": 48000,
+          "samples": 5552532,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 19,
+          "name": "124",
+          "sample_rate": 48000,
+          "samples": 5027270,
+          "total": 20
+        },
+        {
+          "source": "bgm_enza_9.awb",
+          "subsong": 20,
+          "name": "127",
+          "sample_rate": 48000,
+          "samples": 7131503,
+          "total": 20
+        }
+      ]
+    },
+    {
+      "code": "bgm_gasha",
+      "entries": [
+        {
+          "id": "root/raw/bgm_gasha.acb",
+          "name": "bgm_gasha.acb",
+          "type": "acb",
+          "file": "KRZSQY6R35ZXZDOXJYHFGTXN7Q",
+          "size": 8864,
+          "checksum": 9273177029551319842,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 13033900000455310096
+        },
+        {
+          "id": "root/raw/bgm_gasha.awb",
+          "name": "bgm_gasha.awb",
+          "type": "awb",
+          "file": "P4N6OEC5PKUCKDWVLLVTFYXS2U",
+          "size": 4063809,
+          "checksum": 2858672906971323860,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 7692558745364688410
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_gasha.awb",
+          "subsong": 1,
+          "name": "gasha_pidle_rotate; gasha_rotate",
+          "sample_rate": 48000,
+          "samples": 3480000,
+          "total": 4
+        },
+        {
+          "source": "bgm_gasha.awb",
+          "subsong": 2,
+          "name": "gasha_pidle_rotate_before",
+          "sample_rate": 48000,
+          "samples": 1181538,
+          "total": 4
+        },
+        {
+          "source": "bgm_gasha.awb",
+          "subsong": 3,
+          "name": "gasha_schara_rotate",
+          "sample_rate": 48000,
+          "samples": 3351825,
+          "total": 4
+        },
+        {
+          "source": "bgm_gasha.awb",
+          "subsong": 4,
+          "name": "gasha_top",
+          "sample_rate": 48000,
+          "samples": 4170462,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "code": "bgm_gasha2",
+      "entries": [
+        {
+          "id": "root/raw/bgm_gasha2.acb",
+          "name": "bgm_gasha2.acb",
+          "type": "acb",
+          "file": "IMIQZVCXRFUGFZEHAPRYFN2SPE",
+          "size": 4386784,
+          "checksum": 7419228506268796950,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 1321653032110029478
+        },
+        {
+          "id": "root/raw/bgm_gasha2.awb",
+          "name": "bgm_gasha2.awb",
+          "type": "awb",
+          "file": "XPBTNY7V6MRA6ZZLXQ2G43NCZ4",
+          "size": 1647860,
+          "checksum": 6244612645608455580,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 14733447000224640940
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_gasha2.acb",
+          "subsong": 1,
+          "name": "gasha_scene1",
+          "sample_rate": 48000,
+          "samples": 767813,
+          "total": 6
+        },
+        {
+          "source": "bgm_gasha2.acb",
+          "subsong": 2,
+          "name": "gasha_scene1",
+          "sample_rate": 48000,
+          "samples": 767813,
+          "total": 6
+        },
+        {
+          "source": "bgm_gasha2.acb",
+          "subsong": 3,
+          "name": "gasha_scene3",
+          "sample_rate": 48000,
+          "samples": 410940,
+          "total": 6
+        },
+        {
+          "source": "bgm_gasha2.acb",
+          "subsong": 4,
+          "name": "gasha_scene3",
+          "sample_rate": 48000,
+          "samples": 410940,
+          "total": 6
+        },
+        {
+          "source": "bgm_gasha2.acb",
+          "subsong": 5,
+          "name": "gasha_scene4",
+          "sample_rate": 48000,
+          "samples": 2862080,
+          "total": 6
+        },
+        {
+          "source": "bgm_gasha2.acb",
+          "subsong": 6,
+          "name": "gasha_scene4",
+          "sample_rate": 48000,
+          "samples": 3528619,
+          "total": 6
+        },
+        {
+          "source": "bgm_gasha2.awb",
+          "subsong": 1,
+          "name": null,
+          "sample_rate": 48000,
+          "samples": 4946087,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_home",
+      "entries": [
+        {
+          "id": "root/raw/bgm_home.acb",
+          "name": "bgm_home.acb",
+          "type": "acb",
+          "file": "Y6PE3OHUDIYTPLAXK36GRS4S7E",
+          "size": 13824,
+          "checksum": 10334533664408216697,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 17194566278229921849
+        },
+        {
+          "id": "root/raw/bgm_home.awb",
+          "name": "bgm_home.awb",
+          "type": "awb",
+          "file": "AXKLEUTSBABWNR6TQWLFRV4YBM",
+          "size": 25852599,
+          "checksum": 17940394526983619464,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 3512699405350028595
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_home.acb",
+          "subsong": 1,
+          "name": "title",
+          "sample_rate": 48000,
+          "samples": 2672,
+          "total": 1
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 1,
+          "name": "home_main_day_e",
+          "sample_rate": 48000,
+          "samples": 4141314,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 2,
+          "name": "home_main_day_b",
+          "sample_rate": 48000,
+          "samples": 4141314,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 3,
+          "name": "home_main_day_c",
+          "sample_rate": 48000,
+          "samples": 4141314,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 4,
+          "name": "home_main_day_d",
+          "sample_rate": 48000,
+          "samples": 4141314,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 5,
+          "name": "home_main_day_f",
+          "sample_rate": 48000,
+          "samples": 4141314,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 6,
+          "name": "home_main_day_a",
+          "sample_rate": 48000,
+          "samples": 4141314,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 7,
+          "name": "home_main_morning_e",
+          "sample_rate": 48000,
+          "samples": 4081890,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 8,
+          "name": "home_main_morning_b",
+          "sample_rate": 48000,
+          "samples": 4081890,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 9,
+          "name": "home_main_morning_c",
+          "sample_rate": 48000,
+          "samples": 4081890,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 10,
+          "name": "home_main_morning_d",
+          "sample_rate": 48000,
+          "samples": 4081890,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 11,
+          "name": "home_main_morning_f",
+          "sample_rate": 48000,
+          "samples": 4081890,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 12,
+          "name": "home_main_morning_a",
+          "sample_rate": 48000,
+          "samples": 4081890,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 13,
+          "name": "home_main_night_e",
+          "sample_rate": 48000,
+          "samples": 4705116,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 14,
+          "name": "home_main_night_b",
+          "sample_rate": 48000,
+          "samples": 4705116,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 15,
+          "name": "home_main_night_c",
+          "sample_rate": 48000,
+          "samples": 4705116,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 16,
+          "name": "home_main_night_d",
+          "sample_rate": 48000,
+          "samples": 4705116,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 17,
+          "name": "home_main_night_f",
+          "sample_rate": 48000,
+          "samples": 4705116,
+          "total": 18
+        },
+        {
+          "source": "bgm_home.awb",
+          "subsong": 18,
+          "name": "home_main_night_a",
+          "sample_rate": 48000,
+          "samples": 4705116,
+          "total": 18
+        }
+      ]
+    },
+    {
+      "code": "bgm_live",
+      "entries": [
+        {
+          "id": "root/raw/bgm_live.acb",
+          "name": "bgm_live.acb",
+          "type": "acb",
+          "file": "3YTJ57K2357WPNOLTXFX5SPJ7I",
+          "size": 8000,
+          "checksum": 6118181198005778434,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 3195662861350725845
+        },
+        {
+          "id": "root/raw/bgm_live.awb",
+          "name": "bgm_live.awb",
+          "type": "awb",
+          "file": "WSHLZUQ7BB3HOBFMSIUP6EXCTE",
+          "size": 1115645,
+          "checksum": 1978868366304653959,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 17472143437265681887
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_live.awb",
+          "subsong": 1,
+          "name": "live_result_clear",
+          "sample_rate": 48000,
+          "samples": 1734803,
+          "total": 2
+        },
+        {
+          "source": "bgm_live.awb",
+          "subsong": 2,
+          "name": "live_result_failed",
+          "sample_rate": 48000,
+          "samples": 1606154,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_live_technical",
+      "entries": [
+        {
+          "id": "root/raw/bgm_live_technical.acb",
+          "name": "bgm_live_technical.acb",
+          "type": "acb",
+          "file": "OKXXQGNU6SYB66AHFZ3IJ63HDA",
+          "size": 7584,
+          "checksum": 4750372493515898244,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 339443505591311264
+        },
+        {
+          "id": "root/raw/bgm_live_technical.awb",
+          "name": "bgm_live_technical.awb",
+          "type": "awb",
+          "file": "KSME2XY6LJGV2DLCF2B5PQLMWU",
+          "size": 471005,
+          "checksum": 10671013638626587878,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 15750549712895610538
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_live_technical.awb",
+          "subsong": 1,
+          "name": "live_result_technical",
+          "sample_rate": 48000,
+          "samples": 1410613,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_photo",
+      "entries": [
+        {
+          "id": "root/raw/bgm_photo.acb",
+          "name": "bgm_photo.acb",
+          "type": "acb",
+          "file": "GXTDARPHOM4MHXSZAUYSPE3U2A",
+          "size": 7552,
+          "checksum": 8716828276010335390,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 14868507077869301007
+        },
+        {
+          "id": "root/raw/bgm_photo.awb",
+          "name": "bgm_photo.awb",
+          "type": "awb",
+          "file": "VPPG6LUXOXP2CUHSPPJHJU2EZ4",
+          "size": 1888259,
+          "checksum": 2955518953636562474,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 1186504968280258565
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_photo.awb",
+          "subsong": 1,
+          "name": "bgm_photo",
+          "sample_rate": 48000,
+          "samples": 5665152,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_produce",
+      "entries": [
+        {
+          "id": "root/raw/bgm_produce.acb",
+          "name": "bgm_produce.acb",
+          "type": "acb",
+          "file": "HXKJDQ4EJORDTLGGNGEXZX6ECQ",
+          "size": 12608,
+          "checksum": 5547211933987327202,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 8380651532843497370
+        },
+        {
+          "id": "root/raw/bgm_produce.awb",
+          "name": "bgm_produce.awb",
+          "type": "awb",
+          "file": "OXJJUPIHL25ICLPCMQEVKKGSKQ",
+          "size": 24639395,
+          "checksum": 14570952205670151233,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 12280979427452215952
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 1,
+          "name": "audition_result; audition_result_failed",
+          "sample_rate": 48000,
+          "samples": 5266286,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 2,
+          "name": "lesson_result_failure; lesson_result_success",
+          "sample_rate": 48000,
+          "samples": 1516721,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 3,
+          "name": "produce_lesson_sp",
+          "sample_rate": 48000,
+          "samples": 1872000,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 4,
+          "name": "produce_lesson_vi",
+          "sample_rate": 48000,
+          "samples": 1658883,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 5,
+          "name": "produce_result",
+          "sample_rate": 48000,
+          "samples": 2592000,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 6,
+          "name": null,
+          "sample_rate": 48000,
+          "samples": 2813440,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 7,
+          "name": "produce_top_01_1; produce_top_02_1; produce_top_03_1",
+          "sample_rate": 48000,
+          "samples": 4257391,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 8,
+          "name": "produce_top_01_2; produce_top_02_2; produce_top_03_2",
+          "sample_rate": 48000,
+          "samples": 4257391,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 9,
+          "name": "produce_top_01_3; produce_top_02_3; produce_top_03_3",
+          "sample_rate": 48000,
+          "samples": 4257391,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 10,
+          "name": "produce_unit_01",
+          "sample_rate": 48000,
+          "samples": 4125824,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 11,
+          "name": "produce_unit_02",
+          "sample_rate": 48000,
+          "samples": 4432208,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 12,
+          "name": "produce_unit_03",
+          "sample_rate": 48000,
+          "samples": 3394560,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 13,
+          "name": "produce_unit_04",
+          "sample_rate": 48000,
+          "samples": 3930496,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 14,
+          "name": "produce_unit_05",
+          "sample_rate": 48000,
+          "samples": 4776582,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 15,
+          "name": "produce_unit_06",
+          "sample_rate": 48000,
+          "samples": 4946087,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 16,
+          "name": "produce_unit_07",
+          "sample_rate": 48000,
+          "samples": 4480512,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 17,
+          "name": "produce_unit_08",
+          "sample_rate": 48000,
+          "samples": 5426688,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 18,
+          "name": "select",
+          "sample_rate": 48000,
+          "samples": 4407652,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 19,
+          "name": "tour_top",
+          "sample_rate": 48000,
+          "samples": 5301401,
+          "total": 20
+        },
+        {
+          "source": "bgm_produce.awb",
+          "subsong": 20,
+          "name": "lesson_jingle_success",
+          "sample_rate": 48000,
+          "samples": 186870,
+          "total": 20
+        }
+      ]
+    },
+    {
+      "code": "bgm_s10_30100900_1",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s10_30100900_1.acb",
+          "name": "bgm_s10_30100900_1.acb",
+          "type": "acb",
+          "file": "VBCYKTLQHJ5EKTXPKRIO6NKOSQ",
+          "size": 9992896,
+          "checksum": 4905697005142077556,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 14832602058811680486
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s10_30100900_1.acb",
+          "subsong": 1,
+          "name": "bgm_ShinyD_full",
+          "sample_rate": 48000,
+          "samples": 14994439,
+          "total": 2
+        },
+        {
+          "source": "bgm_s10_30100900_1.acb",
+          "subsong": 2,
+          "name": "bgm_ShinyD_inst_full",
+          "sample_rate": 48000,
+          "samples": 14994439,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_s10_31101000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s10_31101000.acb",
+          "name": "bgm_s10_31101000.acb",
+          "type": "acb",
+          "file": "XLAOMBQRBNXQHP3CKJYZKTDYKY",
+          "size": 116160,
+          "checksum": 12632119706249367739,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 577563992769161351
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s10_31101000.acb",
+          "subsong": 1,
+          "name": "bgm_SuperD_outro",
+          "sample_rate": 48000,
+          "samples": 331753,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_s10_32701000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s10_32701000.acb",
+          "name": "bgm_s10_32701000.acb",
+          "type": "acb",
+          "file": "MNWRMK7XNDFYQC7WR5CKTCUR2M",
+          "size": 140288,
+          "checksum": 5053053189100968359,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11801558083360557606
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s10_32701000.acb",
+          "subsong": 1,
+          "name": "bgm_CountD_outro_smartphone",
+          "sample_rate": 48000,
+          "samples": 404529,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01040300",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01040300.acb",
+          "name": "bgm_s42_01040300.acb",
+          "type": "acb",
+          "file": "NRQKEMCFBFQ4DII7PDDZLK6Y74",
+          "size": 1749664,
+          "checksum": 8814656502974865590,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 15960598453640685628
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01040300.acb",
+          "subsong": 1,
+          "name": "bgm_SleepN_inst",
+          "sample_rate": 48000,
+          "samples": 5236364,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01080300",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01080300.acb",
+          "name": "bgm_s42_01080300.acb",
+          "type": "acb",
+          "file": "GDRXR5SBH7Q72L4U4FVQRLXU2A",
+          "size": 2087360,
+          "checksum": 10042191223243614349,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 16503017092895397716
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01080300.acb",
+          "subsong": 1,
+          "name": "bgm_Aiknow",
+          "sample_rate": 48000,
+          "samples": 5580775,
+          "total": 2
+        },
+        {
+          "source": "bgm_s42_01080300.acb",
+          "subsong": 2,
+          "name": "bgm_Aiknow_inst_1C5s",
+          "sample_rate": 48000,
+          "samples": 669189,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01210100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01210100.acb",
+          "name": "bgm_s42_01210100.acb",
+          "type": "acb",
+          "file": "5WYKUDOCLCBINVFLT6TKWIUHHM",
+          "size": 1911456,
+          "checksum": 3856985830360931282,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 13601999881068062418
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01210100.acb",
+          "subsong": 1,
+          "name": "bgm_BlesNs_inst_smartphone",
+          "sample_rate": 48000,
+          "samples": 5723208,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01220100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01220100.acb",
+          "name": "bgm_s42_01220100.acb",
+          "type": "acb",
+          "file": "3UQXZRKWEXRFDNFWZM7OKBFVVI",
+          "size": 4763104,
+          "checksum": 13402494065677839673,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 12887690917154171144
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01220100.acb",
+          "subsong": 1,
+          "name": "bgm_RingRR",
+          "sample_rate": 48000,
+          "samples": 7142857,
+          "total": 2
+        },
+        {
+          "source": "bgm_s42_01220100.acb",
+          "subsong": 2,
+          "name": "bgm_RingRR_inst",
+          "sample_rate": 48000,
+          "samples": 7142857,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01230100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01230100.acb",
+          "name": "bgm_s42_01230100.acb",
+          "type": "acb",
+          "file": "PAQ6LOHWPOQTFMOHJW4QSGGHVU",
+          "size": 8064,
+          "checksum": 5385811850519685405,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 13199915665702671294
+        },
+        {
+          "id": "root/raw/bgm_s42_01230100.awb",
+          "name": "bgm_s42_01230100.awb",
+          "type": "awb",
+          "file": "ELM6L2VIGWOD6DW5GNJ4ZEL72E",
+          "size": 4191195,
+          "checksum": 6576219868048454949,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 7570347353320785588
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01230100.awb",
+          "subsong": 1,
+          "name": "bgm_SuperD_inst_live",
+          "sample_rate": 48000,
+          "samples": 1196581,
+          "total": 3
+        },
+        {
+          "source": "bgm_s42_01230100.awb",
+          "subsong": 2,
+          "name": "bgm_SuperD_inst_smartpone",
+          "sample_rate": 48000,
+          "samples": 5664000,
+          "total": 3
+        },
+        {
+          "source": "bgm_s42_01230100.awb",
+          "subsong": 3,
+          "name": "bgm_SuperD; bgm_SuperD_volume_up",
+          "sample_rate": 48000,
+          "samples": 5716364,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01250100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01250100.acb",
+          "name": "bgm_s42_01250100.acb",
+          "type": "acb",
+          "file": "OPVF2OJCYBTR4TT572LM45GUJU",
+          "size": 149120,
+          "checksum": 381221936440423831,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 12327211778705214474
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01250100.acb",
+          "subsong": 1,
+          "name": "bgm_CountD_intro",
+          "sample_rate": 48000,
+          "samples": 432000,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01260102",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01260102.acb",
+          "name": "bgm_s42_01260102.acb",
+          "type": "acb",
+          "file": "EC2LPKH6RWSBYFPE6LLXMS7GOM",
+          "size": 7735840,
+          "checksum": 7322459351847115610,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 5411524193786174768
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01260102.acb",
+          "subsong": 1,
+          "name": "bgm_SankaF",
+          "sample_rate": 48000,
+          "samples": 7745020,
+          "total": 3
+        },
+        {
+          "source": "bgm_s42_01260102.acb",
+          "subsong": 2,
+          "name": "bgm_SankaF_inst",
+          "sample_rate": 48000,
+          "samples": 7721788,
+          "total": 3
+        },
+        {
+          "source": "bgm_s42_01260102.acb",
+          "subsong": 3,
+          "name": "bgm_SankaF_tv",
+          "sample_rate": 48000,
+          "samples": 7745020,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01270100",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01270100.acb",
+          "name": "bgm_s42_01270100.acb",
+          "type": "acb",
+          "file": "5NWRIOSWVZXJA3JJEMGAAS6ZFE",
+          "size": 6861728,
+          "checksum": 137428984268533348,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11599172861500701030
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01270100.acb",
+          "subsong": 1,
+          "name": "bgm_TokyoG",
+          "sample_rate": 48000,
+          "samples": 6892174,
+          "total": 3
+        },
+        {
+          "source": "bgm_s42_01270100.acb",
+          "subsong": 2,
+          "name": "bgm_TokyoG_inst",
+          "sample_rate": 48000,
+          "samples": 6892174,
+          "total": 3
+        },
+        {
+          "source": "bgm_s42_01270100.acb",
+          "subsong": 3,
+          "name": "bgm_TokyoG_inst_smartphone",
+          "sample_rate": 48000,
+          "samples": 6802291,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "code": "bgm_s42_01890300",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s42_01890300.acb",
+          "name": "bgm_s42_01890300.acb",
+          "type": "acb",
+          "file": "XZMRHJME6WIW2RNAYDHKJZVPRI",
+          "size": 4896960,
+          "checksum": 3269968720244115221,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11444767099747563752
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s42_01890300.acb",
+          "subsong": 1,
+          "name": "bgm_Utakat",
+          "sample_rate": 48000,
+          "samples": 7343234,
+          "total": 2
+        },
+        {
+          "source": "bgm_s42_01890300.acb",
+          "subsong": 2,
+          "name": "bgm_Utakat_inst",
+          "sample_rate": 48000,
+          "samples": 7343234,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_s43_02030000",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s43_02030000.acb",
+          "name": "bgm_s43_02030000.acb",
+          "type": "acb",
+          "file": "4YG7IR4ZNVEIEOJC2JINPU2N2I",
+          "size": 6569792,
+          "checksum": 1297026814361916333,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 14797193296703751539
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s43_02030000.acb",
+          "subsong": 1,
+          "name": "bgm_Alstro_inst",
+          "sample_rate": 48000,
+          "samples": 5863836,
+          "total": 4
+        },
+        {
+          "source": "bgm_s43_02030000.acb",
+          "subsong": 2,
+          "name": "bgm_Noichi_piano",
+          "sample_rate": 48000,
+          "samples": 1364212,
+          "total": 4
+        },
+        {
+          "source": "bgm_s43_02030000.acb",
+          "subsong": 3,
+          "name": "bgm_Resona",
+          "sample_rate": 48000,
+          "samples": 6240000,
+          "total": 4
+        },
+        {
+          "source": "bgm_s43_02030000.acb",
+          "subsong": 4,
+          "name": "bgm_Resona_inst",
+          "sample_rate": 48000,
+          "samples": 6239565,
+          "total": 4
+        }
+      ]
+    },
+    {
+      "code": "bgm_s43_overlh",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s43_overlh.acb",
+          "name": "bgm_s43_overlh.acb",
+          "type": "acb",
+          "file": "J3CJ4I6M6K2GMGXKHNRDQZ23HM",
+          "size": 6528608,
+          "checksum": 1511967776870196227,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 16173760068399963627
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s43_overlh.acb",
+          "subsong": 1,
+          "name": "bgm_OverLH",
+          "sample_rate": 48000,
+          "samples": 6528000,
+          "total": 3
+        },
+        {
+          "source": "bgm_s43_overlh.acb",
+          "subsong": 2,
+          "name": "bgm_OverLH_inst",
+          "sample_rate": 48000,
+          "samples": 6528000,
+          "total": 3
+        },
+        {
+          "source": "bgm_s43_overlh.acb",
+          "subsong": 3,
+          "name": "bgm_OverLH_inst_earphone",
+          "sample_rate": 48000,
+          "samples": 6528000,
+          "total": 3
+        }
+      ]
+    },
+    {
+      "code": "bgm_s44_01140199",
+      "entries": [
+        {
+          "id": "root/raw/bgm_s44_01140199.acb",
+          "name": "bgm_s44_01140199.acb",
+          "type": "acb",
+          "file": "AGOP5SHS663ATKLBMS3VQ3I47E",
+          "size": 3414784,
+          "checksum": 17523129212325340134,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 14652908491498138462
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_s44_01140199.acb",
+          "subsong": 1,
+          "name": "bgm_Wanddc",
+          "sample_rate": 48000,
+          "samples": 5118111,
+          "total": 2
+        },
+        {
+          "source": "bgm_s44_01140199.acb",
+          "subsong": 2,
+          "name": "bgm_Wanddc_inst",
+          "sample_rate": 48000,
+          "samples": 5118111,
+          "total": 2
+        }
+      ]
+    },
+    {
+      "code": "bgm_shinycompetition",
+      "entries": [
+        {
+          "id": "root/raw/bgm_shinycompetition.acb",
+          "name": "bgm_shinycompetition.acb",
+          "type": "acb",
+          "file": "WRFHCL6SDEND4CXDCCUVIZHMCU",
+          "size": 7584,
+          "checksum": 952447632743807121,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 5504728169163582419
+        },
+        {
+          "id": "root/raw/bgm_shinycompetition.awb",
+          "name": "bgm_shinycompetition.awb",
+          "type": "awb",
+          "file": "OUXZ2RN2A5KTYBYUBG6SIE5XNU",
+          "size": 1130878,
+          "checksum": 10577082209238601631,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 10539683755411881689
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_shinycompetition.awb",
+          "subsong": 1,
+          "name": "bgm_ShinyCompetition_top",
+          "sample_rate": 48000,
+          "samples": 3391872,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_shinyrunway2025",
+      "entries": [
+        {
+          "id": "root/raw/bgm_shinyrunway2025.acb",
+          "name": "bgm_shinyrunway2025.acb",
+          "type": "acb",
+          "file": "DRXXP7YU7R4EJ6QLDPVIOMKD6M",
+          "size": 1540352,
+          "checksum": 8271333467109500209,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 13361058698270580281
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_shinyrunway2025.acb",
+          "subsong": 1,
+          "name": "bgm_ShinyRunway2025_preview",
+          "sample_rate": 48000,
+          "samples": 4608384,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_stream",
+      "entries": [
+        {
+          "id": "root/raw/bgm_stream.acb",
+          "name": "bgm_stream.acb",
+          "type": "acb",
+          "file": "QT64ICYMGMLSCOY5SA7O4G33J4",
+          "size": 7776,
+          "checksum": 12448010145009076234,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 11848554488188920352
+        },
+        {
+          "id": "root/raw/bgm_stream.awb",
+          "name": "bgm_stream.awb",
+          "type": "awb",
+          "file": "3DSMK5KHSFOGAGCGQFLENTS6QU",
+          "size": 1234133,
+          "checksum": 17686599295824685578,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 8813058579772684074
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_stream.awb",
+          "subsong": 1,
+          "name": "stream_town",
+          "sample_rate": 48000,
+          "samples": 3698526,
+          "total": 1
+        }
+      ]
+    },
+    {
+      "code": "bgm_valentine_whiteday",
+      "entries": [
+        {
+          "id": "root/raw/bgm_valentine_whiteday.acb",
+          "name": "bgm_valentine_whiteday.acb",
+          "type": "acb",
+          "file": "4KFF5ZUMQPU6CDZBJ3H4OKLNDQ",
+          "size": 7552,
+          "checksum": 16821492551411782840,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 1217414551631898197
+        },
+        {
+          "id": "root/raw/bgm_valentine_whiteday.awb",
+          "name": "bgm_valentine_whiteday.awb",
+          "type": "awb",
+          "file": "K6MWA2NXGIARTK5R4ZLLNB5N3A",
+          "size": 576432,
+          "checksum": 17953160716350765493,
+          "seed": 0,
+          "resource_type": 64,
+          "label_crc": 14899565114611626847
+        }
+      ],
+      "tracks": [
+        {
+          "source": "bgm_valentine_whiteday.awb",
+          "subsong": 1,
+          "name": "valentine_whiteday",
+          "sample_rate": 48000,
+          "samples": 1728000,
+          "total": 1
+        }
+      ]
+    }
+  ]
+}
